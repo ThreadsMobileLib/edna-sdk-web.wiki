@@ -512,9 +512,9 @@ Connection error
 
 ![Preview](images/eng/Preview.png)
 
-Область предпросмотра вложений и цитируемых сообщений
+Preview of attachmanets and quoted messages
 
-| **Setting name** | **CSS-property **|**Description** |
+| **Setting name** | **CSS-property**|**Description** |
 | --- | --- | --- |
 | padding | [padding](http://htmlbook.ru/css/padding) | Padding |
 | backgroundColor | [background-color](http://htmlbook.ru/css/background-color) | Background color |
