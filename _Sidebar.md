@@ -1,8 +1,16 @@
-### [Введение](Home)
+## [[РУС]]  
 ### [[Назначение]]
 ### [[Структура Threads Web chat SDK]]
 ### [[Интеграция виджета Чата]]
 ### [[Структура конфигурационного файла settings.json]]
 ### [[Методы и свойства API]]
 ### [[Настройка темы оформления]]
-### [[История изменений]]
+### [[История изменений]]  
+
+## [[ENG]]  
+### [[Purpose]]
+### [[Structure of Threads Web chat SDK]]
+### [[Widget installation]]
+### [[Structure of the config file settings.json]]
+### [[Methods and properties of API]]
+### [[Configuration of appearance theme]]

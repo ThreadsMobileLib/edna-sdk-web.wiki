@@ -1,12 +1,12 @@
 <!--mdMenu-->
 #### Содержание
-* [threadswidget-3.0.0.min.js](#threadswidget-300minjs)
+* [threadswidget-2.49.1.min.js](#threadswidget-2491minjs)
 * [examples](#examples)
 	* [Standard](#standard)
 	* [Custom button](#custom-button)
 <!--mdMenu-->
 
-### threadswidget-3.0.0.min.js
+### threadswidget-2.49.1.min.js
 
 Главный файл (bundle) приложения.
 

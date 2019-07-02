@@ -6,12 +6,11 @@
 `webchat/hideWelcome` | Настройка, позволяющая отключить показ [блока приветствия](Настройка-темы-оформления#chatwelcome) | `false`
 `webchat/welcome` | Настройки блока приветствия. Блок приветствия состоит из двух частей - из [предложения представиться](Настройка-темы-оформления#chatwelcome) и сообщения после отправки формы контактных данных *(рис. 1)* | <code>{<br>&nbsp;"pre": {<br>&nbsp;&nbsp;"text": "Появились вопросы к нам? Давайте обсудим здесь.",<br>&nbsp;&nbsp;"notice": "Представьтесь, пожалуйста, и начнём."<br>&nbsp;},<br>&nbsp;"post": {<br>&nbsp;&nbsp;"text": "Спасибо за то, что представились.",<br>&nbsp;&nbsp;"notice": "Это необходимо для идентификации."<br>&nbsp;}<br>}</code>
 `webchat/welcomeForm` | Настройки контактной формы в блоке приветствия. Имеется возможность создать свой набор полей из имеющихся (телефон, электропочта, имя клиента). При отсутствии этой настройки форма будет содержать полный набор доступных полей. | <code>{<br>&nbsp;"phone": true,<br>&nbsp;"email": true,<br>&nbsp;"name": true<br>}</code>
-`webchat/chatEndPoll` | Настройки запроса на завершение треда | <code>{<br>&nbsp;"text": {<br>&nbsp;&nbsp;"ru": "Специалист ответил на все ваши вопросы, продолжить консультацию?",<br>&nbsp;&nbsp;"en": "Do you have any other questions for us?"<br>&nbsp;},<br>&nbsp;"yes": {<br>&nbsp;&nbsp;"ru": "Да",<br>&nbsp;&nbsp;"en": "Yes"<br>&nbsp;},<br>&nbsp;"no": {<br>&nbsp;&nbsp;"ru": "Нет",<br>&nbsp;&nbsp;"en": "No"<br>&nbsp;}<br>}</code>
+`webchat/chatEndPoll` | Настройки запроса на завершение треда | <code>{<br>&nbsp;"text": {<br>&nbsp;&nbsp;"ru": "Специалист ответил на все ваши вопросы, продолжить консультацию?",<br>&nbsp;&nbsp;"en": "Did operator resolve your question or we should continue?"<br>&nbsp;},<br>&nbsp;"yes": {<br>&nbsp;&nbsp;"ru": "Да",<br>&nbsp;&nbsp;"en": "Yes"<br>&nbsp;},<br>&nbsp;"no": {<br>&nbsp;&nbsp;"ru": "Нет",<br>&nbsp;&nbsp;"en": "No"<br>&nbsp;}<br>}</code>
 `webchat/typing` | Текст уведомления о том, что собеседник набирает текст | `"печатает..."`
 `webchat/appMarker` | Идентификатор приложения, используется для работы с несколькими приложениями в рамках одного канала. | отсутствует
-`webchat/clientId` | Имя свойства объекта `window` в котором ожидается идентификатор авторизованного пользователя | `"clientId"`
-`webchat/clientData` | Имя свойства объекта `window` в котором ожидается дополнительная информация о клиенте | `"clientData"`
-`webchat/signature` | Имя свойства объекта `window` в котором ожидается цифровая подпись идентификатора авторизованного пользователя | `"signature"`
+`webchat/clientId` | Имя свойства объекта window в котором ожидается идентификатор авторизованного пользователя | `"clientId"`
+`webchat/clientData` | Имя свойства объекта window в котором ожидается дополнительная информация о клиенте | `"clientData"`
 `webchat/checkURL` | Адрес сервиса проверки доступности сети и push-платформы. | отсутствует
 `webchat/datastore` | Адрес файлового хранилища | отсутствует
 `webchat/schedule` | Настройки доступности Чата. | ```{ "interval": 1000 }```

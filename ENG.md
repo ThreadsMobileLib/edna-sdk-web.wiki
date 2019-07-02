@@ -1,0 +1,1 @@
+This document is an installation guide describing how to deploy Threads web chat onto the website. Here you will find the working scheme of the widget as well as information on how to deploy and configure it.
