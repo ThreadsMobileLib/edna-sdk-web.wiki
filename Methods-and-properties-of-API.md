@@ -1,3 +1,18 @@
+#### Table of contents
+* [General info](#general-info)
+* [Visibility settings](#visibility-settings)
+	* [`SDK API ThreadsWidget.showChat()`](#`sdk-api-threadswidgetshowchat`)
+		* [Example](#example)
+	* [`SDK API ThreadsWidget.hideChat()`](#`sdk-api-threadswidgethidechat`)
+		* [Example](#example)
+	* [`SDK API ThreadsWidget.onHideChat(callback)`](#`sdk-api-threadswidgetonhidechatcallback`)
+		* [Parameters](#parameters)
+		* [Example](#example)
+	* [`SDK API ThreadsWidget.version()`](#`sdk-api-threadswidgetversion`)
+		* [Example](#example)
+	* [`SDK API ThreadsWidget.commitHash()`](#`sdk-api-threadswidgetcommithash`)
+		* [Example](#example)
+
 ### General info
 
 Use global object `ThreadsWidget` to access methods and properties of API.

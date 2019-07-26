@@ -1,3 +1,7 @@
+#### Table of contents
+* [General principles](#general-principles)
+* [Message types:](#message-types:)
+
 ### General principles
 The chat widget sends and receives the messages of the types listed below. It also provides the user interface to send and receive messages.  
 

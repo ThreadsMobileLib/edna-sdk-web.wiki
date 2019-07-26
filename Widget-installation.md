@@ -1,10 +1,18 @@
+#### Table of contents
+* [Widget code](#widget-code)
+* [Settings file](#settings-file)
+* [Widget configuration](#widget-configuration)
+	* [Connection to external Threads API and the datastore](#connection-to-external-threads-api-and-the-datastore)
+	* [Authorized and unauthorized zones](#authorized-and-unauthorized-zones)
+* [Chat launch](#chat-launch)
+
 ### Widget code
 
 Add the following code before the closing tag `</body>` to enable chat widget on the webpage:
 
 ```html
 <!-- BEGIN THREADS {literal} -->
-<script type="text/javascript">!function(e){"use strict";var t=window,n=document;function a(e,n){var a=setInterval(function(){t.ThreadsWidget&&!t.ThreadsWidget.isDummy&&(clearInterval(a),t.ThreadsWidget[e]&&t.ThreadsWidget[e](n))},100)}t.ThreadsWidget={isDummy:!0,showChat:function(){a("showChat")},hideChat:function(){a("hideChat")},onHideChat:function(e){a("onHideChat",e)},onScenarios:function(e){a("onScenarios",e)}};var i,s=e,r=(i=new XMLHttpRequest,function(e,t,n,a){i.onreadystatechange=function(){if(4===i.readyState)if(200===this.status)n(i.response);else{if("function"!=typeof a)throw new Error(i.response);a(i)}},i.open(e,t),i.send()});function o(){r("GET",s+"?rnd="+Math.random(),function(e){var t=JSON.parse(e);t.webchat&&(t.webchat.filename=t.filename),sessionStorage.setItem("__threadsWidget",JSON.stringify(t.webchat));var a=n.createElement("script");a.type="text/javascript",a.async=!0,a.src=t.filename;var i=n.getElementsByTagName("script")[0];i?i.parentNode.insertBefore(a,i):n.body.appendChild(a)})}"complete"===n.readyState?o():t.attachEvent?t.attachEvent("onload",o):t.addEventListener("load",o,!1)}("settings.json");</script>
+<script type="text/javascript">!function(configurationFile){"use strict";configurationFile=configurationFile||"/settings.json";var e=window,t=document;function n(t,n){var a=setInterval(function(){e.ThreadsWidget&&!e.ThreadsWidget.isDummy&&(clearInterval(a),e.ThreadsWidget[t]&&e.ThreadsWidget[t](n))},100)}e.ThreadsWidget={isDummy:!0,showChat:function(){n("showChat")},hideChat:function(){n("hideChat")},onHideChat:function(e){n("onHideChat",e)},onScenarios:function(e){n("onScenarios",e)}};var a,s=(a=new XMLHttpRequest,function(e,t,n,s){a.onreadystatechange=function(){if(4===a.readyState)if(200===this.status)n(a.response);else{if("function"!=typeof s)throw new Error(a.response);s(a)}},a.open(e,t),a.send()});function i(e){if(e.webchat&&(e.webchat.filename=e.filename),e.style&&(e.webchat.style=e.style),sessionStorage.setItem("__threadsWidget",JSON.stringify(e.webchat)),e.filename){var n=t.createElement("script");n.type="text/javascript",n.async=!0,n.src=e.filename;var a=t.getElementsByTagName("script")[0];a?a.parentNode.insertBefore(n,a):t.body.appendChild(n)}else console&&console.error("Invalid bundle");if(e.style){var s=t.createElement("link");s.type="text/css",s.rel="stylesheet",s.href=e.style,t.getElementsByTagName("head")[0].appendChild(s)}}function r(){s("GET",configurationFile+"?rnd="+Math.random(),function(e){var t=JSON.parse(e);i(t)})}"complete"===t.readyState?r():e.attachEvent?e.attachEvent("onload",r):e.addEventListener("load",r,!1)}("settings.json");</script>
 <!-- {/literal} END THREADS -->
 ```
 
@@ -89,6 +97,6 @@ clientData - json string, where you can pass additional custom user data. The pa
 
 When the settings are saved, open the webpage with the chat in your browser. You will see the chat button in the right bottom corner. Upon clicking it the start chat window is displayed (img. 1).
 
-![Img. 1. Start chat window](images/eng/welcome.png)
+![Img. 1. Start chat window](assets/en/welcome.png)
 
 Img. 1. Start chat window
