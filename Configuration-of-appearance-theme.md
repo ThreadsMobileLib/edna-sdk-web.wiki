@@ -207,6 +207,7 @@ Chat header.
 | searchingFontSize | [font-size](http://htmlbook.ru/css/font-size) | Font size "Looking for operator" |
 | searchingFontWeight | [font-weight](http://htmlbook.ru/css/font-weight) | Font weight "Looking for operator" |
 | searchingColor | [color](http://htmlbook.ru/css/color) | Font color "Looking for operator" |
+| spinnerBackgroundImage | [background-image](http://htmlbook.ru/css/background-image) | Preloader image |
 | borderBottom | [border-bottom](http://htmlbook.ru/css/border-bottom) | Bottom border of the component |
 | padding | [padding](http://htmlbook.ru/css/padding) | Padding area |
 | align | [text-align](http://htmlbook.ru/css/text-align) | Text alignment |
@@ -485,6 +486,7 @@ Outgoing message
 | attachmentImageInfoFontSize | [font-size](http://htmlbook.ru/css/font-size) | Attached image description font size |
 | statusIconWidth | [width](http://htmlbook.ru/css/width) | The width of the icon showing message reading status |
 | statusIconHeight | [height](http://htmlbook.ru/css/height) | The heigth of the icon showing message reading status |
+| statusIconColor | - | The color of the icon showing message reading status |
 
 #### MessageOperator
 

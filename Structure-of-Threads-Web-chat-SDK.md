@@ -1,10 +1,10 @@
 #### Table of contents
-* [threadswidget-3.3.0.min.js](#threadswidget-330minjs)
+* [threadswidget-3.6.0.min.js](#threadswidget-360minjs)
 * [Examples](#examples)
 	* [Standard](#standard)
 	* [Custom button](#custom-button)
 
-### threadswidget-3.3.0.min.js
+### threadswidget-3.6.0.min.js
 
 The main file (bundle) of the app.
 

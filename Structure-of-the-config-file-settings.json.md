@@ -3,6 +3,7 @@ Attribute | Description | Default value
 `filename` | Widget core (Javascript-file) | none
 `webchat/style` | Path to the CSS-file contacting additional styles | none
 `webchat/locale` | Widget language | <code>"ru"</code>
+`webchat/allowedTypes` | Array of allowed file types | none
 `webchat/package`, `webchat/uid` | Settings of Threads API | none
 `webchat/hideWelcome` | Hide welcome block | <code>false</code>
 `webchat/maximizeOnInit` | Maximize chat when the page opens. | <code>false</code>
