@@ -487,6 +487,10 @@ Outgoing message
 | statusIconWidth | [width](http://htmlbook.ru/css/width) | The width of the icon showing message reading status |
 | statusIconHeight | [height](http://htmlbook.ru/css/height) | The heigth of the icon showing message reading status |
 | statusIconColor | - | The color of the icon showing message reading status |
+| linkFontFamily | [font-family](http://htmlbook.ru/css/font-family) | Link font family |
+| linkFontSize | [font-size](http://htmlbook.ru/css/font-size) | Link font size |
+| linkColor | [color](http://htmlbook.ru/css/color) | Link font color |
+| linkFontWeight | [font-weight](http://htmlbook.ru/css/font-weight) | Link font weight |
 
 #### MessageOperator
 
@@ -564,6 +568,10 @@ Incoming messages
 | attachmentImagePadding | [padding](http://htmlbook.ru/css/padding) | Padding area of message with attached image |
 | attachmentImageInfoColor | [color](http://htmlbook.ru/css/color) | Attached image description font color |
 | attachmentImageInfoFontSize | [font-size](http://htmlbook.ru/css/font-size) | Attached image description font size |
+| linkFontFamily | [font-family](http://htmlbook.ru/css/font-family) | Link font family |
+| linkFontSize | [font-size](http://htmlbook.ru/css/font-size) | Link font size |
+| linkColor | [color](http://htmlbook.ru/css/color) | Link font color |
+| linkFontWeight | [font-weight](http://htmlbook.ru/css/font-weight) | Link font weight |
 
 #### Offline
 
