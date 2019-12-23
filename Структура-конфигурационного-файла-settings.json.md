@@ -1,8 +1,9 @@
 Атрибут | Описание | По умолчанию
 --- | --- | ---
-`filename` | Ядро виджета Чата (Javascript-файл) | отсутствует
-`webchat/style` | Файл с дополнительными CSS-стилями | отсутствует
-`webchat/locale` | Локаль виджета | <code>"ru"</code>
+`filename` | Ядро виджета Чата (Javascript-файл) | <code>"../../threadswidget-3.13.0.min.js"</code>
+`style` | Путь к файлу с CSS-стилями Чата | <code>"../../threadswidget-3.13.0.min.css"</code>
+`webchat/locale` | Локаль виджета. Доступные варианты: "ru", "en" | <code>"ru"</code>
+`webchat/wsReconnectType` | Способ переподключения WebSocket при потере подключения. 0 - (по умолчанию) переподключаться автоматически. 1 - переподключаться при отправке сообщения пользователем | <code>0</code>
 `webchat/allowedTypes` | Массив расширений файлов, разрешенных к загрузке | отсутствует
 `webchat/package, webchat/uid` | Настройки интеграции с Threads API | отсутствует
 `webchat/hideWelcome` | Настройка, позволяющая отключить показ [блока приветствия](Настройка-темы-оформления#chatwelcome) | <code>false</code>
