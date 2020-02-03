@@ -23,6 +23,7 @@
 	* [MessageClient](#messageclient)
 	* [MessageOperator](#messageoperator)
 	* [Offline](#offline)
+	* [Preloader](#preloader)
 	* [Preview](#preview)
 	* [QuickQuestions](#quickquestions)
 	* [ScrollButton](#scrollbutton)
@@ -107,7 +108,7 @@ Used to add attachments.
 
 ![BackButton](assets/en/BackButton.png)
 
-Button "Back" in the chat header.
+Button "Back" in the chat header
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
@@ -168,7 +169,7 @@ Common chat settings
 
 ![ChatBody](assets/en/ChatBody.png)
 
-Chat section.
+Chat section
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
@@ -197,7 +198,7 @@ Start button
 
 ![ChatHeader](assets/en/ChatHeader.png)
 
-Chat header.
+Chat header
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
@@ -263,7 +264,7 @@ Message input field.
 
 ![ChatInvite](assets/en/ChatInvite.png)
 
-Invitation bubble.
+Invitation bubble
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
@@ -310,7 +311,7 @@ Poll
 
 ![ChatWelcome](assets/en/ChatWelcome.png)
 
-Welcome section.
+Welcome section
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
@@ -412,7 +413,7 @@ Emoji button settings
 
 ![InputText](assets/en/InputText.png)
 
-Text input fields inside the forms.
+Text input fields inside the forms
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
@@ -594,6 +595,17 @@ Connection error
 | subtextFontWeight | [font-weight](http://htmlbook.ru/css/font-weight) | Additional text font weight |
 | buttonMargin | [margin](http://htmlbook.ru/css/margin) | Button margin area |
 
+#### Preloader
+
+![Preloader](assets/en/Preloader.png)
+
+Preloading overlay to disable chat window
+
+| Setting name | CSS property | Description |
+|----------------------------------|--------------------------------|---------------------------------|
+| backgroundColor | [background-color](http://htmlbook.ru/css/background-color) | Overlay background color |
+| spinnerBackgroundImage | [background-image](http://htmlbook.ru/css/background-image) | Preloader image |
+
 #### Preview
 
 ![Preview](assets/en/Preview.png)
@@ -659,7 +671,7 @@ Panel of quick answers
 
 ![ScrollButton](assets/en/ScrollButton.png)
 
-Button to scroll message history.
+Button to scroll message history
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|

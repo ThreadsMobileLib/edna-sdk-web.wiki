@@ -12,6 +12,9 @@
 		* [Example](#example)
 	* [`SDK API ThreadsWidget.commitHash()`](#`sdk-api-threadswidgetcommithash`)
 		* [Example](#example)
+	* [`SDK API ThreadsWidget.onLoad(callback)`](#`sdk-api-threadswidgetonloadcallback`)
+		* [Parameters](#parameters)
+		* [Example](#example)
 
 ### General info
 
@@ -65,7 +68,7 @@ ThreadsWidget.onHideChat(function() {
 
 #### `SDK API ThreadsWidget.version()`
 
-Method returningchat version
+Method returning chat version
 
 ##### Example
 
@@ -81,4 +84,20 @@ Method returning the hash of the commit of the chat build
 
 ```js
 ThreadsWidget.commitHash()
+```
+
+#### `SDK API ThreadsWidget.onLoad(callback)`
+
+The method is used to identify the callback function executed when the chat is loaded.
+
+##### Parameters
+
+`callback` - function executed when the chat is loaded 
+
+##### Example
+
+```js
+ThreadsWidget.onLoad(function() {
+    // remove preloaders etc.
+})
 ```
