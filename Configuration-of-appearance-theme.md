@@ -65,6 +65,11 @@ There are following sections on the first configuration level:
 * `mobileL` - styles in this section are used for the mobile devices withe the display width from 376px to 425px. Inherits the styles of section `mobile` and allows to override them
 * `tablet` - styles in this section are used for the mobile devices withe the display width from 426px to 1023px. Inherits the styles of section `mobile` and allows to override them
 
+**Important!**
+
+For ease of use the "send" button is enabled by default on mobile devices. By default it has white color.
+We would recommend to configure the button in the section "mobile" so it follows your guideline (element [[ChatInput]]).
+
 ### Second configuration level. Component styles
 
 The second level contain components and their styles. Also, the level contains section `Global` which has styles to be inherited by the second level components (but can be overridden by component styles). For example, Global contains color text, this color will be used by all components, if the other color is not defined in the component styles. The inheritance chain is as follows:
@@ -432,6 +437,7 @@ Text input fields inside the forms
 | borderBottomWidth | [border-bottom-width](http://htmlbook.ru/css/border-bottom-width) | Bottom border width |
 | borderLeftWidth | [border-left-width](http://htmlbook.ru/css/border-left-width) | Left border width |
 | borderColor | [border-color](http://htmlbook.ru/css/border-color) | Border color |
+| errorBackground | [background-color](http://htmlbook.ru/css/background-color) | Background color on error |
 
 #### Link
 

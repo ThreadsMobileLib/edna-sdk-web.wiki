@@ -1,18 +1,18 @@
-<!--mdMenu:en-->
-
 Attribute | Description | Default value
 --- | --- | ---
-`filename` | Widget core (Javascript-file) | <code>"../../threadswidget-3.16.0.min.js"</code>
-`style` | Path to the CSS-file with widget styles | <code>"../../threadswidget-3.16.0.min.css"</code>
+`filename` | Widget core (Javascript-file) | <code>"../../threadswidget-3.17.0.min.js"</code>
+`style` | Path to the CSS-file with widget styles | <code>"../../threadswidget-3.17.0.min.css"</code>
 `webchat/locale` | Widget language. Available values: "ru", "en" | <code>"ru"</code>
 `webchat/wsReconnectType` | A way to reconnect WebSocket in case of loss of connection. 0 - (default) reconnect automatically. 1 - reconnect when a user sends a message | <code>0</code>
+`webchat/wsMaxRetries` | Try to reconnect WebSocket this many times | <code>30</code>
+`webchat/wsRetryTimeoutMs` | WebSocket reconnect timeout in ms | none
 `webchat/allowedTypes` | Array of allowed file types | none
 `webchat/package, webchat/uid` | Settings of Threads API | none
 `webchat/hideWelcome` | Hide welcome block | <code>false</code>
 `webchat/maximizeOnInit` | Maximize chat when the page opens. | <code>false</code>
 `webchat/disableInputOnQuickReplies` | Block chat input when receiving buttons. | <code>false</code>
 `webchat/welcome` | Welcome block setting. Welcome block consists of lines: pre (invitation introduce yourself, image 1) and post (message after introduction, image 2) | <code>{<br>&nbsp;"pre": {<br>&nbsp;&nbsp;"text": "Появились вопросы к нам? Давайте обсудим здесь.",<br>&nbsp;&nbsp;"notice": "Представьтесь, пожалуйста, и начнём."<br>&nbsp;},<br>&nbsp;"post": {<br>&nbsp;&nbsp;"text": "Спасибо за то, что представились.",<br>&nbsp;&nbsp;"notice": "Это необходимо для идентификации."<br>&nbsp;}<br>}</code>
-`webchat/welcomeForm` | Welcome form settings. | <code>{<br>&nbsp;"phone": true,<br>&nbsp;"email": true,<br>&nbsp;"name": true<br>}</code>
+`webchat/welcomeForm` | Welcome form settings. You can set available fields: phone, email, name. By default form contains all this parameters. Visibility (`visible`) and mandatory fill (`required`) are specified for each field.<br>You can set a template for the phone. Use X to determine the position of the digits. For example: set the template "+7 (XXX) XXX-XX-XX" for line "+7 (\_\_\_) \_\_\_\-\_\_\-\_\_". By default, no template is specified. Only digits are allowed.<br>Errors are [highlighted](Configuration-of-appearance-theme#inputtext) | <code>{<br>&nbsp;"phone": {<br>&nbsp;&nbsp;"visible": true,<br>&nbsp;&nbsp;"required": false,<br>&nbsp;&nbsp;"mask": "+7 (XXX) XXX-XX-XX"<br>&nbsp;},<br>&nbsp;"email": {<br>&nbsp;&nbsp;"visible": true,<br>&nbsp;&nbsp;"required": true<br>&nbsp;},<br>&nbsp;"name": {<br>&nbsp;&nbsp;"visible": true,<br>&nbsp;&nbsp;"required": false<br>&nbsp;}<br>}</code>
 `webchat/chatEndPoll` | Poll settings | <code>{<br>&nbsp;"text": {<br>&nbsp;&nbsp;"ru": "Специалист ответил на все ваши вопросы, продолжить консультацию?",<br>&nbsp;&nbsp;"en": "Do you have any other questions for us?"<br>&nbsp;},<br>&nbsp;"yes": {<br>&nbsp;&nbsp;"ru": "Да",<br>&nbsp;&nbsp;"en": "Yes"<br>&nbsp;},<br>&nbsp;"no": {<br>&nbsp;&nbsp;"ru": "Нет",<br>&nbsp;&nbsp;"en": "No"<br>&nbsp;}<br>}</code>
 `webchat/typing` | Typing text | <code>"печатает..."</code>
 `webchat/appMarker` | Application ID, used if case of several channel applications. | none
