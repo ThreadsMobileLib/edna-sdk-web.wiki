@@ -1,7 +1,7 @@
 Attribute | Description | Default value
 --- | --- | ---
-`filename` | Widget core (Javascript-file) | <code>"../../threadswidget-3.17.1.min.js"</code>
-`style` | Path to the CSS-file with widget styles | <code>"../../threadswidget-3.17.1.min.css"</code>
+`filename` | Widget core (Javascript-file) | <code>"../../threadswidget-3.18.0.min.js"</code>
+`style` | Path to the CSS-file with widget styles | <code>"../../threadswidget-3.18.0.min.css"</code>
 `webchat/locale` | Widget language. Available values: "ru", "en" | <code>"ru"</code>
 `webchat/connectDelay` | The time from the initialization of the widget to the establishment of the WebSocket connection (ms). | <code>0</code>
 `webchat/wsReconnectType` | A way to reconnect WebSocket in case of loss of connection. 0 - (default) reconnect automatically. 1 - reconnect when a user sends a message | <code>0</code>
