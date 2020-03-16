@@ -15,6 +15,11 @@
 	* [`SDK API ThreadsWidget.onLoad(callback)`](#`sdk-api-threadswidgetonloadcallback`)
 		* [Параметры](#Параметры)
 		* [Пример](#Пример)
+	* [`SDK API ThreadsWidget.setLocale('localeCode')`](#`sdk-api-threadswidgetsetlocale'localecode'`)
+		* [Пример](#Пример)
+	* [`SDK API ThreadsWidget.reInit([Object])`](#`sdk-api-threadswidgetreinit[object]`)
+		* [Пример перехода в неавторизованный режим](#Пример-перехода-в-неавторизованный-режим)
+		* [Пример перехода в авторизованный режим](#Пример-перехода-в-авторизованный-режим)
 
 ### Общая информация
 
@@ -99,5 +104,35 @@ ThreadsWidget.commitHash()
 ```js
 ThreadsWidget.onLoad(function() {
     // remove preloaders etc.
+})
+```
+
+#### `SDK API ThreadsWidget.setLocale('localeCode')`
+
+Метод позволяет на лету изменять язык локализации Чата
+
+##### Пример
+
+```js
+ThreadsWidget.setLocale('en')
+```
+
+#### `SDK API ThreadsWidget.reInit([Object])`
+
+Переинициализация Чата. Для SPA веб-сайтов метод позволяет без перезагрузки страницы перевести чат из авторизованного режима в неавторизованный и наоборот. `Object` - объект, где ключем является значение параметра `webchat/clientId` файла конфигурации `settings.json`, а его значением идентификатор авторизованного клиента. Если передать в качестве значения пустую строку, то чат перейдет в неавторизованный режим.
+
+##### Пример перехода в неавторизованный режим
+
+```js
+ThreadsWidget.reInit({
+	clientId: ''
+})
+```
+
+##### Пример перехода в авторизованный режим
+
+```js
+ThreadsWidget.reInit({
+	clientId: 'h5lkdj3dxdkjdn123oxsdmvkaffqef'
 })
 ```

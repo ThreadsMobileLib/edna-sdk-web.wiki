@@ -15,6 +15,8 @@
 	* [`SDK API ThreadsWidget.onLoad(callback)`](#`sdk-api-threadswidgetonloadcallback`)
 		* [Parameters](#parameters)
 		* [Example](#example)
+	* [`SDK API ThreadsWidget.setLocale(locale)`](#`sdk-api-threadswidgetsetlocalelocale`)
+		* [Example](#example)
 
 ### General info
 
@@ -100,4 +102,14 @@ The method is used to identify the callback function executed when the chat is l
 ThreadsWidget.onLoad(function() {
     // remove preloaders etc.
 })
+```
+
+#### `SDK API ThreadsWidget.setLocale(locale)`
+
+Method changing chat locale language
+
+##### Example
+
+```js
+ThreadsWidget.setLocale('ru')
 ```
