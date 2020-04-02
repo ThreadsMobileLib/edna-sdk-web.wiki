@@ -1,7 +1,9 @@
+<!--mdMenu:ru-->
+
 Атрибут | Описание | По умолчанию
 --- | --- | ---
-`filename` | Ядро виджета Чата (Javascript-файл) | <code>"../../threadswidget-3.18.0.min.js"</code>
-`style` | Путь к файлу с CSS-стилями Чата | <code>"../../threadswidget-3.18.0.min.css"</code>
+`filename` | Ядро виджета Чата (Javascript-файл) | <code>"../../threadswidget-3.19.0.min.js"</code>
+`style` | Путь к файлу с CSS-стилями Чата | <code>"../../threadswidget-3.19.0.min.css"</code>
 `webchat/locale` | Локаль виджета. Доступные варианты: `ru`, `en`, `id`, `az` | <code>"ru"</code>
 `webchat/locales` | Перепоределение [локализационных текстов](Настройка-языковой-локализации) | <code>locales": {}</code>
 `webchat/connectDelay` | Время от момента инициализации Чата до установки WebSocket-соединения (мс). | <code>0</code>
@@ -30,7 +32,7 @@
 `webchat/webNotification/title` | Заголовок нотификаций | отсутствует
 `webchat/webNotification/icon` | Иконка нотификации в формате base64 (jpg/png). | отсутствует
 `webchat/disableQuoting` | Настройка запрещающая цитирование сообщений (`true`/`false`) | <code>false</code>
-`webchat/disableGeoRequest` | Настройка отключающая запрос местоположения (`true`/`false`). | <code>false</code>
+`webchat/enableGeoRequest` | Настройка включения запрос местоположения (`true`/`false`). | <code>false</code>
 `webchat/disableWebNotification` | Настройка для отправки нотификаций (`true`/`false`). | <code>false</code>
 `webchat/chatHeader` | Настройка [шапки Чата](Настройка-темы-оформления#chatheader) | <code>{<br>&nbsp;"showOrganisationUnit": false,<br>&nbsp;"hideSearchText": false<br>}</code>
 `webchat/chatHeader/hideSearchText` | Настройка, отключающая отображение текста в шапке Чата, выводимого при поиске оператора. | <code>false</code>

@@ -1,7 +1,9 @@
+<!--mdMenu:en-->
+
 Attribute | Description | Default value
 --- | --- | ---
-`filename` | Widget core (Javascript-file) | <code>"../../threadswidget-3.18.0.min.js"</code>
-`style` | Path to the CSS-file with widget styles | <code>"../../threadswidget-3.18.0.min.css"</code>
+`filename` | Widget core (Javascript-file) | <code>"../../threadswidget-3.19.0.min.js"</code>
+`style` | Path to the CSS-file with widget styles | <code>"../../threadswidget-3.19.0.min.css"</code>
 `webchat/locale` | Widget language. Available values: `ru`, `en`, `id`, `az` | <code>"ru"</code>
 `webchat/locales` | Widget language. Available values: "ru", "en" | <code>locales": {}</code>
 `webchat/connectDelay` | The time from the initialization of the widget to the establishment of the WebSocket connection (ms). | <code>0</code>
@@ -30,7 +32,7 @@ Attribute | Description | Default value
 `webchat/webNotification/title` | Custom title of notifications. | none
 `webchat/webNotification/icon` | Custom notification button in the format base64 (jpg/png). | none
 `webchat/disableQuoting` | Disable message quoting (`true`/`false`) | <code>false</code>
-`webchat/disableGeoRequest` | Location request setting (`true`/`false`). | <code>false</code>
+`webchat/enableGeoRequest` | Location request setting (`true`/`false`). | <code>false</code>
 `webchat/disableWebNotification` | Notification request setting (`true`/`false`). | <code>false</code>
 `webchat/chatHeader` | Widget header | <code>{<br>&nbsp;"showOrganisationUnit": false,<br>&nbsp;"hideSearchText": false<br>}</code>
 `webchat/chatHeader/hideSearchText` | Hide seraching indication. | <code>false</code>

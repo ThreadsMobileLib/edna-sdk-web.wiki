@@ -367,6 +367,8 @@ Welcome section
 | feedbackBorderBottomWidth | [border-bottom-width](http://htmlbook.ru/css/border-bottom-width) | Message text bottom border width |
 | feedbackBorderLeftWidth | [border-left-width](http://htmlbook.ru/css/border-left-width) | Message text left border width |
 | feedbackBorderColor | [border-color](http://htmlbook.ru/css/border-color) | Message text border color |
+| feedbackLimiterColor | [color](http://htmlbook.ru/css/color) | Message text limiter margin area |
+| feedbackLimiterMargin | [margin](http://htmlbook.ru/css/margin) | Message text limiter margin area |
 
 #### CloseButton
 
