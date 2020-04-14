@@ -481,6 +481,7 @@ Outgoing message
 | dateFontSize | [font-size](http://htmlbook.ru/css/font-size) | Sending date font size |
 | dateColor | [color](http://htmlbook.ru/css/color) | Sending date font color |
 | dateAlign | [text-align](http://htmlbook.ru/css/text-align) | Sending date text alignment |
+| marginTop | [margin-top](http://htmlbook.ru/css/margin-top) | Margin top |
 | quoteColor | [color](http://htmlbook.ru/css/color) | Quote font color |
 | quoteFontSize | [font-size](http://htmlbook.ru/css/font-size) | Quote font size |
 | quoteDateFontFamily | [font-family](http://htmlbook.ru/css/font-family) | Quote date font family |
@@ -565,6 +566,7 @@ Incoming messages
 | dateFontSize | [font-size](http://htmlbook.ru/css/font-size) | Sending date font size |
 | dateColor | [color](http://htmlbook.ru/css/color) | Sending date font color |
 | dateAlign | [text-align](http://htmlbook.ru/css/text-align) | Sending date text alignment |
+| marginTop | [margin-top](http://htmlbook.ru/css/margin-top) | Margin top |
 | quoteColor | [color](http://htmlbook.ru/css/color) | Quote font color |
 | quoteFontSize | [font-size](http://htmlbook.ru/css/font-size) | Quote font size |
 | quoteDateFontFamily | [font-family](http://htmlbook.ru/css/font-family) | Quote date font family |

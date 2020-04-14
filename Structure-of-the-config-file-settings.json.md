@@ -2,8 +2,8 @@
 
 Attribute | Description | Default value
 --- | --- | ---
-`filename` | Widget core (Javascript-file) | <code>"../../threadswidget-3.19.0.min.js"</code>
-`style` | Path to the CSS-file with widget styles | <code>"../../threadswidget-3.19.0.min.css"</code>
+`filename` | Widget core (Javascript-file) | <code>"../../threadswidget-3.20.0.min.js"</code>
+`style` | Path to the CSS-file with widget styles | <code>"../../threadswidget-3.20.0.min.css"</code>
 `webchat/locale` | Widget language. Available values: `ru`, `en`, `id`, `az` | <code>"ru"</code>
 `webchat/locales` | Widget language. Available values: "ru", "en" | <code>locales": {}</code>
 `webchat/connectDelay` | The time from the initialization of the widget to the establishment of the WebSocket connection (ms). | <code>0</code>
@@ -15,7 +15,7 @@ Attribute | Description | Default value
 `webchat/hideWelcome` | Hide welcome block | <code>false</code>
 `webchat/maximizeOnInit` | Maximize chat when the page opens. | <code>false</code>
 `webchat/disableInputOnQuickReplies` | Block chat input when receiving buttons. | <code>false</code>
-`webchat/welcomeForm` | Welcome [form](Configuration-of-appearance-theme#chatwelcome) settings. You can set available fields: phone, email, name. By default form contains all this parameters. Visibility (`visible`) and mandatory fill (`required`) are specified for each field.<br>You can set a template for the phone. Use X to determine the position of the digits. For example: set the template "+7 (XXX) XXX-XX-XX" for line "+7 (\_\_\_) \_\_\_\-\_\_\-\_\_". By default, no template is specified. Only digits are allowed.<br>Errors are [highlighted](Configuration-of-appearance-theme#inputtext) | <code>{<br>&nbsp;"phone": {<br>&nbsp;&nbsp;"visible": true,<br>&nbsp;&nbsp;"required": false,<br>&nbsp;&nbsp;"mask": "+7 (XXX) XXX-XX-XX"<br>&nbsp;},<br>&nbsp;"email": {<br>&nbsp;&nbsp;"visible": true,<br>&nbsp;&nbsp;"required": true<br>&nbsp;},<br>&nbsp;"name": {<br>&nbsp;&nbsp;"visible": true,<br>&nbsp;&nbsp;"required": false<br>&nbsp;}<br>}</code>
+`webchat/welcomeForm` | Welcome [form](Configuration-of-appearance-theme#chatwelcome) settings. You can set available fields: phone, email, name. By default form contains all this parameters. Visibility (`visible`) and mandatory fill (`required`) are specified for each field.<br>You can set a template for the phone. Use X to determine the position of the digits. For example: set the template "+7 (XXX) XXX-XX-XX" for line "+7 (\_\_\_) \_\_\_\-\_\_\-\_\_". By default, no template is specified. Only digits are allowed.<br>Errors are [highlighted](Configuration-of-appearance-theme#inputtext) | <code>{<br>&nbsp;"pre": {<br>&nbsp;&nbsp;"text": true,<br>&nbsp;&nbsp;"notice": true<br>&nbsp;},<br>&nbsp;"phone": {<br>&nbsp;&nbsp;"visible": true,<br>&nbsp;&nbsp;"required": false,<br>&nbsp;&nbsp;"mask": "+7 (XXX) XXX-XX-XX"<br>&nbsp;},<br>&nbsp;"email": {<br>&nbsp;&nbsp;"visible": true,<br>&nbsp;&nbsp;"required": true<br>&nbsp;},<br>&nbsp;"name": {<br>&nbsp;&nbsp;"visible": true,<br>&nbsp;&nbsp;"required": false<br>&nbsp;}<br>}</code>
 `webchat/appMarker` | Application ID, used if case of several channel applications. | none
 `webchat/clientId` | Name of the windows property containing client ID of the authorized client. | <code>"clientId"</code>
 `webchat/clientData` | Name of the `window` property containing client data of the authorized client | <code>"clientData"</code>
@@ -41,7 +41,8 @@ Attribute | Description | Default value
 `webchat/socialLinks` | Configuration of [special link block](Настройка-темы-оформления#sociallinks) | <code>{<br>&nbsp;"visible": false,<br>&nbsp;"buttons": [<br>&nbsp;&nbsp;{<br>&nbsp;&nbsp;&nbsp;"url": "https://vk.com/",<br>&nbsp;&nbsp;&nbsp;"tooltip": "VK",<br>&nbsp;&nbsp;&nbsp;"image": "http://..."<br>&nbsp;&nbsp;}<br>&nbsp;]<br>}</code>
 `webchat/socialLinks/visible` | Enable / disable special link block (`true`/`false`) | <code>false</code>
 `webchat/socialLinks/buttons` | Buttons of special link panel. The collection of objects containing three properties: url (link), tooltip (hover tip) and image (the link to image or [data: URL](http://base64.resampled.ru/) or image) | <code>[<br>&nbsp;{<br>&nbsp;&nbsp;"url": "https://vk.com/",<br>&nbsp;&nbsp;"tooltip": "VK",<br>&nbsp;&nbsp;"image": "http://..."<br>&nbsp;}<br>]</code>
-`webchat/unauthorizedHistory` | Setting for history of messages for unauthorized zone. согласно [официальной документации](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Set-Cookie) | <code>{<br>&nbsp;"url": "URL_TO_DATASTOR",<br>&nbsp;"count": 20,<br>&nbsp;"enable": false,<br>&nbsp;"cookie": {<br>&nbsp;&nbsp;"Max-Age": 3600<br>&nbsp;}<br>}</code>
+`webchat/unauthorizedHistory` | Setting for history of messages for unauthorized zone. согласно [официальной документации](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Set-Cookie) | <code>{<br>&nbsp;"url": "URL_TO_DATASTORE",<br>&nbsp;"count": 20,<br>&nbsp;"enable": false,<br>&nbsp;"cookie": {<br>&nbsp;&nbsp;"Max-Age": 3600<br>&nbsp;}<br>}</code>
+`webchat/opengraph` | Setting for OpenGraph protocol, that get preview of inline links in message text | <code><URL_TO_DATASTORE>/opengraph?href=</code>
 
 
 ![Img. 1. Message after sending contact data](assets/en/WelcomeSend.png)
