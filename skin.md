@@ -825,18 +825,14 @@
 `colorText` | Цвет текста | `"#000000"`
 `colorBackground` | Цвет фона виджета | `"#ffffff"`
 
+#### Тема "mfms"
 ![Тема mfms](assets/ru/theme_mfms.png)
 
-Тема "mfms"
-
+#### Тема "threadsim"
 ![Тема threadsim](assets/ru/theme_threadsim.png)
 
-Тема "threadsim"
-
+#### Тема "halcyon"
 ![Тема halcyon](assets/ru/theme_halcyon.png)
 
-Тема "halcyon"
-
+#### Тема "adaptive"
 ![Тема adaptive](assets/ru/theme_adaptive.png)
-
-Тема "adaptive"
