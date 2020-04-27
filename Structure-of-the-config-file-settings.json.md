@@ -2,8 +2,8 @@
 
 Attribute | Description | Default value
 --- | --- | ---
-`filename` | Widget core (Javascript-file) | <code>"../../threadswidget-3.20.0.min.js"</code>
-`style` | Path to the CSS-file with widget styles | <code>"../../threadswidget-3.20.0.min.css"</code>
+`filename` | Widget core (Javascript-file) | <code>"../../threadswidget-3.21.0.min.js"</code>
+`style` | Path to the CSS-file with widget styles | <code>"../../threadswidget-3.21.0.min.css"</code>
 `webchat/locale` | Widget language. Available values: `ru`, `en`, `id`, `az` | <code>"ru"</code>
 `webchat/locales` | Widget language. Available values: "ru", "en" | <code>locales": {}</code>
 `webchat/connectDelay` | The time from the initialization of the widget to the establishment of the WebSocket connection (ms). | <code>0</code>

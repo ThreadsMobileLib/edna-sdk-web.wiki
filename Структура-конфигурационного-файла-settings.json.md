@@ -2,8 +2,8 @@
 
 Атрибут | Описание | По умолчанию
 --- | --- | ---
-`filename` | Ядро виджета Чата (Javascript-файл) | <code>"../../threadswidget-3.20.0.min.js"</code>
-`style` | Путь к файлу с CSS-стилями Чата | <code>"../../threadswidget-3.20.0.min.css"</code>
+`filename` | Ядро виджета Чата (Javascript-файл) | <code>"../../threadswidget-3.21.0.min.js"</code>
+`style` | Путь к файлу с CSS-стилями Чата | <code>"../../threadswidget-3.21.0.min.css"</code>
 `webchat/locale` | Локаль виджета. Доступные варианты: `ru`, `en`, `id`, `az` | <code>"ru"</code>
 `webchat/locales` | Перепоределение [локализационных текстов](Настройка-языковой-локализации) | <code>locales": {}</code>
 `webchat/connectDelay` | Время от момента инициализации Чата до установки WebSocket-соединения (мс). | <code>0</code>

@@ -451,6 +451,8 @@ Web link preview
 |----------------------------------|--------------------------------|---------------------------------|
 | containerType | - | Type of link preview display: "full" (default), "compact" |
 | containerBorder | [border](http://htmlbook.ru/css/border) | Link preview border style |
+| outMarginRight | [margin-right](http://htmlbook.ru/css/margin-right) | Right margin for preview of incoming message |
+| inMarginLeft | [margin-left](http://htmlbook.ru/css/margin-left) | Left margin for preview of outgoing message |
 | titleFontWeight | [font-weight](http://htmlbook.ru/css/font-weight) | Page title font weight |
 | titleFontSize | [font-size](http://htmlbook.ru/css/font-size) | Page title font size |
 | titleColor | [color](http://htmlbook.ru/css/color) | Page title font color |
