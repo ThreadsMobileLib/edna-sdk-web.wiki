@@ -16,12 +16,14 @@
 	* [ChatPoll](#chatpoll)
 	* [ChatWelcome](#chatwelcome)
 	* [CloseButton](#closebutton)
+	* [DateBar](#datebar)
 	* [Emoji](#emoji)
 	* [EmojiButton](#emojibutton)
 	* [InputText](#inputtext)
 	* [Link](#link)
 	* [MessageClient](#messageclient)
 	* [MessageOperator](#messageoperator)
+	* [MessageTime](#messagetime)
 	* [Offline](#offline)
 	* [Preloader](#preloader)
 	* [Preview](#preview)
@@ -98,6 +100,7 @@ Used to add attachments.
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
+| opacity | [opacity](http://htmlbook.ru/css/opacity) | Opacity |
 | borderColor | [border-color](http://htmlbook.ru/css/border-color) | Border color |
 | borderLeftWidth | [border-left-width](http://htmlbook.ru/css/border-left-width) | Left border width |
 | backgroundSize | [background-size](http://htmlbook.ru/css/background-size) | Button image size |
@@ -148,6 +151,9 @@ Buttons inside the forms.
 | borderWidth | [border-width](http://htmlbook.ru/css/border-width) | Border width |
 | borderColor | [border-color](http://htmlbook.ru/css/border-color) | Border color |
 | borderStyle | [border-style](http://htmlbook.ru/css/border-style) | Border style |
+| margin | [margin](http://htmlbook.ru/css/margin) | Margin area |
+| backgroundImageHover | [background-image](http://htmlbook.ru/css/background-image) | Background image path (hover) |
+| borderColorHover | [border-color](http://htmlbook.ru/css/border-color) | Border color (hover) |
 | fontSizeHover | [font-size](http://htmlbook.ru/css/font-size) | Font size (hover) |
 | colorHover | [color](http://htmlbook.ru/css/color) | Font color (hover) |
 | backgroundColorHover | [background-color](http://htmlbook.ru/css/background-color) | Background color (hover) |
@@ -241,6 +247,7 @@ Message input field.
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
+| submitButtonOpacity | [opacity](http://htmlbook.ru/css/opacity) | Submit button opacity |
 | submitButtonDisplay | [display](http://htmlbook.ru/css/display) | Submit button display type |
 | submitButtonRight | [right](http://htmlbook.ru/css/right) | Submit button right offset |
 | submitButtonTop | [top](http://htmlbook.ru/css/top) | Submit button top offset |
@@ -387,6 +394,21 @@ Chat closing button.
 | backgroundImage | [background-image](http://htmlbook.ru/css/background-image) | Background image path |
 | backgroundImageHover | [background-image](http://htmlbook.ru/css/background-image) | Background image path (hover) |
 
+#### DateBar
+
+Messages date
+
+| Setting name | CSS property | Description |
+|----------------------------------|--------------------------------|---------------------------------|
+| color | [color](http://htmlbook.ru/css/color) | Font color |
+| fontWeight | [font-weight](http://htmlbook.ru/css/font-weight) | Font weight |
+| fontFamily | [font-family](http://htmlbook.ru/css/font-family) | Font family |
+| fontSize | [font-size](http://htmlbook.ru/css/font-size) | Font size |
+| padding | [padding](http://htmlbook.ru/css/padding) | Padding area |
+| borderRadius | [border-radius](http://htmlbook.ru/css/border-radius) | Border radius |
+| boxShadow | [box-shadow](http://htmlbook.ru/css/box-shadow) | Shadow |
+| backgroundColor | [background-color](http://htmlbook.ru/css/background-color) | Background color |
+
 #### Emoji
 
 ![Emoji](assets/en/Emoji.png)
@@ -405,6 +427,7 @@ Emoji button settings
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
+| opacity | [opacity](http://htmlbook.ru/css/opacity) | Opacity |
 | borderColor | [border-color](http://htmlbook.ru/css/border-color) | Border color |
 | borderLeftWidth | [border-left-width](http://htmlbook.ru/css/border-left-width) | Left border width |
 | backgroundSize | [background-size](http://htmlbook.ru/css/background-size) | Button image size |
@@ -479,16 +502,9 @@ Outgoing message
 | borderTopRightRadius | [border-top-right-radius](http://htmlbook.ru/css/border-top-right-radius) | Top right border radius |
 | borderBottomRightRadius | [border-bottom-right-radius](http://htmlbook.ru/css/border-bottom-right-radius) | Bottom right border radius |
 | pointerDisplay | [display](http://htmlbook.ru/css/display) | Pointer display type |
-| dateFontFamily | [font-family](http://htmlbook.ru/css/font-family) | Sending date font family |
-| dateFontSize | [font-size](http://htmlbook.ru/css/font-size) | Sending date font size |
-| dateColor | [color](http://htmlbook.ru/css/color) | Sending date font color |
-| dateAlign | [text-align](http://htmlbook.ru/css/text-align) | Sending date text alignment |
 | marginTop | [margin-top](http://htmlbook.ru/css/margin-top) | Margin top |
 | quoteColor | [color](http://htmlbook.ru/css/color) | Quote font color |
 | quoteFontSize | [font-size](http://htmlbook.ru/css/font-size) | Quote font size |
-| quoteDateFontFamily | [font-family](http://htmlbook.ru/css/font-family) | Quote date font family |
-| quoteDateFontSize | [font-size](http://htmlbook.ru/css/font-size) | Quote date font size |
-| quoteDateColor | [color](http://htmlbook.ru/css/color) | Quote date font color |
 | quoteBorderColor | [border-color](http://htmlbook.ru/css/border-color) | Quote border color |
 | addQuoteImage | [background-image](http://htmlbook.ru/css/background-image) | Path to quote button image |
 | attachmentImageWidth | [width](http://htmlbook.ru/css/width) | Attached image width |
@@ -503,6 +519,8 @@ Outgoing message
 | linkFontSize | [font-size](http://htmlbook.ru/css/font-size) | Link font size |
 | linkColor | [color](http://htmlbook.ru/css/color) | Link font color |
 | linkFontWeight | [font-weight](http://htmlbook.ru/css/font-weight) | Link font weight |
+| attachmentIcon | [background-image](http://htmlbook.ru/css/background-image) | Attachment icon |
+| attachmentIconHover | [background-image](http://htmlbook.ru/css/background-image) | Attachment icon (hover) |
 
 #### MessageOperator
 
@@ -528,6 +546,7 @@ Incoming messages
 | notificationJoinNameFontWeight | [font-weight](http://htmlbook.ru/css/font-weight) | Font weight of operator's name in the notification "Operator has joined" |
 | notificationJoinTextDisplay | [display](http://htmlbook.ru/css/display) | Display type of message in the notification "Operator has joined" |
 | notificationJoinTextColor | [color](http://htmlbook.ru/css/color) | Text color of message in the notification "Operator has joined" |
+| notificationJoinTextFontSize | [font-size](http://htmlbook.ru/css/font-size) | Font size of message in the notification "Operator has joined" |
 | notificationJoinDateDisplay | [display](http://htmlbook.ru/css/display) | Display type of date in the notification "Operator has joined" |
 | notificationJoinDateFontSize | [font-size](http://htmlbook.ru/css/font-size) | Font size of date in the notification "Operator has joined" |
 | notificationJoinDateColor | [color](http://htmlbook.ru/css/color) | Text color of date in the notification "Operator has joined" |
@@ -544,6 +563,7 @@ Incoming messages
 | notificationLeftNameFontWeight | [font-weight](http://htmlbook.ru/css/font-weight) | Font weight of operator's name in the notification "Operator has left" |
 | notificationLeftTextDisplay | [display](http://htmlbook.ru/css/display) | Display type of message in the notification "Operator has left" |
 | notificationLeftTextColor | [color](http://htmlbook.ru/css/color) | Text color of message in the notification "Operator has left" |
+| notificationLeftTextFontSize | [font-size](http://htmlbook.ru/css/font-size) | Font size of message in the notification "Operator has left" |
 | notificationLeftDateDisplay | [display](http://htmlbook.ru/css/display) | Display type of date in the notification "Operator has left" |
 | notificationLeftDateFontSize | [font-size](http://htmlbook.ru/css/font-size) | Font size of date in the notification "Operator has left" |
 | notificationLeftDateColor | [color](http://htmlbook.ru/css/color) | Text color of date in the notification "Operator has left" |
@@ -564,18 +584,12 @@ Incoming messages
 | borderBottomRightRadius | [border-bottom-right-radius](http://htmlbook.ru/css/border-bottom-right-radius) | Bottom right border radius |
 | pointerType | - | Pointer type. Valid values: "1", "2" |
 | pointerDisplay | [display](http://htmlbook.ru/css/display) | Pointer display type |
-| dateFontFamily | [font-family](http://htmlbook.ru/css/font-family) | Sending date font family |
-| dateFontSize | [font-size](http://htmlbook.ru/css/font-size) | Sending date font size |
-| dateColor | [color](http://htmlbook.ru/css/color) | Sending date font color |
-| dateAlign | [text-align](http://htmlbook.ru/css/text-align) | Sending date text alignment |
 | marginTop | [margin-top](http://htmlbook.ru/css/margin-top) | Margin top |
 | quoteColor | [color](http://htmlbook.ru/css/color) | Quote font color |
 | quoteFontSize | [font-size](http://htmlbook.ru/css/font-size) | Quote font size |
-| quoteDateFontFamily | [font-family](http://htmlbook.ru/css/font-family) | Quote date font family |
-| quoteDateFontSize | [font-size](http://htmlbook.ru/css/font-size) | Quote date font size |
-| quoteDateColor | [color](http://htmlbook.ru/css/color) | Quote date font color |
 | quoteBorderColor | [border-color](http://htmlbook.ru/css/border-color) | Quote border color |
 | addQuoteImage | [background-image](http://htmlbook.ru/css/background-image) | Path to quote button image |
+| attachmentImageType | - | Display type of attached image: "compact" (default), "full". |
 | attachmentImageWidth | [width](http://htmlbook.ru/css/width) | Attached image width |
 | attachmentImageHeight | [height](http://htmlbook.ru/css/height) | Attached image height |
 | attachmentImagePadding | [padding](http://htmlbook.ru/css/padding) | Padding area of message with attached image |
@@ -585,6 +599,20 @@ Incoming messages
 | linkFontSize | [font-size](http://htmlbook.ru/css/font-size) | Link font size |
 | linkColor | [color](http://htmlbook.ru/css/color) | Link font color |
 | linkFontWeight | [font-weight](http://htmlbook.ru/css/font-weight) | Link font weight |
+| attachmentIcon | [background-image](http://htmlbook.ru/css/background-image) | Attachment icon |
+| attachmentIconHover | [background-image](http://htmlbook.ru/css/background-image) | Attachment icon (hover) |
+
+#### MessageTime
+
+Message time
+
+| Setting name | CSS property | Description |
+|----------------------------------|--------------------------------|---------------------------------|
+| color | [color](http://htmlbook.ru/css/color) | Font color |
+| fontWeight | [font-weight](http://htmlbook.ru/css/font-weight) | Font weight |
+| fontFamily | [font-family](http://htmlbook.ru/css/font-family) | Font family |
+| fontSize | [font-size](http://htmlbook.ru/css/font-size) | Font size |
+| top | [top](http://htmlbook.ru/css/top) | Top offset |
 
 #### Offline
 
@@ -600,7 +628,7 @@ Connection error
 | textColor | [color](http://htmlbook.ru/css/color) | Main text color |
 | textFontSize | [font-size](http://htmlbook.ru/css/font-size) | Main text font size |
 | textFontFamily | [font-family](http://htmlbook.ru/css/font-family) | Main text font family |
-| subtextFontWeight | [font-weight](http://htmlbook.ru/css/font-weight) | Main text font weight |
+| textFontWeight | [font-weight](http://htmlbook.ru/css/font-weight) | Main text font weight |
 | subtextColor | [color](http://htmlbook.ru/css/color) | Additional text font color |
 | subtextFontSize | [font-size](http://htmlbook.ru/css/font-size) | Additional text font size |
 | subtextFontFamily | [font-family](http://htmlbook.ru/css/font-family) | Additional text font family |
@@ -631,6 +659,7 @@ Attachments and quotes preview area
 | color | [color](http://htmlbook.ru/css/color) | Text color |
 | fontSize | [font-size](http://htmlbook.ru/css/font-size) | Font size |
 | fontFamily | [font-family](http://htmlbook.ru/css/font-family) | Font family |
+| attachmentIcon | [background-image](http://htmlbook.ru/css/background-image) | Document attachment icon |
 | buttonBackgroundImage | [background-image](http://htmlbook.ru/css/background-image) | Close button image path |
 | buttonWidth | [width](http://htmlbook.ru/css/width) | Close button width |
 | buttonHeight | [height](http://htmlbook.ru/css/height) | Close button height |
@@ -645,10 +674,6 @@ Attachments and quotes preview area
 | quotedMessageColor | [color](http://htmlbook.ru/css/color) | Quoted message font color |
 | quotedMessageFontSize | [font-size](http://htmlbook.ru/css/font-size) | Quoted message font size |
 | quotedMessageFontWeight | [font-weight](http://htmlbook.ru/css/font-weight) | Quoted message font weight |
-| dateFontFamily | [font-family](http://htmlbook.ru/css/font-family) | Date font family |
-| dateFontSize | [font-size](http://htmlbook.ru/css/font-size) | Date font size |
-| dateColor | [color](http://htmlbook.ru/css/color) | Date font color |
-| dateFontWeight | [font-weight](http://htmlbook.ru/css/font-weight) | Date font weight |
 | linkFontFamily | [font-family](http://htmlbook.ru/css/font-family) | Link font family |
 | linkFontSize | [font-size](http://htmlbook.ru/css/font-size) | Link font size |
 | linkColor | [color](http://htmlbook.ru/css/color) | Link font color |
@@ -721,6 +746,8 @@ Notification about operator typing
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
 | avatarDisplay | [display](http://htmlbook.ru/css/display) | Avatar display type |
+| color | [color](http://htmlbook.ru/css/color) | Font color |
+| opacity | [opacity](http://htmlbook.ru/css/opacity) | Text opacity |
 | fontSize | [font-size](http://htmlbook.ru/css/font-size) | Font size |
 | containerPadding | [padding](http://htmlbook.ru/css/padding) | Block padding area |
 | containerBackground | [background](http://htmlbook.ru/css/background) | Block background color |
