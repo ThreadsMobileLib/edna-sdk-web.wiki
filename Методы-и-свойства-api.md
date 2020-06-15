@@ -15,6 +15,9 @@
 	* [`SDK API ThreadsWidget.onLoad(callback)`](#`sdk-api-threadswidgetonloadcallback`)
 		* [Параметры](#Параметры)
 		* [Пример](#Пример)
+	* [`SDK API ThreadsWidget.on(event, callback)`](#`sdk-api-threadswidgetonevent,-callback`)
+		* [Параметры](#Параметры)
+			* [Для event аргумента могут использоваться следующие имена событий](#Для-event-аргумента-могут-использоваться-следующие-имена-событий)
 	* [`SDK API ThreadsWidget.setLocale('localeCode')`](#`sdk-api-threadswidgetsetlocale'localecode'`)
 		* [Пример](#Пример)
 	* [`SDK API ThreadsWidget.reInit([Object])`](#`sdk-api-threadswidgetreinit[object]`)
@@ -106,6 +109,38 @@ ThreadsWidget.onLoad(function() {
     // remove preloaders etc.
 })
 ```
+
+#### `SDK API ThreadsWidget.on(event, callback)`
+
+Метод позволяет установить обработчики событий. Устанавливать обработчики событий необходимо после инициализации используя метод `ThreadsWidget.onLoad(callback)`
+
+##### Параметры
+
+`callback` - функция, которая будет выполнена при наступлении события
+
+`event` - наименование события
+
+###### Для event аргумента могут использоваться следующие имена событий
+
+`hideChat` - событие наступает при скрытии контейнера чата
+
+`showChat` - событие наступает при появлении контейнера чата
+
+`closeChat` - событие наступает при закрытии чата
+
+`openChat` - событие наступает при открытии чата
+
+`showInviteMessage` - событие наступает при появлении приветственного сообщения
+
+`hideInviteMessage` - событие наступает при скрытии приветственного сообщения
+
+`changeOperationMode` - событие наступает при изменении режима работы чата. После наступление события вызовется обработчик в который будут переданы данные. 
+```js
+{ 
+    isNowInactive: Boolean - Принимает значение true/false, если наступило событие когда чат стал не актиывным/активным, согласно настройкам режима работы чата
+}
+``` 
+
 
 #### `SDK API ThreadsWidget.setLocale('localeCode')`
 

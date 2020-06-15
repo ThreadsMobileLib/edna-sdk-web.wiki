@@ -15,6 +15,9 @@
 	* [`SDK API ThreadsWidget.onLoad(callback)`](#`sdk-api-threadswidgetonloadcallback`)
 		* [Parameters](#parameters)
 		* [Example](#example)
+	* [`SDK API ThreadsWidget.on(event, callback)`](#`sdk-api-threadswidgetonevent,-callback`)
+		* [Parameters](#parameters)
+			* [For the event name you can set the following](#for-the-event-name-you-can-set-the-following)
 	* [`SDK API ThreadsWidget.setLocale(locale)`](#`sdk-api-threadswidgetsetlocalelocale`)
 		* [Example](#example)
 
@@ -103,6 +106,37 @@ ThreadsWidget.onLoad(function() {
     // remove preloaders etc.
 })
 ```
+
+#### `SDK API ThreadsWidget.on(event, callback)`
+
+This method allows to set an event handler. It is necessary to set the event handlers after initializing a web chat with the `ThreadsWidget.onLoad(callback)`
+
+##### Parameters
+
+`callback` - the function what will be executed by the event occurrence
+
+`event` - event name
+
+###### For the event name you can set the following
+
+`hideChat` -  this event occurs when the chat container is hiding
+
+`showChat` - this event occurs when the chat container is showing
+
+`closeChat` - this event occurs when the chat is closing (from full chat window into chat-button)
+
+`openChat` - this event occurs when the chat is opening (from chat-button into full chat window)
+
+`showInviteMessage` - this event occurs when an invite message is shown
+
+`hideInviteMessage` - this event occurs when the invite message is disappearing
+
+`changeOperationMode` - this event occurs when operation mode is changed. When an event occurs, handler will be called with data:
+```js
+{ 
+    isNowInactive: Boolean - Get the value true / false, then the web chat should be be hidden or shown according Threads operation mode settings.
+}
+``` 
 
 #### `SDK API ThreadsWidget.setLocale(locale)`
 
