@@ -20,6 +20,8 @@
 			* [For the event name you can set the following](#for-the-event-name-you-can-set-the-following)
 	* [`SDK API ThreadsWidget.setLocale(locale)`](#`sdk-api-threadswidgetsetlocalelocale`)
 		* [Example](#example)
+	* [`SDK API ThreadsWidget.getUnreadCounter()`](#`sdk-api-threadswidgetgetunreadcounter`)
+		* [Пример](#Пример)
 
 ### General info
 
@@ -138,6 +140,9 @@ This method allows to set an event handler. It is necessary to set the event han
 }
 ``` 
 
+`changeUnreadCounter` - this event occurs when count of unread messages is changed. When an event occurs, handler will be called with new counter
+
+
 #### `SDK API ThreadsWidget.setLocale(locale)`
 
 Method changing chat locale language
@@ -146,4 +151,15 @@ Method changing chat locale language
 
 ```js
 ThreadsWidget.setLocale('ru')
+```
+
+
+#### `SDK API ThreadsWidget.getUnreadCounter()`
+
+This method return count of unread messages in widget.
+
+##### Пример
+
+```js
+ThreadsWidget.getUnreadCounter()
 ```

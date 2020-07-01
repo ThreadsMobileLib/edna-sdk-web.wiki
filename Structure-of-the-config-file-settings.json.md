@@ -31,6 +31,7 @@
 * [**webchat/disableQuoting**](#**webchatdisablequoting**)
 * [**webchat/enableGeoRequest**](#**webchatenablegeorequest**)
 * [**webchat/disableWebNotification**](#**webchatdisablewebnotification**)
+* [**webchat/disableFormatSimpleMessages**](#**webchatdisableformatsimplemessages**)
 * [**webchat/chatHeader**](#**webchatchatheader**)
 * [**webchat/chatHeader/hideSearchText**](#**webchatchatheaderhidesearchtext**)
 * [**webchat/chatHeader/showOrganisationUnit**](#**webchatchatheadershoworganisationunit**)
@@ -40,6 +41,7 @@
 * [**webchat/socialLinks/buttons**](#**webchatsociallinksbuttons**)
 * [**webchat/unauthorizedHistory**](#**webchatunauthorizedhistory**)
 * [**webchat/opengraph**](#**webchatopengraph**)
+* [**webchat/apiUrl**](#**webchatapiurl**)
 
 Attribute | Description | Default value
 --- | --- | ---
@@ -49,7 +51,7 @@ Widget core (Javascript-file)
 
 *По умолчанию:*
 ```
-"../../threadswidget-3.24.0.min.js"
+"../../threadswidget-3.25.1.min.js"
 ```
 
 ---
@@ -60,7 +62,7 @@ Path to the CSS-file with widget styles
 
 *По умолчанию:*
 ```
-"../../threadswidget-3.24.0.min.css"
+"../../threadswidget-3.25.1.min.css"
 ```
 
 ---
@@ -425,6 +427,17 @@ false
 
 ---
 
+### **webchat/disableFormatSimpleMessages**
+
+Disable markdown parsing and formatting for messages (exclude bot markdown messages) (`true`/`false`).
+
+*По умолчанию:*
+```
+false
+```
+
+---
+
 ### **webchat/chatHeader**
 
 Widget header
@@ -545,6 +558,17 @@ Setting for OpenGraph protocol, that get preview of inline links in message text
 *По умолчанию:*
 ```
 <URL_TO_DATASTORE>/opengraph?href=
+```
+
+---
+
+### **webchat/apiUrl**
+
+Address for API requests
+
+*По умолчанию:*
+```
+<URL_TO_DATASTORE>
 ```
 
 ---

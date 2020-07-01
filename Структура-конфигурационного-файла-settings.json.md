@@ -31,6 +31,7 @@
 * [**webchat/disableQuoting**](#**webchatdisablequoting**)
 * [**webchat/enableGeoRequest**](#**webchatenablegeorequest**)
 * [**webchat/disableWebNotification**](#**webchatdisablewebnotification**)
+* [**webchat/disableFormatSimpleMessages**](#**webchatdisableformatsimplemessages**)
 * [**webchat/chatHeader**](#**webchatchatheader**)
 * [**webchat/chatHeader/hideSearchText**](#**webchatchatheaderhidesearchtext**)
 * [**webchat/chatHeader/showOrganisationUnit**](#**webchatchatheadershoworganisationunit**)
@@ -40,6 +41,7 @@
 * [**webchat/socialLinks/buttons**](#**webchatsociallinksbuttons**)
 * [**webchat/unauthorizedHistory**](#**webchatunauthorizedhistory**)
 * [**webchat/opengraph**](#**webchatopengraph**)
+* [**webchat/apiUrl**](#**webchatapiurl**)
 
 ### **filename**
 
@@ -47,7 +49,7 @@
 
 *По умолчанию:*
 ```
-"../../threadswidget-3.24.0.min.js"
+"../../threadswidget-3.25.1.min.js"
 ```
 
 ---
@@ -58,7 +60,7 @@
 
 *По умолчанию:*
 ```
-"../../threadswidget-3.24.0.min.css"
+"../../threadswidget-3.25.1.min.css"
 ```
 
 ---
@@ -423,6 +425,17 @@ false
 
 ---
 
+### **webchat/disableFormatSimpleMessages**
+
+Отключение форматирование для сообщений (все, кроме сообщений бота содержащих markdown) (`true`/`false`).
+
+*По умолчанию:*
+```
+false
+```
+
+---
+
 ### **webchat/chatHeader**
 
 Настройка [шапки Чата](Настройка-темы-оформления#chatheader)
@@ -543,6 +556,17 @@ false
 *По умолчанию:*
 ```
 <URL_TO_DATASTORE>/opengraph?href=
+```
+
+---
+
+### **webchat/apiUrl**
+
+Настройка адреса для API запросов
+
+*По умолчанию:*
+```
+<URL_TO_DATASTORE>
 ```
 
 ---

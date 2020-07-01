@@ -13,6 +13,7 @@
 	* [ChatHeader](#chatheader)
 	* [ChatInput](#chatinput)
 	* [ChatInvite](#chatinvite)
+	* [ChatMessagesBadge](#chatmessagesbadge)
 	* [ChatPoll](#chatpoll)
 	* [ChatWelcome](#chatwelcome)
 	* [CloseButton](#closebutton)
@@ -283,15 +284,32 @@ Invitation bubble
 | color | [color](http://htmlbook.ru/css/color) | Text color |
 | fontFamily | [font-family](http://htmlbook.ru/css/font-family) | Font family |
 | fontSize | [font-size](http://htmlbook.ru/css/font-size) | Font size |
-| borderRadius | [border-radius](http://htmlbook.ru/css/border-radius) | Bubble border radius |
+| padding | [padding](http://htmlbook.ru/css/padding) | Padding area |
+| maxWidth | [max-width](http://htmlbook.ru/css/max-width) | Maximum width |
 | backgroundColor | [background-color](http://htmlbook.ru/css/background-color) | Bubble background color |
-| boxShadow | [box-shadow](http://htmlbook.ru/css/box-shadow) | Shadow |
+| filter | [filter](http://htmlbook.ru/css/filter) | Filter |
 | height | [height](http://htmlbook.ru/css/height) | Height |
 | width | [width](http://htmlbook.ru/css/width) | Width |
 | right | [right](http://htmlbook.ru/css/right) | Distance between the element's right edge and the page's right edge |
 | bottom | [bottom](http://htmlbook.ru/css/bottom) | Distance between the element's bottom edge and the page's bottom edge |
 | buttonColor | [color](http://htmlbook.ru/css/color) | Close button foreground color |
 | buttonBackgroundColor | [background-color](http://htmlbook.ru/css/background-color) | Close button background color |
+
+#### ChatMessagesBadge
+
+Chat button badge with new messages counter
+
+| Setting name | CSS property | Description |
+|----------------------------------|--------------------------------|---------------------------------|
+| color | [color](http://htmlbook.ru/css/color) | Text color |
+| fontFamily | [font-family](http://htmlbook.ru/css/font-family) | Font family |
+| fontSize | [font-size](http://htmlbook.ru/css/font-size) | Font size |
+| backgroundColor | [background-color](http://htmlbook.ru/css/background-color) | Bubble background color |
+| height | [height](http://htmlbook.ru/css/height) | Height |
+| width | [width](http://htmlbook.ru/css/width) | Width |
+| right | [right](http://htmlbook.ru/css/right) | Distance between the element's right edge and the page's right edge |
+| bottom | [bottom](http://htmlbook.ru/css/bottom) | Distance between the element's bottom edge and the page's bottom edge |
+| padding | [padding](http://htmlbook.ru/css/padding) | Badge inner paddings |
 
 #### ChatPoll
 
@@ -520,6 +538,7 @@ Outgoing message
 | linkColor | [color](http://htmlbook.ru/css/color) | Link font color |
 | linkFontWeight | [font-weight](http://htmlbook.ru/css/font-weight) | Link font weight |
 | attachmentIcon | [background-image](http://htmlbook.ru/css/background-image) | Attachment icon |
+| attachmentIconSize | [background-size](http://htmlbook.ru/css/background-size) | Attachment icon size |
 | attachmentIconHover | [background-image](http://htmlbook.ru/css/background-image) | Attachment icon (hover) |
 
 #### MessageOperator
@@ -600,6 +619,7 @@ Incoming messages
 | linkColor | [color](http://htmlbook.ru/css/color) | Link font color |
 | linkFontWeight | [font-weight](http://htmlbook.ru/css/font-weight) | Link font weight |
 | attachmentIcon | [background-image](http://htmlbook.ru/css/background-image) | Attachment icon |
+| attachmentIconSize | [background-size](http://htmlbook.ru/css/background-size) | Attachment icon size |
 | attachmentIconHover | [background-image](http://htmlbook.ru/css/background-image) | Attachment icon (hover) |
 
 #### MessageTime

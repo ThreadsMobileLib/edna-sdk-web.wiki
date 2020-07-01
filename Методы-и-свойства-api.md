@@ -23,6 +23,8 @@
 	* [`SDK API ThreadsWidget.reInit([Object])`](#`sdk-api-threadswidgetreinit[object]`)
 		* [Пример перехода в неавторизованный режим](#Пример-перехода-в-неавторизованный-режим)
 		* [Пример перехода в авторизованный режим](#Пример-перехода-в-авторизованный-режим)
+	* [`SDK API ThreadsWidget.getUnreadCounter()`](#`sdk-api-threadswidgetgetunreadcounter`)
+		* [Пример](#Пример)
 
 ### Общая информация
 
@@ -141,6 +143,8 @@ ThreadsWidget.onLoad(function() {
 }
 ``` 
 
+`changeUnreadCounter` - событие наступает при появлении непрочитанных сообщений в чате. В обработчик будет передано количество непрочитанных сообщений. 
+
 
 #### `SDK API ThreadsWidget.setLocale('localeCode')`
 
@@ -170,4 +174,15 @@ ThreadsWidget.reInit({
 ThreadsWidget.reInit({
 	clientId: 'h5lkdj3dxdkjdn123oxsdmvkaffqef'
 })
+```
+
+
+#### `SDK API ThreadsWidget.getUnreadCounter()`
+
+Метод возвращает количество непрочитанных сообщений в виджете
+
+##### Пример
+
+```js
+ThreadsWidget.getUnreadCounter()
 ```
