@@ -1,30 +1,30 @@
 #### Содержание
-* [Общая информация](#Общая-информация)
-* [Управление видимостью виджета](#Управление-видимостью-виджета)
-	* [`SDK API ThreadsWidget.showChat()`](#`sdk-api-threadswidgetshowchat`)
-		* [Пример](#Пример)
-	* [`SDK API ThreadsWidget.hideChat()`](#`sdk-api-threadswidgethidechat`)
-		* [Пример](#Пример)
-	* [`SDK API ThreadsWidget.onHideChat(callback)`](#`sdk-api-threadswidgetonhidechatcallback`)
-		* [Параметры](#Параметры)
-		* [Пример](#Пример)
-	* [`SDK API ThreadsWidget.version()`](#`sdk-api-threadswidgetversion`)
-		* [Пример](#Пример)
-	* [`SDK API ThreadsWidget.commitHash()`](#`sdk-api-threadswidgetcommithash`)
-		* [Пример](#Пример)
-	* [`SDK API ThreadsWidget.onLoad(callback)`](#`sdk-api-threadswidgetonloadcallback`)
-		* [Параметры](#Параметры)
-		* [Пример](#Пример)
-	* [`SDK API ThreadsWidget.on(event, callback)`](#`sdk-api-threadswidgetonevent,-callback`)
-		* [Параметры](#Параметры)
-			* [Для event аргумента могут использоваться следующие имена событий](#Для-event-аргумента-могут-использоваться-следующие-имена-событий)
-	* [`SDK API ThreadsWidget.setLocale('localeCode')`](#`sdk-api-threadswidgetsetlocale'localecode'`)
-		* [Пример](#Пример)
-	* [`SDK API ThreadsWidget.reInit([Object])`](#`sdk-api-threadswidgetreinit[object]`)
-		* [Пример перехода в неавторизованный режим](#Пример-перехода-в-неавторизованный-режим)
-		* [Пример перехода в авторизованный режим](#Пример-перехода-в-авторизованный-режим)
-	* [`SDK API ThreadsWidget.getUnreadCounter()`](#`sdk-api-threadswidgetgetunreadcounter`)
-		* [Пример](#Пример)
+* [Общая информация](#общая-информация)
+* [Управление видимостью виджета](#управление-видимостью-виджета)
+	* [`SDK API ThreadsWidget.showChat()`](#sdk-api-threadswidgetshowchat)
+		* [Пример](#пример)
+	* [`SDK API ThreadsWidget.hideChat()`](#sdk-api-threadswidgethidechat)
+		* [Пример](#пример)
+	* [`SDK API ThreadsWidget.onHideChat(callback)`](#sdk-api-threadswidgetonhidechatcallback)
+		* [Параметры](#параметры)
+		* [Пример](#пример)
+	* [`SDK API ThreadsWidget.version()`](#sdk-api-threadswidgetversion)
+		* [Пример](#пример)
+	* [`SDK API ThreadsWidget.commitHash()`](#sdk-api-threadswidgetcommithash)
+		* [Пример](#пример)
+	* [`SDK API ThreadsWidget.onLoad(callback)`](#sdk-api-threadswidgetonloadcallback)
+		* [Параметры](#параметры)
+		* [Пример](#пример)
+	* [`SDK API ThreadsWidget.on(event, callback)`](#sdk-api-threadswidgetonevent-callback)
+		* [Параметры](#параметры)
+			* [Для event аргумента могут использоваться следующие имена событий](#для-event-аргумента-могут-использоваться-следующие-имена-событий)
+	* [`SDK API ThreadsWidget.setLocale('localeCode')`](#sdk-api-threadswidgetsetlocalelocalecode)
+		* [Пример](#пример)
+	* [`SDK API ThreadsWidget.reInit([Object])`](#sdk-api-threadswidgetreinit[object])
+		* [Пример перехода в неавторизованный режим](#пример-перехода-в-неавторизованный-режим)
+		* [Пример перехода в авторизованный режим](#пример-перехода-в-авторизованный-режим)
+	* [`SDK API ThreadsWidget.getUnreadCounter()`](#sdk-api-threadswidgetgetunreadcounter)
+		* [Пример](#пример)
 
 ### Общая информация
 
@@ -32,7 +32,7 @@
 
 ### Управление видимостью виджета
 
-Нижеприведенные методы предназначены для управления видимостью Чата. Их следует использовать в случае, когда вместо [стандартной стартовой кнопки](Настройка-темы-оформления#chatbutton) используется другой способ (например, пользовательская стартовая кнопка) чтобы показать/скрыть Чат. Для переключения Чата в режим без стандартной стартовой кнопки нужно установить в [конфигурации Чата](Структура-конфигурационного-файла-settings.json) параметр `isContainerHidden` в значение `true`:
+Нижеприведенные методы предназначены для управления видимостью Чата. Их следует использовать в случае, когда вместо [стандартной стартовой кнопки](настройка-темы-оформления#chatbutton) используется другой способ (например, пользовательская стартовая кнопка) чтобы показать/скрыть Чат. Для переключения Чата в режим без стандартной стартовой кнопки нужно установить в [конфигурации Чата](Структура-конфигурационного-файла-settings.json) параметр `isContainerHidden` в значение `true`:
 
 ```json
 "isContainerHidden": true

@@ -1,47 +1,47 @@
 #### Table of contents
-* [**filename**](#**filename**)
-* [**style**](#**style**)
-* [**webchat/locale**](#**webchatlocale**)
-* [**webchat/locales**](#**webchatlocales**)
-* [**webchat/connectDelay**](#**webchatconnectdelay**)
-* [**webchat/wsReconnectType**](#**webchatwsreconnecttype**)
-* [**webchat/wsMaxRetries**](#**webchatwsmaxretries**)
-* [**webchat/wsRetryTimeoutMs**](#**webchatwsretrytimeoutms**)
-* [**webchat/allowedTypes**](#**webchatallowedtypes**)
-* [**webchat/package, webchat/uid**](#**webchatpackage,-webchatuid**)
-* [**webchat/hideWelcome**](#**webchathidewelcome**)
-* [**webchat/maximizeOnInit**](#**webchatmaximizeoninit**)
-* [**webchat/disableInputOnQuickReplies**](#**webchatdisableinputonquickreplies**)
-* [**webchat/welcomeForm**](#**webchatwelcomeform**)
-* [**webchat/appMarker**](#**webchatappmarker**)
-* [**webchat/clientId**](#**webchatclientid**)
-* [**webchat/clientData**](#**webchatclientdata**)
-* [**webchat/signature**](#**webchatsignature**)
-* [**webchat/checkURL**](#**webchatcheckurl**)
-* [**webchat/datastore**](#**webchatdatastore**)
-* [**webchat/schedule**](#**webchatschedule**)
-* [**webchat/schedule/interval**](#**webchatscheduleinterval**)
-* [**webchat/inactivityForm**](#**webchatinactivityform**)
-* [**webchat/activePages**](#**webchatactivepages**)
-* [**webchat/history**](#**webchathistory**)
-* [**webchat/cloudStorage**](#**webchatcloudstorage**)
-* [**webchat/webNotification**](#**webchatwebnotification**)
-* [**webchat/webNotification/title**](#**webchatwebnotificationtitle**)
-* [**webchat/webNotification/icon**](#**webchatwebnotificationicon**)
-* [**webchat/disableQuoting**](#**webchatdisablequoting**)
-* [**webchat/enableGeoRequest**](#**webchatenablegeorequest**)
-* [**webchat/disableWebNotification**](#**webchatdisablewebnotification**)
-* [**webchat/disableFormatSimpleMessages**](#**webchatdisableformatsimplemessages**)
-* [**webchat/chatHeader**](#**webchatchatheader**)
-* [**webchat/chatHeader/hideSearchText**](#**webchatchatheaderhidesearchtext**)
-* [**webchat/chatHeader/showOrganisationUnit**](#**webchatchatheadershoworganisationunit**)
-* [**webchat/isContainerHidden**](#**webchatiscontainerhidden**)
-* [**webchat/socialLinks**](#**webchatsociallinks**)
-* [**webchat/socialLinks/visible**](#**webchatsociallinksvisible**)
-* [**webchat/socialLinks/buttons**](#**webchatsociallinksbuttons**)
-* [**webchat/unauthorizedHistory**](#**webchatunauthorizedhistory**)
-* [**webchat/opengraph**](#**webchatopengraph**)
-* [**webchat/apiUrl**](#**webchatapiurl**)
+* [**filename**](#filename)
+* [**style**](#style)
+* [**webchat/locale**](#webchatlocale)
+* [**webchat/locales**](#webchatlocales)
+* [**webchat/connectDelay**](#webchatconnectdelay)
+* [**webchat/wsReconnectType**](#webchatwsreconnecttype)
+* [**webchat/wsMaxRetries**](#webchatwsmaxretries)
+* [**webchat/wsRetryTimeoutMs**](#webchatwsretrytimeoutms)
+* [**webchat/allowedTypes**](#webchatallowedtypes)
+* [**webchat/package, webchat/uid**](#webchatpackage-webchatuid)
+* [**webchat/hideWelcome**](#webchathidewelcome)
+* [**webchat/maximizeOnInit**](#webchatmaximizeoninit)
+* [**webchat/disableInputOnQuickReplies**](#webchatdisableinputonquickreplies)
+* [**webchat/welcomeForm**](#webchatwelcomeform)
+* [**webchat/appMarker**](#webchatappmarker)
+* [**webchat/clientId**](#webchatclientid)
+* [**webchat/clientData**](#webchatclientdata)
+* [**webchat/signature**](#webchatsignature)
+* [**webchat/checkURL**](#webchatcheckurl)
+* [**webchat/datastore**](#webchatdatastore)
+* [**webchat/schedule**](#webchatschedule)
+* [**webchat/schedule/interval**](#webchatscheduleinterval)
+* [**webchat/inactivityForm**](#webchatinactivityform)
+* [**webchat/activePages**](#webchatactivepages)
+* [**webchat/history**](#webchathistory)
+* [**webchat/cloudStorage**](#webchatcloudstorage)
+* [**webchat/webNotification**](#webchatwebnotification)
+* [**webchat/webNotification/title**](#webchatwebnotificationtitle)
+* [**webchat/webNotification/icon**](#webchatwebnotificationicon)
+* [**webchat/disableQuoting**](#webchatdisablequoting)
+* [**webchat/enableGeoRequest**](#webchatenablegeorequest)
+* [**webchat/disableWebNotification**](#webchatdisablewebnotification)
+* [**webchat/disableFormatSimpleMessages**](#webchatdisableformatsimplemessages)
+* [**webchat/chatHeader**](#webchatchatheader)
+* [**webchat/chatHeader/hideSearchText**](#webchatchatheaderhidesearchtext)
+* [**webchat/chatHeader/showOrganisationUnit**](#webchatchatheadershoworganisationunit)
+* [**webchat/isContainerHidden**](#webchatiscontainerhidden)
+* [**webchat/socialLinks**](#webchatsociallinks)
+* [**webchat/socialLinks/visible**](#webchatsociallinksvisible)
+* [**webchat/socialLinks/buttons**](#webchatsociallinksbuttons)
+* [**webchat/unauthorizedHistory**](#webchatunauthorizedhistory)
+* [**webchat/opengraph**](#webchatopengraph)
+* [**webchat/apiUrl**](#webchatapiurl)
 
 Attribute | Description | Default value
 --- | --- | ---
@@ -51,7 +51,7 @@ Widget core (Javascript-file)
 
 *По умолчанию:*
 ```
-"../../threadswidget-3.25.1.min.js"
+"../../threadswidget-3.26.0.min.js"
 ```
 
 ---
@@ -62,7 +62,7 @@ Path to the CSS-file with widget styles
 
 *По умолчанию:*
 ```
-"../../threadswidget-3.25.1.min.css"
+"../../threadswidget-3.26.0.min.css"
 ```
 
 ---

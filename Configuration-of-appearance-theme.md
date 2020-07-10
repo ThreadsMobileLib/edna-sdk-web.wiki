@@ -304,12 +304,14 @@ Chat button badge with new messages counter
 | color | [color](http://htmlbook.ru/css/color) | Text color |
 | fontFamily | [font-family](http://htmlbook.ru/css/font-family) | Font family |
 | fontSize | [font-size](http://htmlbook.ru/css/font-size) | Font size |
+| lineHeight | [line-height](http://htmlbook.ru/css/line-height) | Line height |
 | backgroundColor | [background-color](http://htmlbook.ru/css/background-color) | Bubble background color |
 | height | [height](http://htmlbook.ru/css/height) | Height |
 | width | [width](http://htmlbook.ru/css/width) | Width |
 | right | [right](http://htmlbook.ru/css/right) | Distance between the element's right edge and the page's right edge |
 | bottom | [bottom](http://htmlbook.ru/css/bottom) | Distance between the element's bottom edge and the page's bottom edge |
 | padding | [padding](http://htmlbook.ru/css/padding) | Badge inner paddings |
+| borderRadius | [border-radius](http://htmlbook.ru/css/border-radius) | Border radius |
 
 #### ChatPoll
 
