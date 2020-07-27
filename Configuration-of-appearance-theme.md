@@ -30,6 +30,7 @@
 	* [Preview](#preview)
 	* [QuickQuestions](#quickquestions)
 	* [ScrollButton](#scrollbutton)
+	* [ScrollButtonBadge](#scrollbuttonbadge)
 	* [SocialLinks](#sociallinks)
 	* [Typing](#typing)
 	* [WebView](#webview)
@@ -296,6 +297,8 @@ Invitation bubble
 | buttonBackgroundColor | [background-color](http://htmlbook.ru/css/background-color) | Close button background color |
 
 #### ChatMessagesBadge
+
+![ChatMessagesBadge](assets/en/ChatMessagesBadge.png)
 
 Chat button badge with new messages counter
 
@@ -740,6 +743,20 @@ Button to scroll message history
 | backgroundSize | [background-size](http://htmlbook.ru/css/background-size) | Button image size |
 | backgroundImage | [background-image](http://htmlbook.ru/css/background-image) | Button image path |
 | backgroundColor | [background-color](http://htmlbook.ru/css/background-color) | Button background color |
+
+#### ScrollButtonBadge
+
+Unread messages counter of button to scroll message history
+
+| Setting name | CSS property | Description |
+|----------------------------------|--------------------------------|---------------------------------|
+| color | [color](http://htmlbook.ru/css/color) | Text color |
+| fontFamily | [font-family](http://htmlbook.ru/css/font-family) | Font family |
+| fontSize | [font-size](http://htmlbook.ru/css/font-size) | Font size |
+| backgroundColor | [background-color](http://htmlbook.ru/css/background-color) | Bubble background color |
+| height | [height](http://htmlbook.ru/css/height) | Height |
+| width | [width](http://htmlbook.ru/css/width) | Width |
+| top | [top](http://htmlbook.ru/css/top) | Positioning relative to the top edge of the scroll button |
 
 #### SocialLinks
 
