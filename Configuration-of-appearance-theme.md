@@ -313,7 +313,6 @@ Chat button badge with new messages counter
 | width | [width](http://htmlbook.ru/css/width) | Width |
 | right | [right](http://htmlbook.ru/css/right) | Distance between the element's right edge and the page's right edge |
 | bottom | [bottom](http://htmlbook.ru/css/bottom) | Distance between the element's bottom edge and the page's bottom edge |
-| padding | [padding](http://htmlbook.ru/css/padding) | Badge inner paddings |
 | borderRadius | [border-radius](http://htmlbook.ru/css/border-radius) | Border radius |
 
 #### ChatPoll
