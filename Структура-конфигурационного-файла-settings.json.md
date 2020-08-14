@@ -30,6 +30,7 @@
 * [**webchat/webNotification/icon**](#webchatwebnotificationicon)
 * [**webchat/disableQuoting**](#webchatdisablequoting)
 * [**webchat/enableGeoRequest**](#webchatenablegeorequest)
+* [**webchat/enableIpRequest**](#webchatenableiprequest)
 * [**webchat/disableWebNotification**](#webchatdisablewebnotification)
 * [**webchat/disableFormatSimpleMessages**](#webchatdisableformatsimplemessages)
 * [**webchat/chatHeader**](#webchatchatheader)
@@ -49,7 +50,7 @@
 
 *По умолчанию:*
 ```
-"../../threadswidget-3.27.1.min.js"
+"../../threadswidget-3.28.0.min.js"
 ```
 
 ---
@@ -60,7 +61,7 @@
 
 *По умолчанию:*
 ```
-"../../threadswidget-3.27.1.min.css"
+"../../threadswidget-3.28.0.min.css"
 ```
 
 ---
@@ -410,6 +411,17 @@ false
 *По умолчанию:*
 ```
 false
+```
+
+---
+
+### **webchat/enableIpRequest**
+
+Настройка включения запрос ip адреса (`true`/`false`).
+
+*По умолчанию:*
+```
+true
 ```
 
 ---

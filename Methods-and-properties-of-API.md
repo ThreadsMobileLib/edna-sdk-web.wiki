@@ -21,7 +21,9 @@
 	* [`SDK API ThreadsWidget.setLocale(locale)`](#sdk-api-threadswidgetsetlocalelocale)
 		* [Example](#example)
 	* [`SDK API ThreadsWidget.getUnreadCounter()`](#sdk-api-threadswidgetgetunreadcounter)
-		* [Пример](#пример)
+		* [Example](#example)
+	* [`SDK API ThreadsWidget.setUnavailable([Boolean])`](#sdk-api-threadswidgetsetunavailable[boolean])
+		* [Example](#example)
 
 ### General info
 
@@ -158,8 +160,22 @@ ThreadsWidget.setLocale('ru')
 
 This method return count of unread messages in widget.
 
-##### Пример
+##### Example
 
 ```js
 ThreadsWidget.getUnreadCounter()
+```
+
+#### `SDK API ThreadsWidget.setUnavailable([Boolean])`
+
+The method allows to manage widget visibility.
+Threads provides processing of a business scenarios when the conditions come:
+* after getting call <название вызова> Threads leaves a widget visible, if a client has active thread.
+* after getting call <название вызова> Threads leaves a widget visible and blocks an input field, if a client has an opened widget.
+* All other calls hide the widget.
+
+##### Example
+
+```js
+ThreadsWidget.setUnavailable(true)
 ```

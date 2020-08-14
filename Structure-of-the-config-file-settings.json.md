@@ -30,6 +30,7 @@
 * [**webchat/webNotification/icon**](#webchatwebnotificationicon)
 * [**webchat/disableQuoting**](#webchatdisablequoting)
 * [**webchat/enableGeoRequest**](#webchatenablegeorequest)
+* [**webchat/enableIpRequest**](#webchatenableiprequest)
 * [**webchat/disableWebNotification**](#webchatdisablewebnotification)
 * [**webchat/disableFormatSimpleMessages**](#webchatdisableformatsimplemessages)
 * [**webchat/chatHeader**](#webchatchatheader)
@@ -51,7 +52,7 @@ Widget core (Javascript-file)
 
 *По умолчанию:*
 ```
-"../../threadswidget-3.27.1.min.js"
+"../../threadswidget-3.28.0.min.js"
 ```
 
 ---
@@ -62,7 +63,7 @@ Path to the CSS-file with widget styles
 
 *По умолчанию:*
 ```
-"../../threadswidget-3.27.1.min.css"
+"../../threadswidget-3.28.0.min.css"
 ```
 
 ---
@@ -412,6 +413,17 @@ Location request setting (`true`/`false`).
 *По умолчанию:*
 ```
 false
+```
+
+---
+
+### **webchat/enableIpRequest**
+
+Ip request setting (`true`/`false`).
+
+*По умолчанию:*
+```
+true
 ```
 
 ---

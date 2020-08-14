@@ -25,6 +25,8 @@
 		* [Пример перехода в авторизованный режим](#пример-перехода-в-авторизованный-режим)
 	* [`SDK API ThreadsWidget.getUnreadCounter()`](#sdk-api-threadswidgetgetunreadcounter)
 		* [Пример](#пример)
+	* [`SDK API ThreadsWidget.setUnavailable([Boolean])`](#sdk-api-threadswidgetsetunavailable[boolean])
+		* [Пример](#пример)
 
 ### Общая информация
 
@@ -185,4 +187,19 @@ ThreadsWidget.reInit({
 
 ```js
 ThreadsWidget.getUnreadCounter()
+```
+
+#### `SDK API ThreadsWidget.setUnavailable([Boolean])`
+
+Метод позволяет на лету изменять доступность чата.
+
+При этом Threads обеспечивает обработку бизнес-сценария, при наступлении соответсвующих условий:
+* если был вызов "сделать чат недоступным", когда у клиента активный тред, то threads оставляет чат доступным
+* если был вызов "сделать чат недоступным", когда у клиента не было активного треда, но виджет был развернут - чат остается видимым, но поле ввода не доступно
+* в остальных случаях произойдет скрытие чата
+
+##### Пример
+
+```js
+ThreadsWidget.setUnavailable(true)
 ```
