@@ -1,15 +1,15 @@
 #### Содержание
-* [threadswidget-3.28.2.min.js](#threadswidget-3282minjs)
-* [threadswidget-3.28.2.min.css](#threadswidget-3282mincss)
+* [threadswidget-3.28.3.min.js](#threadswidget-3283minjs)
+* [threadswidget-3.28.3.min.css](#threadswidget-3283mincss)
 * [examples](#examples)
 	* [Standard](#standard)
 	* [Custom button](#custom-button)
 
-### threadswidget-3.28.2.min.js
+### threadswidget-3.28.3.min.js
 
 Главный файл (bundle) приложения.
 
-### threadswidget-3.28.2.min.css
+### threadswidget-3.28.3.min.css
 
 Файл стилей приложения.
 
