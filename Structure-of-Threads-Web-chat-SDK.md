@@ -1,19 +1,19 @@
 #### Table of contents
-* [threadswidget-3.28.3.min.js](#threadswidget-3283minjs)
-* [threadswidget-3.28.3.min.css](#threadswidget-3283mincss)
-* [Examples](#examples)
+* [threadswidget-3.29.0.min.js](#threadswidget-3290minjs)
+* [threadswidget-3.29.0.min.css](#threadswidget-3290mincss)
+* [examples](#examples)
 	* [Standard](#standard)
 	* [Custom button](#custom-button)
 
-### threadswidget-3.28.3.min.js
+### threadswidget-3.29.0.min.js
 
 The main file (bundle) of the app.
 
-### threadswidget-3.28.3.min.css
+### threadswidget-3.29.0.min.css
 
 The main CSS file of the app.
 
-### Examples
+### examples
 
 A directory containing use examples.
 
