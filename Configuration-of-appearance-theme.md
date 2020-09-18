@@ -168,6 +168,7 @@ Common chat settings
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
+| transitionType | - | Transition type (integer number from 0 to 8, 0 by default, without animation) |
 | borderRadius | [border-radius](http://htmlbook.ru/css/border-radius) | Border radius |
 | boxShadow | [box-shadow](http://htmlbook.ru/css/box-shadow) | Shadow |
 | height | [height](http://htmlbook.ru/css/height) | Height |
@@ -282,6 +283,7 @@ Invitation bubble
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
+| transitionType | - | Transition type (integer number from 0 to 4, 0 by default) |
 | color | [color](http://htmlbook.ru/css/color) | Text color |
 | fontFamily | [font-family](http://htmlbook.ru/css/font-family) | Font family |
 | fontSize | [font-size](http://htmlbook.ru/css/font-size) | Font size |
