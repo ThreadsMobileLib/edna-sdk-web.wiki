@@ -1,151 +1,94 @@
 #### Table of contents
-* [**filename**](#filename)
-* [**style**](#style)
-* [**webchat/locale**](#webchatlocale)
-* [**webchat/locales**](#webchatlocales)
-* [**webchat/connectDelay**](#webchatconnectdelay)
-* [**webchat/wsReconnectType**](#webchatwsreconnecttype)
-* [**webchat/wsMaxRetries**](#webchatwsmaxretries)
-* [**webchat/wsRetryTimeoutMs**](#webchatwsretrytimeoutms)
-* [**webchat/allowedTypes**](#webchatallowedtypes)
-* [**webchat/package, webchat/uid**](#webchatpackage-webchatuid)
-* [**webchat/hideWelcome**](#webchathidewelcome)
-* [**webchat/maximizeOnInit**](#webchatmaximizeoninit)
-* [**webchat/disableInputOnQuickReplies**](#webchatdisableinputonquickreplies)
-* [**webchat/welcomeForm**](#webchatwelcomeform)
-* [**webchat/appMarker**](#webchatappmarker)
-* [**webchat/clientId**](#webchatclientid)
-* [**webchat/clientData**](#webchatclientdata)
-* [**webchat/signature**](#webchatsignature)
-* [**webchat/checkURL**](#webchatcheckurl)
-* [**webchat/datastore**](#webchatdatastore)
-* [**webchat/schedule**](#webchatschedule)
-* [**webchat/schedule/interval**](#webchatscheduleinterval)
-* [**webchat/inactivityForm**](#webchatinactivityform)
-* [**webchat/activePages**](#webchatactivepages)
-* [**webchat/history**](#webchathistory)
-* [**webchat/cloudStorage**](#webchatcloudstorage)
-* [**webchat/webNotification**](#webchatwebnotification)
-* [**webchat/webNotification/title**](#webchatwebnotificationtitle)
-* [**webchat/webNotification/icon**](#webchatwebnotificationicon)
-* [**webchat/disableQuoting**](#webchatdisablequoting)
-* [**webchat/enableGeoRequest**](#webchatenablegeorequest)
-* [**webchat/enableIpRequest**](#webchatenableiprequest)
-* [**webchat/disableWebNotification**](#webchatdisablewebnotification)
-* [**webchat/disableFormatSimpleMessages**](#webchatdisableformatsimplemessages)
-* [**webchat/chatHeader**](#webchatchatheader)
-* [**webchat/chatHeader/hideSearchText**](#webchatchatheaderhidesearchtext)
-* [**webchat/chatHeader/showOrganisationUnit**](#webchatchatheadershoworganisationunit)
-* [**webchat/isContainerHidden**](#webchatiscontainerhidden)
-* [**webchat/socialLinks**](#webchatsociallinks)
-* [**webchat/socialLinks/visible**](#webchatsociallinksvisible)
-* [**webchat/socialLinks/buttons**](#webchatsociallinksbuttons)
-* [**webchat/unauthorizedHistory**](#webchatunauthorizedhistory)
-* [**webchat/opengraph**](#webchatopengraph)
-* [**webchat/apiUrl**](#webchatapiurl)
+* [**Файлы чата**](#user-content-Файлы-чата)
+	* [**filename**](#filename)
+	* [**style**](#style)
+* [**Подключение к сервисам Чат-платформы**](#user-content-Подключение-к-сервисам-Чат-платформы)
+	* [**webchat/package, webchat/uid**](#webchatpackage-webchatuid)
+	* [**webchat/appMarker**](#webchatappmarker)
+	* [**webchat/checkURL**](#webchatcheckurl)
+	* [**webchat/datastore**](#webchatdatastore)
+	* [**webchat/history**](#webchathistory)
+	* [**webchat/unauthorizedHistory**](#webchatunauthorizedhistory)
+	* [**webchat/opengraph**](#webchatopengraph)
+	* [**webchat/apiUrl**](#webchatapiurl)
+* [**Настройки WS**](#user-content-Настройки-ws)
+	* [**webchat/websocket**](#webchatwebsocket)
+	* [**webchat/connectDelay**](#webchatconnectdelay)
+	* [**webchat/wsReconnectType**](#webchatwsreconnecttype)
+	* [**webchat/wsMaxRetries**](#webchatwsmaxretries)
+	* [**webchat/wsRetryTimeoutMs**](#webchatwsretrytimeoutms)
+* [**Настройки доступности Чата**](#user-content-Настройки-доступности-Чата)
+	* [**webchat/schedule**](#webchatschedule)
+	* [**webchat/schedule/interval**](#webchatscheduleinterval)
+	* [**webchat/activePages**](#webchatactivepages)
+	* [**webchat/isContainerHidden**](#webchatiscontainerhidden)
+* [**Настройки поведения Чата**](#user-content-Настройки-поведения-Чата)
+	* [**webchat/allowedTypes**](#webchatallowedtypes)
+	* [**webchat/maximizeOnInit**](#webchatmaximizeoninit)
+	* [**webchat/disableInputOnQuickReplies**](#webchatdisableinputonquickreplies)
+	* [**webchat/disableQuoting**](#webchatdisablequoting)
+	* [**webchat/disableFormatSimpleMessages**](#webchatdisableformatsimplemessages)
+	* [**webchat/typingInterval**](#webchattypinginterval)
+* [**Локализация**](#user-content-Локализация)
+	* [**webchat/locale**](#webchatlocale)
+	* [**webchat/locales**](#webchatlocales)
+* [**Настройки шапки Чата**](#user-content-Настройки-шапки-Чата)
+	* [**webchat/chatHeader**](#webchatchatheader)
+	* [**webchat/chatHeader/hideSearchText**](#webchatchatheaderhidesearchtext)
+	* [**webchat/chatHeader/showOrganisationUnit**](#webchatchatheadershoworganisationunit)
+* [**Настройки приветственной и формы обратной связи**](#user-content-Настройки-приветственной-и-формы-обратной-связи)
+	* [**webchat/hideWelcome**](#webchathidewelcome)
+	* [**webchat/welcomeForm**](#webchatwelcomeform)
+	* [**webchat/inactivityForm**](#webchatinactivityform)
+* [**Данные клиента**](#user-content-Данные-клиента)
+	* [**webchat/clientId**](#webchatclientid)
+	* [**webchat/clientData**](#webchatclientdata)
+	* [**webchat/signature**](#webchatsignature)
+* [**Настройки определения местоположения клиента**](#user-content-Настройки-определения-местоположения-клиента)
+	* [**webchat/enableGeoRequest**](#webchatenablegeorequest)
+	* [**webchat/enableIpRequest**](#webchatenableiprequest)
+* [**Настройки Web-нотификаций и Push-нотификаций**](#user-content-Настройки-web-нотификаций-и-push-нотификаций)
+	* [**webchat/webNotification**](#webchatwebnotification)
+	* [**webchat/webNotification/title**](#webchatwebnotificationtitle)
+	* [**webchat/webNotification/icon**](#webchatwebnotificationicon)
+	* [**webchat/disableWebNotification**](#webchatdisablewebnotification)
+	* [**webchat/pushNotification**](#webchatpushnotification)
+* [**Настройки блока социальных ссылок**](#user-content-Настройки-блока-социальных-ссылок)
+	* [**webchat/socialLinks**](#webchatsociallinks)
+	* [**webchat/socialLinks/visible**](#webchatsociallinksvisible)
+	* [**webchat/socialLinks/buttons**](#webchatsociallinksbuttons)
 
 Attribute | Description | Default value
 --- | --- | ---
-### **filename**
+
+### **Файлы чата**
+
+#### **filename**
 
 Widget core (Javascript-file)
 
 *По умолчанию:*
 ```
-"../../threadswidget-3.29.4.min.js"
+"../../threadswidget-3.30.0.min.js"
 ```
 
 ---
 
-### **style**
+#### **style**
 
 Path to the CSS-file with widget styles
 
 *По умолчанию:*
 ```
-"../../threadswidget-3.29.4.min.css"
+"../../threadswidget-3.30.0.min.css"
 ```
 
 ---
 
-### **webchat/locale**
 
-Widget language. Available values: `ru`, `en`, `id`, `az`
+### **Подключение к сервисам Чат-платформы**
 
-*По умолчанию:*
-```
-"ru"
-```
-
----
-
-### **webchat/locales**
-
-Widget language. Available values: "ru", "en"
-
-*По умолчанию:*
-```
-locales": {}
-```
-
----
-
-### **webchat/connectDelay**
-
-The time from the initialization of the widget to the establishment of the WebSocket connection (ms).
-
-*По умолчанию:*
-```
-0
-```
-
----
-
-### **webchat/wsReconnectType**
-
-A way to reconnect WebSocket in case of loss of connection. 0 - (default) reconnect automatically. 1 - reconnect when a user sends a message
-
-*По умолчанию:*
-```
-0
-```
-
----
-
-### **webchat/wsMaxRetries**
-
-Try to reconnect WebSocket this many times
-
-*По умолчанию:*
-```
-30
-```
-
----
-
-### **webchat/wsRetryTimeoutMs**
-
-WebSocket reconnect timeout in ms
-
-*По умолчанию:*
-```
-none
-```
-
----
-
-### **webchat/allowedTypes**
-
-Array of allowed file types
-
-*По умолчанию:*
-```
-none
-```
-
----
-
-### **webchat/package, webchat/uid**
+#### **webchat/package, webchat/uid**
 
 Settings of Threads API
 
@@ -156,9 +99,192 @@ none
 
 ---
 
-### **webchat/hideWelcome**
+#### **webchat/appMarker**
 
-Hide welcome block
+Application ID, used if case of several channel applications.
+
+*По умолчанию:*
+```
+none
+```
+
+---
+
+#### **webchat/checkURL**
+
+Address of the service checking network connection.
+
+*По умолчанию:*
+```
+none
+```
+
+---
+
+#### **webchat/datastore**
+
+Address of the file storage
+
+*По умолчанию:*
+```
+none
+```
+
+---
+
+#### **webchat/history**
+
+Settings of the message history loading interface.
+
+*По умолчанию:*
+```
+{
+    "url": "FIX_ME",
+    "count": 20
+}
+```
+
+---
+
+#### **webchat/unauthorizedHistory**
+
+Setting for history of messages for unauthorized zone. согласно [официальной документации](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Set-Cookie)
+
+*По умолчанию:*
+```
+{
+    "url": "URL_TO_DATASTORE",
+    "count": 20,
+    "enable": false,
+    "cookie": {
+        "Max-Age": 3600
+    }
+}
+```
+
+---
+
+#### **webchat/opengraph**
+
+Setting for OpenGraph protocol, that get preview of inline links in message text
+
+*По умолчанию:*
+```
+<URL_TO_DATASTORE>/opengraph?href=
+```
+
+---
+
+#### **webchat/apiUrl**
+
+Address for API requests
+
+*По умолчанию:*
+```
+<URL_TO_DATASTORE>
+```
+
+---
+
+
+### **Настройки WS**
+
+#### **webchat/websocket**
+
+Websocket server address
+
+*По умолчанию:*
+```
+none
+```
+
+---
+
+#### **webchat/connectDelay**
+
+The time from the initialization of the widget to the establishment of the WebSocket connection (ms).
+
+*По умолчанию:*
+```
+0
+```
+
+---
+
+#### **webchat/wsReconnectType**
+
+A way to reconnect WebSocket in case of loss of connection. 0 - (default) reconnect automatically. 1 - reconnect when a user sends a message
+
+*По умолчанию:*
+```
+0
+```
+
+---
+
+#### **webchat/wsMaxRetries**
+
+Try to reconnect WebSocket this many times
+
+*По умолчанию:*
+```
+30
+```
+
+---
+
+#### **webchat/wsRetryTimeoutMs**
+
+WebSocket reconnect timeout in ms
+
+*По умолчанию:*
+```
+none
+```
+
+---
+
+
+### **Настройки доступности Чата**
+
+#### **webchat/schedule**
+
+Chat availability settings.
+
+*По умолчанию:*
+```
+{
+    "interval": 1000
+}
+```
+
+---
+
+#### **webchat/schedule/interval**
+
+Update interval (ms).
+
+*По умолчанию:*
+```
+1000
+```
+
+---
+
+#### **webchat/activePages**
+
+Array of webpage addresses where the chat is enabled.
+
+*По умолчанию:*
+```
+[]
+```
+
+---
+
+#### **webchat/isContainerHidden**
+
+Start chat button visibility settings. See "Visibility Settings".
 
 *По умолчанию:*
 ```
@@ -167,7 +293,21 @@ false
 
 ---
 
-### **webchat/maximizeOnInit**
+
+### **Настройки поведения Чата**
+
+#### **webchat/allowedTypes**
+
+Array of allowed file types
+
+*По умолчанию:*
+```
+none
+```
+
+---
+
+#### **webchat/maximizeOnInit**
 
 Maximize chat when the page opens.
 
@@ -178,7 +318,7 @@ false
 
 ---
 
-### **webchat/disableInputOnQuickReplies**
+#### **webchat/disableInputOnQuickReplies**
 
 Block chat input when receiving buttons.
 
@@ -189,7 +329,118 @@ false
 
 ---
 
-### **webchat/welcomeForm**
+#### **webchat/disableQuoting**
+
+Disable message quoting (`true`/`false`)
+
+*По умолчанию:*
+```
+false
+```
+
+---
+
+#### **webchat/disableFormatSimpleMessages**
+
+Disable markdown parsing and formatting for messages (exclude bot markdown messages) (`true`/`false`).
+
+*По умолчанию:*
+```
+false
+```
+
+---
+
+#### **webchat/typingInterval**
+
+Send info of client typing to operator at most than value (ms)
+
+*По умолчанию:*
+```
+3000
+```
+
+---
+
+
+### **Локализация**
+
+#### **webchat/locale**
+
+Widget language. Available values: `ru`, `en`, `id`, `az`
+
+*По умолчанию:*
+```
+"ru"
+```
+
+---
+
+#### **webchat/locales**
+
+Widget language. Available values: "ru", "en"
+
+*По умолчанию:*
+```
+locales": {}
+```
+
+---
+
+
+### **Настройки шапки Чата**
+
+#### **webchat/chatHeader**
+
+Widget header
+
+*По умолчанию:*
+```
+{
+    "showOrganisationUnit": false,
+    "hideSearchText": false
+}
+```
+
+---
+
+#### **webchat/chatHeader/hideSearchText**
+
+Hide seraching indication.
+
+*По умолчанию:*
+```
+false
+```
+
+---
+
+#### **webchat/chatHeader/showOrganisationUnit**
+
+Show organization unit in chat header
+
+*По умолчанию:*
+```
+false
+```
+
+---
+
+
+### **Настройки приветственной и формы обратной связи**
+
+#### **webchat/hideWelcome**
+
+Hide welcome block
+
+*По умолчанию:*
+```
+false
+```
+
+---
+
+#### **webchat/welcomeForm**
 
 Welcome [form](Configuration-of-appearance-theme#chatwelcome) settings. You can set available fields: phone, email, name. By default form contains all this parameters. Visibility (`visible`) and mandatory fill (`required`) are specified for each field.<br>You can set a template for the phone. Use X to determine the position of the digits. For example: set the template "+7 (XXX) XXX-XX-XX" for line "+7 (\_\_\_) \_\_\_\-\_\_\-\_\_". By default, no template is specified. Only digits are allowed.<br>Errors are [highlighted](Configuration-of-appearance-theme#inputtext)
 
@@ -218,97 +469,7 @@ Welcome [form](Configuration-of-appearance-theme#chatwelcome) settings. You can 
 
 ---
 
-### **webchat/appMarker**
-
-Application ID, used if case of several channel applications.
-
-*По умолчанию:*
-```
-none
-```
-
----
-
-### **webchat/clientId**
-
-Name of the windows property containing client ID of the authorized client.
-
-*По умолчанию:*
-```
-"clientId"
-```
-
----
-
-### **webchat/clientData**
-
-Name of the `window` property containing client data of the authorized client
-
-*По умолчанию:*
-```
-"clientData"
-```
-
----
-
-### **webchat/signature**
-
-Name of the `window` property containing signature.
-
-*По умолчанию:*
-```
-"signature"
-```
-
----
-
-### **webchat/checkURL**
-
-Address of the service checking network connection.
-
-*По умолчанию:*
-```
-none
-```
-
----
-
-### **webchat/datastore**
-
-Address of the file storage
-
-*По умолчанию:*
-```
-none
-```
-
----
-
-### **webchat/schedule**
-
-Chat availability settings.
-
-*По умолчанию:*
-```
-{
-    "interval": 1000
-}
-```
-
----
-
-### **webchat/schedule/interval**
-
-Update interval (ms).
-
-*По умолчанию:*
-```
-1000
-```
-
----
-
-### **webchat/inactivityForm**
+#### **webchat/inactivityForm**
 
 Settings of the form shown when the chat is offline. You can add standard fields: phone, email, name. Also, you can change the text above the feedback form and the confirmation message.
 
@@ -323,43 +484,71 @@ Settings of the form shown when the chat is offline. You can add standard fields
 
 ---
 
-### **webchat/activePages**
 
-Array of webpage addresses where the chat is enabled.
+### **Данные клиента**
+
+#### **webchat/clientId**
+
+Name of the windows property containing client ID of the authorized client.
 
 *По умолчанию:*
 ```
-[]
+"clientId"
 ```
 
 ---
 
-### **webchat/history**
+#### **webchat/clientData**
 
-Settings of the message history loading interface.
+Name of the `window` property containing client data of the authorized client
 
 *По умолчанию:*
 ```
-{
-    "url": "FIX_ME",
-    "count": 20
-}
+"clientData"
 ```
 
 ---
 
-### **webchat/cloudStorage**
+#### **webchat/signature**
 
-Settings of the file storage interface.
+Name of the `window` property containing signature.
 
 *По умолчанию:*
 ```
-none
+"signature"
 ```
 
 ---
 
-### **webchat/webNotification**
+
+### **Настройки определения местоположения клиента**
+
+#### **webchat/enableGeoRequest**
+
+Location request setting (`true`/`false`).
+
+*По умолчанию:*
+```
+false
+```
+
+---
+
+#### **webchat/enableIpRequest**
+
+Ip request setting (`true`/`false`).
+
+*По умолчанию:*
+```
+true
+```
+
+---
+
+
+### **Настройки Web-нотификаций и Push-нотификаций**
+
+#### **webchat/webNotification**
 
 Notification settings *(image 3)*
 
@@ -373,7 +562,7 @@ Notification settings *(image 3)*
 
 ---
 
-### **webchat/webNotification/title**
+#### **webchat/webNotification/title**
 
 Custom title of notifications.
 
@@ -384,7 +573,7 @@ none
 
 ---
 
-### **webchat/webNotification/icon**
+#### **webchat/webNotification/icon**
 
 Custom notification button in the format base64 (jpg/png).
 
@@ -395,40 +584,7 @@ none
 
 ---
 
-### **webchat/disableQuoting**
-
-Disable message quoting (`true`/`false`)
-
-*По умолчанию:*
-```
-false
-```
-
----
-
-### **webchat/enableGeoRequest**
-
-Location request setting (`true`/`false`).
-
-*По умолчанию:*
-```
-false
-```
-
----
-
-### **webchat/enableIpRequest**
-
-Ip request setting (`true`/`false`).
-
-*По умолчанию:*
-```
-true
-```
-
----
-
-### **webchat/disableWebNotification**
+#### **webchat/disableWebNotification**
 
 Notification request setting (`true`/`false`).
 
@@ -439,65 +595,24 @@ false
 
 ---
 
-### **webchat/disableFormatSimpleMessages**
+#### **webchat/pushNotification**
 
-Disable markdown parsing and formatting for messages (exclude bot markdown messages) (`true`/`false`).
-
-*По умолчанию:*
-```
-false
-```
-
----
-
-### **webchat/chatHeader**
-
-Widget header
+Push notifications configuration. For enable it set `enable: true`, and fill `firebaseConfig` with data from your [Firebase](https://console.firebase.google.com/u/0/) project
 
 *По умолчанию:*
 ```
 {
-    "showOrganisationUnit": false,
-    "hideSearchText": false
+    "enable": "false",
+    "firebaseConfig": {}
 }
 ```
 
 ---
 
-### **webchat/chatHeader/hideSearchText**
 
-Hide seraching indication.
+### **Настройки блока социальных ссылок**
 
-*По умолчанию:*
-```
-false
-```
-
----
-
-### **webchat/chatHeader/showOrganisationUnit**
-
-Show organization unit in chat header
-
-*По умолчанию:*
-```
-false
-```
-
----
-
-### **webchat/isContainerHidden**
-
-Start chat button visibility settings. See "Visibility Settings".
-
-*По умолчанию:*
-```
-false
-```
-
----
-
-### **webchat/socialLinks**
+#### **webchat/socialLinks**
 
 Configuration of [special link block](Настройка-темы-оформления#sociallinks)
 
@@ -517,7 +632,7 @@ Configuration of [special link block](Настройка-темы-оформле
 
 ---
 
-### **webchat/socialLinks/visible**
+#### **webchat/socialLinks/visible**
 
 Enable / disable special link block (`true`/`false`)
 
@@ -528,7 +643,7 @@ false
 
 ---
 
-### **webchat/socialLinks/buttons**
+#### **webchat/socialLinks/buttons**
 
 Buttons of special link panel. The collection of objects containing three properties: url (link), tooltip (hover tip) and image (the link to image or [data: URL](http://base64.resampled.ru/) or image)
 
@@ -541,46 +656,6 @@ Buttons of special link panel. The collection of objects containing three proper
         "image": "http://..."
     }
 ]
-```
-
----
-
-### **webchat/unauthorizedHistory**
-
-Setting for history of messages for unauthorized zone. согласно [официальной документации](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Set-Cookie)
-
-*По умолчанию:*
-```
-{
-    "url": "URL_TO_DATASTORE",
-    "count": 20,
-    "enable": false,
-    "cookie": {
-        "Max-Age": 3600
-    }
-}
-```
-
----
-
-### **webchat/opengraph**
-
-Setting for OpenGraph protocol, that get preview of inline links in message text
-
-*По умолчанию:*
-```
-<URL_TO_DATASTORE>/opengraph?href=
-```
-
----
-
-### **webchat/apiUrl**
-
-Address for API requests
-
-*По умолчанию:*
-```
-<URL_TO_DATASTORE>
 ```
 
 ---

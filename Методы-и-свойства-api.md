@@ -1,31 +1,16 @@
 #### Содержание
 * [Общая информация](#user-content-Общая-информация)
 	* [`SDK API ThreadsWidget.showChat()`](#sdk-api-threadswidgetshowchat)
-		* [Пример](#user-content-Пример)
 	* [`SDK API ThreadsWidget.hideChat()`](#sdk-api-threadswidgethidechat)
-		* [Пример](#user-content-Пример)
 	* [`SDK API ThreadsWidget.onHideChat(callback)`](#sdk-api-threadswidgetonhidechatcallback)
-		* [Параметры](#user-content-Параметры)
-		* [Пример](#user-content-Пример)
 	* [`SDK API ThreadsWidget.version()`](#sdk-api-threadswidgetversion)
-		* [Пример](#user-content-Пример)
 	* [`SDK API ThreadsWidget.commitHash()`](#sdk-api-threadswidgetcommithash)
-		* [Пример](#user-content-Пример)
 	* [`SDK API ThreadsWidget.onLoad(callback)`](#sdk-api-threadswidgetonloadcallback)
-		* [Параметры](#user-content-Параметры)
-		* [Пример](#user-content-Пример)
 	* [`SDK API ThreadsWidget.on(event, callback)`](#sdk-api-threadswidgetonevent-callback)
-		* [Параметры](#user-content-Параметры)
-			* [Для event аргумента могут использоваться следующие имена событий](#user-content-Для-event-аргумента-могут-использоваться-следующие-имена-событий)
 	* [`SDK API ThreadsWidget.setLocale('localeCode')`](#sdk-api-threadswidgetsetlocalelocalecode)
-		* [Пример](#user-content-Пример)
-	* [`SDK API ThreadsWidget.reInit([Object])`](#sdk-api-threadswidgetreinit[object])
-		* [Пример перехода в неавторизованный режим](#user-content-Пример-перехода-в-неавторизованный-режим)
-		* [Пример перехода в авторизованный режим](#user-content-Пример-перехода-в-авторизованный-режим)
+	* [`SDK API ThreadsWidget.reInit([Object])`](#sdk-api-threadswidgetreinitobject)
 	* [`SDK API ThreadsWidget.getUnreadCounter()`](#sdk-api-threadswidgetgetunreadcounter)
-		* [Пример](#user-content-Пример)
-	* [`SDK API ThreadsWidget.setUnavailable([Boolean])`](#sdk-api-threadswidgetsetunavailable[boolean])
-		* [Пример](#user-content-Пример)
+	* [`SDK API ThreadsWidget.setUnavailable([Boolean])`](#sdk-api-threadswidgetsetunavailableboolean)
 
 ### Общая информация
 
@@ -35,7 +20,7 @@
 
 Отобразить контейнер с Чатом. 
 
-##### Пример
+**Пример**
 
 ```html
 <button onclick="ThreadsWidget.showChat()">Показать</button>
@@ -45,7 +30,7 @@
 
 Скрыть контейнер с Чатом. 
 
-##### Пример
+**Пример**
 
 ```html
 <button onclick="ThreadsWidget.hideChat()">Скрыть</button>
@@ -55,11 +40,11 @@
 
 Метод позволяет указать функцию обратного вызова, выполняющуюся при закрытии Чата. Например, эта функция может использована для того, чтобы сделать пользовательскую стартовую кнопку видимой.
 
-##### Параметры
+**Параметры**
 
 `callback` - функция, которая будет выполнена при закрытии Чата
 
-##### Пример
+**Пример**
 
 ```js
 ThreadsWidget.onHideChat(function() {
@@ -76,7 +61,7 @@ ThreadsWidget.onHideChat(function() {
 
 Метод, возвращающий версию Чата
 
-##### Пример
+**Пример**
 
 ```js
 ThreadsWidget.version()
@@ -86,7 +71,7 @@ ThreadsWidget.version()
 
 Метод, возвращающий хеш коммита, на котором собран Чат
 
-##### Пример
+**Пример**
 
 ```js
 ThreadsWidget.commitHash()
@@ -96,11 +81,11 @@ ThreadsWidget.commitHash()
 
 Метод позволяет указать функцию обратного вызова, выполняющуюся при завершении загрузки Чата. 
 
-##### Параметры
+**Параметры**
 
 `callback` - функция, которая будет выполнена при завершении загрузки Чата
 
-##### Пример
+**Пример**
 
 ```js
 ThreadsWidget.onLoad(function() {
@@ -112,13 +97,13 @@ ThreadsWidget.onLoad(function() {
 
 Метод позволяет установить обработчики событий. Устанавливать обработчики событий необходимо после инициализации используя метод `ThreadsWidget.onLoad(callback)`
 
-##### Параметры
+**Параметры**
 
 `callback` - функция, которая будет выполнена при наступлении события
 
 `event` - наименование события
 
-###### Для event аргумента могут использоваться следующие имена событий
+**Для event аргумента могут использоваться следующие имена событий**
 
 `hideChat` - событие наступает при скрытии контейнера чата
 
@@ -146,7 +131,7 @@ ThreadsWidget.onLoad(function() {
 
 Метод позволяет на лету изменять язык локализации Чата
 
-##### Пример
+**Пример**
 
 ```js
 ThreadsWidget.setLocale('en')
@@ -156,7 +141,7 @@ ThreadsWidget.setLocale('en')
 
 Переинициализация Чата. Для SPA веб-сайтов метод позволяет без перезагрузки страницы перевести чат из авторизованного режима в неавторизованный и наоборот. `Object` - объект, где ключем является значение параметра `webchat/clientId` файла конфигурации `settings.json`, а его значением идентификатор авторизованного клиента. Если передать в качестве значения пустую строку, то чат перейдет в неавторизованный режим.
 
-##### Пример перехода в неавторизованный режим
+**Пример перехода в неавторизованный режим**
 
 ```js
 ThreadsWidget.reInit({
@@ -164,7 +149,7 @@ ThreadsWidget.reInit({
 })
 ```
 
-##### Пример перехода в авторизованный режим
+**Пример перехода в авторизованный режим**
 
 ```js
 ThreadsWidget.reInit({
@@ -177,7 +162,7 @@ ThreadsWidget.reInit({
 
 Метод возвращает количество непрочитанных сообщений в виджете
 
-##### Пример
+**Пример**
 
 ```js
 ThreadsWidget.getUnreadCounter()
@@ -192,7 +177,7 @@ ThreadsWidget.getUnreadCounter()
 * если был вызов "сделать чат недоступным", когда у клиента не было активного треда, но виджет был развернут - чат остается видимым, но поле ввода не доступно
 * в остальных случаях произойдет скрытие чата
 
-##### Пример
+**Пример**
 
 ```js
 ThreadsWidget.setUnavailable(true)

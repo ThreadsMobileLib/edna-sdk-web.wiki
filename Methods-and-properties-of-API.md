@@ -22,7 +22,7 @@
 		* [Example](#example)
 	* [`SDK API ThreadsWidget.getUnreadCounter()`](#sdk-api-threadswidgetgetunreadcounter)
 		* [Example](#example)
-	* [`SDK API ThreadsWidget.setUnavailable([Boolean])`](#sdk-api-threadswidgetsetunavailable[boolean])
+	* [`SDK API ThreadsWidget.setUnavailable([Boolean])`](#sdk-api-threadswidgetsetunavailableboolean)
 		* [Example](#example)
 
 ### General info
