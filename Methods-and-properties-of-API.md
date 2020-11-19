@@ -138,7 +138,7 @@ This method allows to set an event handler. It is necessary to set the event han
 `changeOperationMode` - this event occurs when operation mode is changed. When an event occurs, handler will be called with data:
 ```js
 { 
-    isNowInactive: Boolean - Get the value true / false, then the web chat should be be hidden or shown according Threads operation mode settings.
+    isNowInactive: Boolean - Get the value true / false, then the web chat should be be hidden or shown according edna operation mode settings.
 }
 ``` 
 
@@ -169,9 +169,9 @@ ThreadsWidget.getUnreadCounter()
 #### `SDK API ThreadsWidget.setUnavailable([Boolean])`
 
 The method allows to manage widget visibility.
-Threads provides processing of a business scenarios when the conditions come:
-* after getting call <название вызова> Threads leaves a widget visible, if a client has active thread.
-* after getting call <название вызова> Threads leaves a widget visible and blocks an input field, if a client has an opened widget.
+edna provides processing of a business scenarios when the conditions come:
+* after getting call `setUnavailable` edna leaves a widget visible, if a client has active thread.
+* after getting call `setUnavailable` edna leaves a widget visible and blocks an input field, if a client has an opened widget.
 * All other calls hide the widget.
 
 ##### Example

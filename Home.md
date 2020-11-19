@@ -1,7 +1,7 @@
-### Threads webchat SDK
+### edna webchat SDK
 
 Документация на русском: [[РУС]]  
 English docs:  [[ENG]]  
 
 https://threads.im  
-customer@threads.im
+support@edna.ru

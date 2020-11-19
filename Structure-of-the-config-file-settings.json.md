@@ -69,7 +69,7 @@ Widget core (Javascript-file)
 
 *По умолчанию:*
 ```
-"../../threadswidget-3.30.1.min.js"
+"../../threadswidget-3.31.0.min.js"
 ```
 
 ---
@@ -80,7 +80,7 @@ Path to the CSS-file with widget styles
 
 *По умолчанию:*
 ```
-"../../threadswidget-3.30.1.min.css"
+"../../threadswidget-3.31.0.min.css"
 ```
 
 ---
@@ -90,7 +90,7 @@ Path to the CSS-file with widget styles
 
 #### **webchat/package, webchat/uid**
 
-Settings of Threads API
+Settings of edna API
 
 *По умолчанию:*
 ```
@@ -442,7 +442,7 @@ false
 
 #### **webchat/welcomeForm**
 
-Welcome [form](Configuration-of-appearance-theme#chatwelcome) settings. You can set available fields: phone, email, name. By default form contains all this parameters. Visibility (`visible`) and mandatory fill (`required`) are specified for each field.<br>You can set a template for the phone. Use X to determine the position of the digits. For example: set the template "+7 (XXX) XXX-XX-XX" for line "+7 (\_\_\_) \_\_\_\-\_\_\-\_\_". By default, no template is specified. Only digits are allowed.<br>Errors are [highlighted](Configuration-of-appearance-theme#inputtext)
+Welcome [form](Configuration-of-appearance-theme#chatwelcome) settings. You can set available fields: phone, email, name. By default form contains all this parameters. Visibility (`visible`) and mandatory fill (`required`) are specified for each field.<br>You can set a template for the phone:<br>- use `X` to determine the position of the digits;<br>- use `Y` for non-required positions (only for position at the end of the mask).<br>For example:<br>set the template "+7 (XXX) XXX-XX-XX" for line "+7 (\_\_\_) \_\_\_\-\_\_\-\_\_";<br>set the template "8 (XX) XXX-XX-YY" for line "8 (\_\_) \_\_\_\-\_\_\-\_\_" where 2 last positions not required.<br>If template is not specified, by default only digits are allowed, with length limit 15 digits.<br>Errors are [highlighted](Configuration-of-appearance-theme#inputtext)
 
 *По умолчанию:*
 ```

@@ -25,6 +25,7 @@
 	* [MessageClient](#messageclient)
 	* [MessageOperator](#messageoperator)
 	* [MessageTime](#messagetime)
+	* [Notification](#notification)
 	* [Offline](#offline)
 	* [Preloader](#preloader)
 	* [Preview](#preview)
@@ -555,43 +556,6 @@ Incoming messages
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
-| notificationColor | [color](http://htmlbook.ru/css/color) | Notification font color |
-| notificationFontFamily | [font-family](http://htmlbook.ru/css/font-family) | Notification font family |
-| notificationFontSize | [font-size](http://htmlbook.ru/css/font-size) | Notification font size |
-| notificationJoinDisplay | [display](http://htmlbook.ru/css/display) | Display type of notification "Operator has joined" |
-| notificationJoinBorderTop | [border-top](http://htmlbook.ru/css/border-top) | Top border of notification "Operator has joined" |
-| notificationJoinBorderBottom | [border-bottom](http://htmlbook.ru/css/border-bottom) | Bottom border of notification "Operator has joined" |
-| notificationJoinPadding | [padding](http://htmlbook.ru/css/padding) | Padding area of notification "Operator has joined" |
-| notificationJoinMargin | [margin](http://htmlbook.ru/css/margin) | Margin area of notification "Operator has joined" |
-| notificationJoinAvatarDisplay | [display](http://htmlbook.ru/css/display) | Display type of operator's avatar in the notification "Operator has joined" |
-| notificationJoinAvatarWidth | [width](http://htmlbook.ru/css/width) | Width of operator's avatar in the notification "Operator has joined" |
-| notificationJoinAvatarHeight | [height](http://htmlbook.ru/css/height) | Height of operator's avatar in the notification "Operator has joined" |
-| notificationJoinNameDisplay | [display](http://htmlbook.ru/css/display) | Display type of operator's name in the notification "Operator has joined" |
-| notificationJoinNameFontSize | [font-size](http://htmlbook.ru/css/font-size) | Font size of operator's name in the notification "Operator has joined" |
-| notificationJoinNameFontWeight | [font-weight](http://htmlbook.ru/css/font-weight) | Font weight of operator's name in the notification "Operator has joined" |
-| notificationJoinTextDisplay | [display](http://htmlbook.ru/css/display) | Display type of message in the notification "Operator has joined" |
-| notificationJoinTextColor | [color](http://htmlbook.ru/css/color) | Text color of message in the notification "Operator has joined" |
-| notificationJoinTextFontSize | [font-size](http://htmlbook.ru/css/font-size) | Font size of message in the notification "Operator has joined" |
-| notificationJoinDateDisplay | [display](http://htmlbook.ru/css/display) | Display type of date in the notification "Operator has joined" |
-| notificationJoinDateFontSize | [font-size](http://htmlbook.ru/css/font-size) | Font size of date in the notification "Operator has joined" |
-| notificationJoinDateColor | [color](http://htmlbook.ru/css/color) | Text color of date in the notification "Operator has joined" |
-| notificationLeftDisplay | [display](http://htmlbook.ru/css/display) | Display type of notification "Operator has left" |
-| notificationLeftBorderTop | [border-top](http://htmlbook.ru/css/border-top) | Top border of notification "Operator has left" |
-| notificationLeftBorderBottom | [border-bottom](http://htmlbook.ru/css/border-bottom) | Bottom border of notification "Operator has left" |
-| notificationLeftPadding | [padding](http://htmlbook.ru/css/padding) | Padding area of notification "Operator has left" |
-| notificationLeftMargin | [margin](http://htmlbook.ru/css/margin) | Margin area of notification "Operator has left" |
-| notificationLeftAvatarDisplay | [display](http://htmlbook.ru/css/display) | Display type of operator's avatar in the notification "Operator has left" |
-| notificationLeftAvatarWidth | [width](http://htmlbook.ru/css/width) | Width of operator's avatar in the notification "Operator has left" |
-| notificationLeftAvatarHeight | [height](http://htmlbook.ru/css/height) | Height of operator's avatar in the notification "Operator has left" |
-| notificationLeftNameDisplay | [display](http://htmlbook.ru/css/display) | Display type of operator's name in the notification "Operator has left" |
-| notificationLeftNameFontSize | [font-size](http://htmlbook.ru/css/font-size) | Font size of operator's name in the notification "Operator has left" |
-| notificationLeftNameFontWeight | [font-weight](http://htmlbook.ru/css/font-weight) | Font weight of operator's name in the notification "Operator has left" |
-| notificationLeftTextDisplay | [display](http://htmlbook.ru/css/display) | Display type of message in the notification "Operator has left" |
-| notificationLeftTextColor | [color](http://htmlbook.ru/css/color) | Text color of message in the notification "Operator has left" |
-| notificationLeftTextFontSize | [font-size](http://htmlbook.ru/css/font-size) | Font size of message in the notification "Operator has left" |
-| notificationLeftDateDisplay | [display](http://htmlbook.ru/css/display) | Display type of date in the notification "Operator has left" |
-| notificationLeftDateFontSize | [font-size](http://htmlbook.ru/css/font-size) | Font size of date in the notification "Operator has left" |
-| notificationLeftDateColor | [color](http://htmlbook.ru/css/color) | Text color of date in the notification "Operator has left" |
 | margin | [margin](http://htmlbook.ru/css/margin) | Margin area |
 | avatarDisplay | [display](http://htmlbook.ru/css/display) | Avatar display type |
 | avatarImage | [background-image](http://htmlbook.ru/css/background-image) | Avatar default image path |
@@ -639,6 +603,20 @@ Message time
 | fontFamily | [font-family](http://htmlbook.ru/css/font-family) | Font family |
 | fontSize | [font-size](http://htmlbook.ru/css/font-size) | Font size |
 | top | [top](http://htmlbook.ru/css/top) | Top offset |
+
+#### Notification
+
+![Notification](assets/en/Notification.png)
+
+| Setting name | CSS property | Description |
+|----------------------------------|--------------------------------|---------------------------------|
+| linkColor | [color](http://htmlbook.ru/css/color) | Link text color |
+| fontFamily | [font-family](http://htmlbook.ru/css/font-family) | Font family |
+| fontSize | [font-size](http://htmlbook.ru/css/font-size) | Font size |
+| fontStyle | [font-style](http://htmlbook.ru/css/font-style) | Font style |
+| color | [color](http://htmlbook.ru/css/color) | Text color |
+| margin | [margin](http://htmlbook.ru/css/margin) | Margin area |
+| textAlign | [text-align](http://htmlbook.ru/css/text-align) | Text alignment |
 
 #### Offline
 
