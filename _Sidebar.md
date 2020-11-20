@@ -11,7 +11,7 @@
 
 ## [[ENG]]  
 ### [[Purpose]]
-### [[Structure of edna Web chat SDK]]
+### [[Structure of Threads Web chat SDK]]
 ### [[Widget installation]]
 ### [[Structure of the config file settings.json]]
 ### [[Methods and properties of API]]
