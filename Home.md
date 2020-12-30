@@ -3,5 +3,5 @@
 Документация на русском: [[РУС]]  
 English docs:  [[ENG]]  
 
-https://threads.im  
+https://edna.ru  
 support@edna.ru

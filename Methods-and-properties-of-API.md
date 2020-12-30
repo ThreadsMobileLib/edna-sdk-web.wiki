@@ -61,6 +61,9 @@ Hide chat container.
 
 #### `SDK API ThreadsWidget.onHideChat(callback)`
 
+**Method is deprecated.**
+Use `ThreadsWidget.on(event, callback)` with event `hideChat` instead
+
 The method is used to identify the callback function executed at the chat closure. E.g., the function can be used to make the custom button visible.
 
 ##### Parameters
