@@ -67,7 +67,7 @@
 
 *По умолчанию:*
 ```
-"../../threadswidget-3.33.1.min.js"
+"../../threadswidget-3.33.2.min.js"
 ```
 
 ---
@@ -78,7 +78,7 @@
 
 *По умолчанию:*
 ```
-"../../threadswidget-3.33.1.min.css"
+"../../threadswidget-3.33.2.min.css"
 ```
 
 ---
