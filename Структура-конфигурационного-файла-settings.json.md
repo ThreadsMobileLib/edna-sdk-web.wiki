@@ -25,7 +25,6 @@
 * [**Настройки поведения Чата**](#user-content-Настройки-поведения-Чата)
 	* [**webchat/allowedTypes**](#webchatallowedtypes)
 	* [**webchat/maximizeOnInit**](#webchatmaximizeoninit)
-	* [**webchat/disableInputOnQuickReplies**](#webchatdisableinputonquickreplies)
 	* [**webchat/disableQuoting**](#webchatdisablequoting)
 	* [**webchat/disableFormatSimpleMessages**](#webchatdisableformatsimplemessages)
 	* [**webchat/typingInterval**](#webchattypinginterval)
@@ -67,7 +66,7 @@
 
 *По умолчанию:*
 ```
-"../../threadswidget-3.33.2.min.js"
+"../../threadswidget-3.38.0.min.js"
 ```
 
 ---
@@ -78,7 +77,7 @@
 
 *По умолчанию:*
 ```
-"../../threadswidget-3.33.2.min.css"
+"../../threadswidget-3.38.0.min.css"
 ```
 
 ---
@@ -308,17 +307,6 @@ false
 #### **webchat/maximizeOnInit**
 
 Настройка, позволяющая автоматически разворачивать окно Чата при первой инициализации приложения. Следующие запуски Чата будут игнорировать эту настройку (будет использоваться последнее известное состояние). Данная опция работает только при использовании [стандартной стартовой кнопки](Настройка-темы-оформления#chatbutton), для этого параметр `isContainerHidden` (см. ниже) должен иметь значение `false`
-
-*По умолчанию:*
-```
-false
-```
-
----
-
-#### **webchat/disableInputOnQuickReplies**
-
-Установка этой настройки в значение `true` блокирует отправку сообщений при получении сообщения с быстрыми ответами
 
 *По умолчанию:*
 ```

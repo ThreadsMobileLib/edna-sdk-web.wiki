@@ -25,7 +25,6 @@
 * [**Настройки поведения Чата**](#user-content-Настройки-поведения-Чата)
 	* [**webchat/allowedTypes**](#webchatallowedtypes)
 	* [**webchat/maximizeOnInit**](#webchatmaximizeoninit)
-	* [**webchat/disableInputOnQuickReplies**](#webchatdisableinputonquickreplies)
 	* [**webchat/disableQuoting**](#webchatdisablequoting)
 	* [**webchat/disableFormatSimpleMessages**](#webchatdisableformatsimplemessages)
 	* [**webchat/typingInterval**](#webchattypinginterval)
@@ -69,7 +68,7 @@ Widget core (Javascript-file)
 
 *По умолчанию:*
 ```
-"../../threadswidget-3.33.2.min.js"
+"../../threadswidget-3.38.0.min.js"
 ```
 
 ---
@@ -80,7 +79,7 @@ Path to the CSS-file with widget styles
 
 *По умолчанию:*
 ```
-"../../threadswidget-3.33.2.min.css"
+"../../threadswidget-3.38.0.min.css"
 ```
 
 ---
@@ -310,17 +309,6 @@ none
 #### **webchat/maximizeOnInit**
 
 Maximize chat when the page opens.
-
-*По умолчанию:*
-```
-false
-```
-
----
-
-#### **webchat/disableInputOnQuickReplies**
-
-Block chat input when receiving buttons.
 
 *По умолчанию:*
 ```

@@ -229,6 +229,9 @@ Chat header
 | align | [text-align](http://htmlbook.ru/css/text-align) | Text alignment |
 | height | [height](http://htmlbook.ru/css/height) | Height |
 | backgroundColor | [background-color](http://htmlbook.ru/css/background-color) | Background color |
+| backgroundImage | [background-image](http://htmlbook.ru/css/background-image) | Background image or gradient |
+| backgroundSize | [background-size](http://htmlbook.ru/css/background-size) | Background image size |
+| backgroundPosition | [background-position](http://htmlbook.ru/css/background-position) | background image position |
 | fontFamily | [font-family](http://htmlbook.ru/css/font-family) | Font family |
 | fontSize | [font-size](http://htmlbook.ru/css/font-size) | Font size |
 | color | [color](http://htmlbook.ru/css/color) | Text color |
@@ -532,6 +535,7 @@ Outgoing message
 | quoteFontSize | [font-size](http://htmlbook.ru/css/font-size) | Quote font size |
 | quoteBorderColor | [border-color](http://htmlbook.ru/css/border-color) | Quote border color |
 | addQuoteImage | [background-image](http://htmlbook.ru/css/background-image) | Path to quote button image |
+| addQuoteImageSize | [background-size](http://htmlbook.ru/css/background-size) | Quote button image background size |
 | attachmentImageWidth | [width](http://htmlbook.ru/css/width) | Attached image width |
 | attachmentImageHeight | [height](http://htmlbook.ru/css/height) | Attached image height |
 | attachmentImagePadding | [padding](http://htmlbook.ru/css/padding) | Padding area of message with attached image |
@@ -578,6 +582,7 @@ Incoming messages
 | quoteFontSize | [font-size](http://htmlbook.ru/css/font-size) | Quote font size |
 | quoteBorderColor | [border-color](http://htmlbook.ru/css/border-color) | Quote border color |
 | addQuoteImage | [background-image](http://htmlbook.ru/css/background-image) | Path to quote button image |
+| addQuoteImageSize | [background-size](http://htmlbook.ru/css/background-size) | Quote button image background size |
 | attachmentImageType | - | Display type of attached image: "compact" (default), "full". |
 | attachmentImageWidth | [width](http://htmlbook.ru/css/width) | Attached image width |
 | attachmentImageHeight | [height](http://htmlbook.ru/css/height) | Attached image height |
