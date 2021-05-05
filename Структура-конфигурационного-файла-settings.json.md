@@ -42,6 +42,7 @@
 * [**Данные клиента**](#user-content-Данные-клиента)
 	* [**webchat/clientId**](#webchatclientid)
 	* [**webchat/clientData**](#webchatclientdata)
+	* [**webchat/extendedAuth**](#webchatextendedauth)
 	* [**webchat/signature**](#webchatsignature)
 * [**Настройки определения местоположения клиента**](#user-content-Настройки-определения-местоположения-клиента)
 	* [**webchat/enableGeoRequest**](#webchatenablegeorequest)
@@ -66,7 +67,7 @@
 
 *По умолчанию:*
 ```
-"../../threadswidget-3.38.0.min.js"
+"../../threadswidget-3.38.1.min.js"
 ```
 
 ---
@@ -77,7 +78,7 @@
 
 *По умолчанию:*
 ```
-"../../threadswidget-3.38.0.min.css"
+"../../threadswidget-3.38.1.min.css"
 ```
 
 ---
@@ -491,6 +492,17 @@ false
 *По умолчанию:*
 ```
 "clientData"
+```
+
+---
+
+#### **webchat/extendedAuth**
+
+Параметры расширенной авторизации. Подробное описание в разделе [Интеграции виджета](Интеграция-виджета-чата#Расширенная-авторизация)
+
+*По умолчанию:*
+```
+{}
 ```
 
 ---

@@ -4,6 +4,7 @@
 * [Widget configuration](#widget-configuration)
 	* [Connection to external edna API and the datastore](#connection-to-external-edna-api-and-the-datastore)
 	* [Authorized and unauthorized zones](#authorized-and-unauthorized-zones)
+* [Extended authorization (optional)](#extended-authorization-optional)
 * [Chat launch](#chat-launch)
 
 ### Widget code
@@ -122,6 +123,57 @@ clientData - json string, where you can pass additional custom user data. The pa
 ```
 
 **NOTE**: Examples in the SDK contain all necessary settings.
+
+
+### Extended authorization (optional)
+
+Optional extended authorization params.
+If required, use `extendedAuth` options section in `settings.json`.
+
+The `dataKey` parameter is a string that contains the name of the property in the global Javascript object `window`, which stores the object with extended data for authorization.
+Optional parameter, default value is `extendedAuth`
+
+```js
+window.extendedAuth = <JSON data>;
+```
+
+For example:
+```json
+{
+  "custom-property": "value for custom header",
+  "token": "some token value",
+  "type": "token type"
+}
+```
+
+Parameter `http.enabled` - enable or disable extended authorization mode for HTTP(S)-requests (`boolean`)
+Parameter `http.headersMap` - is an object whose keys are the names of the headers sended in HTTP(S)-requests, and their values are the names of the properties from the extended data object. In this way, you can configure any number of optional headers.
+
+For example:
+```json
+"extendedAuth": {
+    "dataKey": "extendedAuth",
+    "http": {
+        "enabled": true,
+        "headersMap": {
+            "Header-Name": "custom-property",
+            "X-Auth-Token": "token",
+            "X-Token-Type": "type"
+        }
+    }
+}
+```
+
+Example of request with extended authorization headers:
+```
+GET /some/backend/url
+Host: example.com
+Content-Type: application/json
+Header-Name: value for custom header
+X-Auth-Token: some token value
+X-Token-Type: token type
+...
+```
 
 ### Chat launch
 

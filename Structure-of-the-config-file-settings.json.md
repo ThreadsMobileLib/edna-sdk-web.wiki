@@ -42,6 +42,7 @@
 * [**Данные клиента**](#user-content-Данные-клиента)
 	* [**webchat/clientId**](#webchatclientid)
 	* [**webchat/clientData**](#webchatclientdata)
+	* [**webchat/extendedAuth**](#webchatextendedauth)
 	* [**webchat/signature**](#webchatsignature)
 * [**Настройки определения местоположения клиента**](#user-content-Настройки-определения-местоположения-клиента)
 	* [**webchat/enableGeoRequest**](#webchatenablegeorequest)
@@ -68,7 +69,7 @@ Widget core (Javascript-file)
 
 *По умолчанию:*
 ```
-"../../threadswidget-3.38.0.min.js"
+"../../threadswidget-3.38.1.min.js"
 ```
 
 ---
@@ -79,7 +80,7 @@ Path to the CSS-file with widget styles
 
 *По умолчанию:*
 ```
-"../../threadswidget-3.38.0.min.css"
+"../../threadswidget-3.38.1.min.css"
 ```
 
 ---
@@ -493,6 +494,17 @@ Name of the `window` property containing client data of the authorized client
 *По умолчанию:*
 ```
 "clientData"
+```
+
+---
+
+#### **webchat/extendedAuth**
+
+Extended authorization params. Description in [Widget installation](Widget-installation#Extended-authorization)
+
+*По умолчанию:*
+```
+{}
 ```
 
 ---
