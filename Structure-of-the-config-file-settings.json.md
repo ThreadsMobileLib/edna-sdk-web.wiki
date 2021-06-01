@@ -27,11 +27,13 @@
 	* [**webchat/maximizeOnInit**](#webchatmaximizeoninit)
 	* [**webchat/disableQuoting**](#webchatdisablequoting)
 	* [**webchat/disableFormatSimpleMessages**](#webchatdisableformatsimplemessages)
+	* [**webchat/enableInlineMediaPlayers**](#webchatenableinlinemediaplayers)
 	* [**webchat/typingInterval**](#webchattypinginterval)
 * [**Локализация**](#user-content-Локализация)
 	* [**webchat/locale**](#webchatlocale)
 	* [**webchat/locales**](#webchatlocales)
 * [**Настройки шапки Чата**](#user-content-Настройки-шапки-Чата)
+	* [**webchat/hideBadBrowserWarning**](#webchathidebadbrowserwarning)
 	* [**webchat/chatHeader**](#webchatchatheader)
 	* [**webchat/chatHeader/hideSearchText**](#webchatchatheaderhidesearchtext)
 	* [**webchat/chatHeader/showOrganisationUnit**](#webchatchatheadershoworganisationunit)
@@ -69,7 +71,7 @@ Widget core (Javascript-file)
 
 *По умолчанию:*
 ```
-"../../threadswidget-3.38.1.min.js"
+"../../threadswidget-3.40.0.min.js"
 ```
 
 ---
@@ -80,7 +82,7 @@ Path to the CSS-file with widget styles
 
 *По умолчанию:*
 ```
-"../../threadswidget-3.38.1.min.css"
+"../../threadswidget-3.40.0.min.css"
 ```
 
 ---
@@ -340,6 +342,17 @@ false
 
 ---
 
+#### **webchat/enableInlineMediaPlayers**
+
+Enable inline player for messages with media attcahment (`true`/`false`).
+
+*По умолчанию:*
+```
+true
+```
+
+---
+
 #### **webchat/typingInterval**
 
 Send info of client typing to operator at most than value (ms)
@@ -379,9 +392,20 @@ locales": {}
 
 ### **Настройки шапки Чата**
 
+#### **webchat/hideBadBrowserWarning**
+
+Hides the [warning](Configuration-of-appearance-theme#badbrowser) about unsupported browser
+
+*По умолчанию:*
+```
+false
+```
+
+---
+
 #### **webchat/chatHeader**
 
-Widget header
+Widget [header](Configuration-of-appearance-theme#chatheader)
 
 *По умолчанию:*
 ```

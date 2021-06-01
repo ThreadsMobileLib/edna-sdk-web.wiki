@@ -5,7 +5,9 @@
 * [Component styles](#component-styles)
 	* [Global](#global)
 	* [AttachmentButton](#attachmentbutton)
+	* [AudioPlayer](#audioplayer)
 	* [BackButton](#backbutton)
+	* [BadBrowser](#badbrowser)
 	* [Button](#button)
 	* [Chat](#chat)
 	* [ChatBody](#chatbody)
@@ -115,6 +117,23 @@ Used to add attachments.
 | backgroundImage | [background-image](http://htmlbook.ru/css/background-image) | Background image path |
 | backgroundImageHover | [background-image](http://htmlbook.ru/css/background-image) | Background image path (hover) |
 
+#### AudioPlayer
+
+| Setting name | CSS property | Description |
+|----------------------------------|--------------------------------|---------------------------------|
+| errorColor | [color](http://htmlbook.ru/css/color) | Text color |
+| timeColor | [color](http://htmlbook.ru/css/color) | Text color |
+| recognizeButtonBackgroundColor | [background-color](http://htmlbook.ru/css/background-color) | Background color |
+| recognizeButtonColor | [color](http://htmlbook.ru/css/color) | Text color |
+| preloaderColor | [color](http://htmlbook.ru/css/color) | Background color |
+| progressThumbBackground | [background](http://htmlbook.ru/css/background) | Background color |
+| progressTrackBackground | [background](http://htmlbook.ru/css/background) | Background color |
+| progressFilledBackground | [background](http://htmlbook.ru/css/background) | Background color |
+| playBackgroundColor | [background-color](http://htmlbook.ru/css/background-color) | Background color |
+| pauseBackgroundColor | [background-color](http://htmlbook.ru/css/background-color) | Background color |
+| playIcon | [background-image](http://htmlbook.ru/css/background-image) | Background image path |
+| pauseIcon | [background-image](http://htmlbook.ru/css/background-image) | Background image path |
+
 #### BackButton
 
 ![BackButton](assets/en/BackButton.png)
@@ -131,6 +150,19 @@ Button "Back" in the chat header
 | backgroundSize | [background-size](http://htmlbook.ru/css/background-size) | Background image size |
 | backgroundImage | [background-image](http://htmlbook.ru/css/background-image) | Background image path |
 | backgroundImageHover | [background-image](http://htmlbook.ru/css/background-image) | Background image path (hover) |
+
+#### BadBrowser
+
+![BadBrowser](assets/en/BadBrowser.png)
+
+Incomplete browser support warning
+
+| Setting name | CSS property | Description |
+|----------------------------------|--------------------------------|---------------------------------|
+| backgroundColor | [background-color](http://htmlbook.ru/css/background-color) | Background color |
+| color | [color](http://htmlbook.ru/css/color) | Text color |
+| openBackgroundImage | [background-image](http://htmlbook.ru/css/background-image) | Expanded icon |
+| closeBackgroundImage | [background-image](http://htmlbook.ru/css/background-image) | Collapsed icon |
 
 #### Button
 
@@ -529,6 +561,7 @@ Outgoing message
 | borderBottomLeftRadius | [border-bottom-left-radius](http://htmlbook.ru/css/border-bottom-left-radius) | Bottom left border radius |
 | borderTopRightRadius | [border-top-right-radius](http://htmlbook.ru/css/border-top-right-radius) | Top right border radius |
 | borderBottomRightRadius | [border-bottom-right-radius](http://htmlbook.ru/css/border-bottom-right-radius) | Bottom right border radius |
+| blinkBackgroundColor | [background-color](http://htmlbook.ru/css/background-color) | Background color of blinking message |
 | pointerDisplay | [display](http://htmlbook.ru/css/display) | Pointer display type |
 | marginTop | [margin-top](http://htmlbook.ru/css/margin-top) | Margin top |
 | quoteColor | [color](http://htmlbook.ru/css/color) | Quote font color |
@@ -575,6 +608,7 @@ Incoming messages
 | borderBottomLeftRadius | [border-bottom-left-radius](http://htmlbook.ru/css/border-bottom-left-radius) | Bottom left border radius |
 | borderTopRightRadius | [border-top-right-radius](http://htmlbook.ru/css/border-top-right-radius) | Top right border radius |
 | borderBottomRightRadius | [border-bottom-right-radius](http://htmlbook.ru/css/border-bottom-right-radius) | Bottom right border radius |
+| blinkBackgroundColor | [background-color](http://htmlbook.ru/css/background-color) | Background color of blinking message |
 | pointerType | - | Pointer type. Valid values: "1", "2" |
 | pointerDisplay | [display](http://htmlbook.ru/css/display) | Pointer display type |
 | marginTop | [margin-top](http://htmlbook.ru/css/margin-top) | Margin top |
