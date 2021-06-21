@@ -123,8 +123,10 @@ Used to add attachments.
 |----------------------------------|--------------------------------|---------------------------------|
 | errorColor | [color](http://htmlbook.ru/css/color) | Text color |
 | timeColor | [color](http://htmlbook.ru/css/color) | Text color |
-| recognizeButtonBackgroundColor | [background-color](http://htmlbook.ru/css/background-color) | Background color |
-| recognizeButtonColor | [color](http://htmlbook.ru/css/color) | Text color |
+| speechTextColor | [color](http://htmlbook.ru/css/color) | Сolor of expanded text |
+| speechButtonBackgroundColor | [background-color](http://htmlbook.ru/css/background-color) | Background color of speech button |
+| speechButtonColor | [color](http://htmlbook.ru/css/color) | Text color of speech button |
+| speechPreloaderIcon | [background-image](http://htmlbook.ru/css/background-image) | Path to image of speech preloader icon |
 | preloaderColor | [color](http://htmlbook.ru/css/color) | Background color |
 | progressThumbBackground | [background](http://htmlbook.ru/css/background) | Background color |
 | progressTrackBackground | [background](http://htmlbook.ru/css/background) | Background color |
