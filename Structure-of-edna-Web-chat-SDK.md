@@ -1,15 +1,15 @@
 #### Table of contents
-* [threadswidget-3.46.0.min.js](#threadswidget-3460minjs)
-* [threadswidget-3.46.0.min.css](#threadswidget-3460mincss)
+* [threadswidget-3.46.1.min.js](#threadswidget-3461minjs)
+* [threadswidget-3.46.1.min.css](#threadswidget-3461mincss)
 * [examples](#examples)
 	* [Standard](#standard)
 	* [Custom button](#custom-button)
 
-### threadswidget-3.46.0.min.js
+### threadswidget-3.46.1.min.js
 
 The main file (bundle) of the app.
 
-### threadswidget-3.46.0.min.css
+### threadswidget-3.46.1.min.css
 
 The main CSS file of the app.
 
