@@ -18,7 +18,7 @@
 
 #### `SDK API ThreadsWidget.showChat()`
 
-Отобразить контейнер с Чатом. 
+Отобразить контейнер с Чатом.
 
 **Пример**
 
@@ -28,7 +28,7 @@
 
 #### `SDK API ThreadsWidget.hideChat()`
 
-Скрыть контейнер с Чатом. 
+Скрыть контейнер с Чатом.
 
 **Пример**
 
@@ -50,15 +50,13 @@
 **Пример**
 
 ```js
-ThreadsWidget.onHideChat(function() {
-    $('#custom').fadeIn('fast')
-})
+ThreadsWidget.onHideChat(function () {
+  $('#custom').fadeIn('fast');
+});
 ```
 
 > Вышеприведенные методы предназначены для управления видимостью Чата. Их следует использовать в случае, когда вместо [стандартной стартовой кнопки](Настройка-темы-оформления#chatbutton) используется другой способ (например, пользовательская стартовая кнопка) чтобы показать/скрыть Чат. Для переключения Чата в режим без стандартной стартовой кнопки нужно установить в [конфигурации Чата](Структура-конфигурационного-файла-settings.json) параметр `isContainerHidden` в значение `true`.
 > Полный пример создания собственной кнопки для управления видимостью Чата вы найдете в директории `examples/Custom button` SDK.
-
-
 
 #### `SDK API ThreadsWidget.version()`
 
@@ -67,7 +65,7 @@ ThreadsWidget.onHideChat(function() {
 **Пример**
 
 ```js
-ThreadsWidget.version()
+ThreadsWidget.version();
 ```
 
 #### `SDK API ThreadsWidget.commitHash()`
@@ -77,12 +75,12 @@ ThreadsWidget.version()
 **Пример**
 
 ```js
-ThreadsWidget.commitHash()
+ThreadsWidget.commitHash();
 ```
 
 #### `SDK API ThreadsWidget.onLoad(callback)`
 
-Метод позволяет указать функцию обратного вызова, выполняющуюся при завершении загрузки Чата. 
+Метод позволяет указать функцию обратного вызова, выполняющуюся при завершении загрузки Чата.
 
 **Параметры**
 
@@ -91,9 +89,9 @@ ThreadsWidget.commitHash()
 **Пример**
 
 ```js
-ThreadsWidget.onLoad(function() {
-    // remove preloaders etc.
-})
+ThreadsWidget.onLoad(function () {
+  // remove preloaders etc.
+});
 ```
 
 #### `SDK API ThreadsWidget.on(event, callback)`
@@ -120,15 +118,15 @@ ThreadsWidget.onLoad(function() {
 
 `hideInviteMessage` - событие наступает при скрытии приветственного сообщения
 
-`changeOperationMode` - событие наступает при изменении режима работы чата. После наступление события вызовется обработчик в который будут переданы данные. 
+`changeOperationMode` - событие наступает при изменении режима работы чата. После наступление события вызовется обработчик в который будут переданы данные.
+
 ```js
-{ 
+{
     isNowInactive: Boolean - Принимает значение true/false, если наступило событие когда чат стал неактивным/активным, согласно настройкам режима работы чата
 }
-``` 
+```
 
-`changeUnreadCounter` - событие наступает при появлении непрочитанных сообщений в чате. В обработчик будет передано количество непрочитанных сообщений. 
-
+`changeUnreadCounter` - событие наступает при появлении непрочитанных сообщений в чате. В обработчик будет передано количество непрочитанных сообщений.
 
 #### `SDK API ThreadsWidget.setLocale('localeCode')`
 
@@ -137,7 +135,7 @@ ThreadsWidget.onLoad(function() {
 **Пример**
 
 ```js
-ThreadsWidget.setLocale('en')
+ThreadsWidget.setLocale('en');
 ```
 
 #### `SDK API ThreadsWidget.reInit([Object])`
@@ -148,18 +146,17 @@ ThreadsWidget.setLocale('en')
 
 ```js
 ThreadsWidget.reInit({
-	clientId: ''
-})
+  clientId: '',
+});
 ```
 
 **Пример перехода в авторизованный режим**
 
 ```js
 ThreadsWidget.reInit({
-	clientId: 'h5lkdj3dxdkjdn123oxsdmvkaffqef'
-})
+  clientId: 'h5lkdj3dxdkjdn123oxsdmvkaffqef',
+});
 ```
-
 
 #### `SDK API ThreadsWidget.getUnreadCounter()`
 
@@ -168,7 +165,7 @@ ThreadsWidget.reInit({
 **Пример**
 
 ```js
-ThreadsWidget.getUnreadCounter()
+ThreadsWidget.getUnreadCounter();
 ```
 
 #### `SDK API ThreadsWidget.setUnavailable([Boolean])`
@@ -176,12 +173,13 @@ ThreadsWidget.getUnreadCounter()
 Метод позволяет на лету изменять доступность чата.
 
 При этом edna обеспечивает обработку бизнес-сценария, при наступлении соответствующих условий:
-* если был вызов "сделать чат недоступным", когда у клиента активный тред, то edna оставляет чат доступным
-* если был вызов "сделать чат недоступным", когда у клиента не было активного треда, но виджет был развернут - чат остается видимым, но поле ввода не доступно
-* в остальных случаях произойдет скрытие чата
+
+- если был вызов "сделать чат недоступным", когда у клиента активный тред, то edna оставляет чат доступным
+- если был вызов "сделать чат недоступным", когда у клиента не было активного треда, но виджет был развернут - чат остается видимым, но поле ввода не доступно
+- в остальных случаях произойдет скрытие чата
 
 **Пример**
 
 ```js
-ThreadsWidget.setUnavailable(true)
+ThreadsWidget.setUnavailable(true);
 ```

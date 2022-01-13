@@ -35,13 +35,13 @@ The below methods are devised to manage chat visibility. For example, use them i
 
 ```json
 "isContainerHidden": true
-``` 
+```
 
 The full example of custom button creation to manage the visibility of the chat you can find in the folder `examples/Custom button`.
 
 #### `SDK API ThreadsWidget.showChat()`
 
-Show chat container. 
+Show chat container.
 
 ##### Example
 
@@ -73,9 +73,9 @@ The method is used to identify the callback function executed at the chat closur
 ##### Example
 
 ```js
-ThreadsWidget.onHideChat(function() {
-    $('#custom').fadeIn('fast')
-})
+ThreadsWidget.onHideChat(function () {
+  $('#custom').fadeIn('fast');
+});
 ```
 
 #### `SDK API ThreadsWidget.version()`
@@ -85,7 +85,7 @@ Method returning chat version
 ##### Example
 
 ```js
-ThreadsWidget.version()
+ThreadsWidget.version();
 ```
 
 #### `SDK API ThreadsWidget.commitHash()`
@@ -95,7 +95,7 @@ Method returning the hash of the commit of the chat build
 ##### Example
 
 ```js
-ThreadsWidget.commitHash()
+ThreadsWidget.commitHash();
 ```
 
 #### `SDK API ThreadsWidget.onLoad(callback)`
@@ -104,14 +104,14 @@ The method is used to identify the callback function executed when the chat is l
 
 ##### Parameters
 
-`callback` - function executed when the chat is loaded 
+`callback` - function executed when the chat is loaded
 
 ##### Example
 
 ```js
-ThreadsWidget.onLoad(function() {
-    // remove preloaders etc.
-})
+ThreadsWidget.onLoad(function () {
+  // remove preloaders etc.
+});
 ```
 
 #### `SDK API ThreadsWidget.on(event, callback)`
@@ -126,7 +126,7 @@ This method allows to set an event handler. It is necessary to set the event han
 
 ###### For the event name you can set the following
 
-`hideChat` -  this event occurs when the chat container is hiding
+`hideChat` - this event occurs when the chat container is hiding
 
 `showChat` - this event occurs when the chat container is showing
 
@@ -139,14 +139,14 @@ This method allows to set an event handler. It is necessary to set the event han
 `hideInviteMessage` - this event occurs when the invite message is disappearing
 
 `changeOperationMode` - this event occurs when operation mode is changed. When an event occurs, handler will be called with data:
+
 ```js
-{ 
+{
     isNowInactive: Boolean - Get the value true / false, then the web chat should be be hidden or shown according edna operation mode settings.
 }
-``` 
+```
 
 `changeUnreadCounter` - this event occurs when count of unread messages is changed. When an event occurs, handler will be called with new counter
-
 
 #### `SDK API ThreadsWidget.setLocale(locale)`
 
@@ -155,9 +155,8 @@ Method changing chat locale language
 ##### Example
 
 ```js
-ThreadsWidget.setLocale('ru')
+ThreadsWidget.setLocale('ru');
 ```
-
 
 #### `SDK API ThreadsWidget.getUnreadCounter()`
 
@@ -166,19 +165,20 @@ This method return count of unread messages in widget.
 ##### Example
 
 ```js
-ThreadsWidget.getUnreadCounter()
+ThreadsWidget.getUnreadCounter();
 ```
 
 #### `SDK API ThreadsWidget.setUnavailable([Boolean])`
 
 The method allows to manage widget visibility.
 edna provides processing of a business scenarios when the conditions come:
-* after getting call `setUnavailable` edna leaves a widget visible, if a client has active thread.
-* after getting call `setUnavailable` edna leaves a widget visible and blocks an input field, if a client has an opened widget.
-* All other calls hide the widget.
+
+- after getting call `setUnavailable` edna leaves a widget visible, if a client has active thread.
+- after getting call `setUnavailable` edna leaves a widget visible and blocks an input field, if a client has an opened widget.
+- All other calls hide the widget.
 
 ##### Example
 
 ```js
-ThreadsWidget.setUnavailable(true)
+ThreadsWidget.setUnavailable(true);
 ```

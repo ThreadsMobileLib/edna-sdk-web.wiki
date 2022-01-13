@@ -1,7 +1,7 @@
 ### edna webchat SDK
 
 Документация на русском: [[РУС]]  
-English docs:  [[ENG]]  
+English docs: [[ENG]]
 
 https://edna.ru  
 support@edna.ru

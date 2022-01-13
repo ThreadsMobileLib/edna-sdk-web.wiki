@@ -42,35 +42,33 @@
 
 ```json
 {
-    "fonts": [
-        "/font1.css",    
-        "https://example.com/font2.css"    
-    ],
-    "desktop": {
-        "Global": {},
-        "component1": {},
-        "component2": {},
-        "componentN": {}
-    },
-    "mobile": {
-        "Global": {},
-        "component1": {},
-        "component2": {},
-        "componentN": {}
-    }
+  "fonts": ["/font1.css", "https://example.com/font2.css"],
+  "desktop": {
+    "Global": {},
+    "component1": {},
+    "component2": {},
+    "componentN": {}
+  },
+  "mobile": {
+    "Global": {},
+    "component1": {},
+    "component2": {},
+    "componentN": {}
+  }
 }
 ```
 
 ### First configuration level. Application type
 
 There are following sections on the first configuration level:
-* `fonts` - array of references to CSS-files of web fonts
-* `desktop` - widget style for desktop browsers
-* `mobile` - widget style for mobile browsers. Inherits styles of desktop section and allows to override them
-* `mobileS` - styles in this section are used for the mobile devices withe the display width up to 320px. Inherits the styles of section `mobile` and allows to override them
-* `mobileM` - styles in this section are used for the mobile devices withe the display width from 321px to 425px. Inherits the styles of section `mobile` and allows to override them
-* `mobileL` - styles in this section are used for the mobile devices withe the display width from 376px to 425px. Inherits the styles of section `mobile` and allows to override them
-* `tablet` - styles in this section are used for the mobile devices withe the display width from 426px to 1023px. Inherits the styles of section `mobile` and allows to override them
+
+- `fonts` - array of references to CSS-files of web fonts
+- `desktop` - widget style for desktop browsers
+- `mobile` - widget style for mobile browsers. Inherits styles of desktop section and allows to override them
+- `mobileS` - styles in this section are used for the mobile devices withe the display width up to 320px. Inherits the styles of section `mobile` and allows to override them
+- `mobileM` - styles in this section are used for the mobile devices withe the display width from 321px to 425px. Inherits the styles of section `mobile` and allows to override them
+- `mobileL` - styles in this section are used for the mobile devices withe the display width from 376px to 425px. Inherits the styles of section `mobile` and allows to override them
+- `tablet` - styles in this section are used for the mobile devices withe the display width from 426px to 1023px. Inherits the styles of section `mobile` and allows to override them
 
 **Important!**
 
@@ -830,7 +828,5 @@ Container to show the content of the external resource
 | errorTextFontSize | [font-size](http://htmlbook.ru/css/font-size) | Error message font size |
 | errorTextFontFamily | [font-family](http://htmlbook.ru/css/font-family) | Error message font family |
 | errorTextTextAlign | [text-align](http://htmlbook.ru/css/text-align) | Error message text alignment |
-
-
 
 

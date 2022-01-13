@@ -1,15 +1,15 @@
 #### Содержание
-* [threadswidget-3.48.4.min.js](#threadswidget-3484minjs)
-* [threadswidget-3.48.4.min.css](#threadswidget-3484mincss)
+* [threadswidget-3.52.0.min.js](#threadswidget-3520minjs)
+* [threadswidget-3.52.0.min.css](#threadswidget-3520mincss)
 * [examples](#examples)
 	* [Standard](#standard)
 	* [Custom button](#custom-button)
 
-### threadswidget-3.48.4.min.js
+### threadswidget-3.52.0.min.js
 
 Главный файл (bundle) приложения.
 
-### threadswidget-3.48.4.min.css
+### threadswidget-3.52.0.min.css
 
 Файл стилей приложения.
 
@@ -19,8 +19,8 @@
 
 #### Standard
 
-Пример "из коробки". Используется стандартная кнопка Чата. 
+Пример "из коробки". Используется стандартная кнопка Чата.
 
 #### Custom button
 
-Пример, демонстрирующий, как можно использовать любой DOM-элемент страницы для управления видимостью Чата. [Подробнее о методах и свойствах API](Методы-и-свойства-api). 
+Пример, демонстрирующий, как можно использовать любой DOM-элемент страницы для управления видимостью Чата. [Подробнее о методах и свойствах API](Методы-и-свойства-api).
