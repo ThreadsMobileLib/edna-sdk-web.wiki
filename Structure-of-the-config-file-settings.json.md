@@ -72,7 +72,7 @@ Widget core (Javascript-file)
 
 *По умолчанию:*
 ```
-"../../threadswidget-3.52.0.min.js"
+"../../threadswidget-3.53.0.min.js"
 ```
 
 ---
@@ -83,7 +83,7 @@ Path to the CSS-file with widget styles
 
 *По умолчанию:*
 ```
-"../../threadswidget-3.52.0.min.css"
+"${STYLE_SDK_NAME}"
 ```
 
 ---

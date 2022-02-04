@@ -69,7 +69,7 @@
 
 *По умолчанию:*
 ```
-"../../threadswidget-3.52.0.min.js"
+"../../threadswidget-3.53.0.min.js"
 ```
 
 ---
@@ -80,7 +80,7 @@
 
 *По умолчанию:*
 ```
-"../../threadswidget-3.52.0.min.css"
+"${STYLE_SDK_NAME}"
 ```
 
 ---
