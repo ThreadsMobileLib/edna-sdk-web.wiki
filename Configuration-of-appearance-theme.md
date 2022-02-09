@@ -287,7 +287,7 @@ Note: settings that are not described below will be ignored.
 | wrapperBorder | [border](http://htmlbook.ru/css/border) | Component border style |
 | wrapperPadding | [padding](http://htmlbook.ru/css/padding) | Component padding area |
 | wrapperBackgroundColor | [background-color](http://htmlbook.ru/css/background-color) | Component background color |
-| buttonsPlacement | - | Varying the placement of buttons in a component, button names: "attach", "send", "emoji", configuration [[left side buttons], [right side buttons]] |
+| buttonsPlacement | - | Varying the placement of buttons in a component, button names: "attach", "send", "emoji", configuration `buttonsPlacement: [[left side buttons], [right side buttons]]` |
 | placeholderColor | [color](http://htmlbook.ru/css/color) | Placeholder text color |
 | backgroundColor | [background-color](http://htmlbook.ru/css/background-color) | Input field background color |
 | color | [color](http://htmlbook.ru/css/color) | Input field text color |
