@@ -1,7 +1,6 @@
 #### Содержание
 * [**Файлы чата**](#user-content-Файлы-чата)
 	* [**filename**](#filename)
-	* [**style**](#style)
 * [**Подключение к сервисам Чат-платформы**](#user-content-Подключение-к-сервисам-Чат-платформы)
 	* [**webchat/package, webchat/uid**](#webchatpackage-webchatuid)
 	* [**webchat/appMarker**](#webchatappmarker)
@@ -69,7 +68,7 @@
 
 *По умолчанию:*
 ```
-"../../threadswidget-3.53.0.min.js"
+"../../threadswidget-4.0.0.min.js"
 ```
 
 ---

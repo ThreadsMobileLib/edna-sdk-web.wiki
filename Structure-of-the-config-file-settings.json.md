@@ -1,7 +1,6 @@
 #### Table of contents
 * [**Файлы чата**](#user-content-Файлы-чата)
 	* [**filename**](#filename)
-	* [**style**](#style)
 * [**Подключение к сервисам Чат-платформы**](#user-content-Подключение-к-сервисам-Чат-платформы)
 	* [**webchat/package, webchat/uid**](#webchatpackage-webchatuid)
 	* [**webchat/appMarker**](#webchatappmarker)
@@ -72,18 +71,7 @@ Widget core (Javascript-file)
 
 *По умолчанию:*
 ```
-"../../threadswidget-3.53.0.min.js"
-```
-
----
-
-#### **style**
-
-Path to the CSS-file with widget styles
-
-*По умолчанию:*
-```
-"${STYLE_SDK_NAME}"
+"../../threadswidget-4.0.0.min.js"
 ```
 
 ---

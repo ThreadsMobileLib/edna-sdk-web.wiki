@@ -3,42 +3,42 @@
 * [First configuration level. Application type](#first-configuration-level-application-type)
 * [Second configuration level. Component styles](#second-configuration-level-component-styles)
 * [Component styles](#component-styles)
-	* [Global](#global)
-	* [AttachmentButton](#attachmentbutton)
-	* [AudioPlayerClient](#audioplayerclient)
-	* [AudioPlayerOperator](#audioplayeroperator)
-	* [BackButton](#backbutton)
-	* [BadBrowser](#badbrowser)
-	* [Button](#button)
-	* [Chat](#chat)
-	* [ChatBody](#chatbody)
-	* [ChatButton](#chatbutton)
-	* [ChatHeader](#chatheader)
-	* [ChatInput](#chatinput)
-	* [ChatInvite](#chatinvite)
-	* [ChatMessagesBadge](#chatmessagesbadge)
-	* [ChatPoll](#chatpoll)
-	* [ChatWelcome](#chatwelcome)
-	* [CloseButton](#closebutton)
-	* [DateBar](#datebar)
-	* [Emoji](#emoji)
-	* [EmojiButton](#emojibutton)
-	* [InputText](#inputtext)
-	* [Link](#link)
-	* [MessageClient](#messageclient)
-	* [MessageOperator](#messageoperator)
-	* [MessageTime](#messagetime)
-	* [Notification](#notification)
-	* [Offline](#offline)
-	* [Preloader](#preloader)
-	* [Preview](#preview)
-	* [QuickQuestions](#quickquestions)
-	* [ScrollButton](#scrollbutton)
-	* [ScrollButtonBadge](#scrollbuttonbadge)
-	* [SendButton](#sendbutton)
-	* [SocialLinks](#sociallinks)
-	* [Typing](#typing)
-	* [WebView](#webview)
+	* [Global.ts](#globalts)
+	* [AttachmentButton.ts](#attachmentbuttonts)
+	* [AudioPlayerClient.ts](#audioplayerclientts)
+	* [AudioPlayerOperator.ts](#audioplayeroperatorts)
+	* [BackButton.ts](#backbuttonts)
+	* [BadBrowser.ts](#badbrowserts)
+	* [Button.ts](#buttonts)
+	* [Chat.ts](#chatts)
+	* [ChatBody.ts](#chatbodyts)
+	* [ChatButton.ts](#chatbuttonts)
+	* [ChatHeader.ts](#chatheaderts)
+	* [ChatInput.ts](#chatinputts)
+	* [ChatInvite.ts](#chatinvitets)
+	* [ChatMessagesBadge.ts](#chatmessagesbadgets)
+	* [ChatPoll.ts](#chatpollts)
+	* [ChatWelcome.ts](#chatwelcomets)
+	* [CloseButton.ts](#closebuttonts)
+	* [DateBar.ts](#datebarts)
+	* [Emoji.ts](#emojits)
+	* [EmojiButton.ts](#emojibuttonts)
+	* [InputText.ts](#inputtextts)
+	* [Link.ts](#linkts)
+	* [MessageClient.ts](#messageclientts)
+	* [MessageOperator.ts](#messageoperatorts)
+	* [MessageTime.ts](#messagetimets)
+	* [Notification.ts](#notificationts)
+	* [Offline.ts](#offlinets)
+	* [Preloader.ts](#preloaderts)
+	* [Preview.ts](#previewts)
+	* [QuickQuestions.ts](#quickquestionsts)
+	* [ScrollButton.ts](#scrollbuttonts)
+	* [ScrollButtonBadge.ts](#scrollbuttonbadgets)
+	* [SendButton.ts](#sendbuttonts)
+	* [SocialLinks.ts](#sociallinksts)
+	* [Typing.ts](#typingts)
+	* [WebView.ts](#webviewts)
 
 ### The structure of section webchat.theme in the configuration file settings.json
 
@@ -92,7 +92,7 @@ The most of the settings are just standard CSS-properties. The list of the compo
 
 Note: settings that are not described below will be ignored.
 
-#### Global
+#### Global.ts
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
@@ -100,9 +100,7 @@ Note: settings that are not described below will be ignored.
 | fontSize | [font-size](http://htmlbook.ru/css/font-size) | Font size |
 | color | [color](http://htmlbook.ru/css/color) | Text color |
 
-#### AttachmentButton
-
-![AttachmentButton](assets/en/AttachmentButton.png)
+#### AttachmentButton.ts
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
@@ -115,7 +113,7 @@ Note: settings that are not described below will be ignored.
 | borderColorHover | [border-color](http://htmlbook.ru/css/border-color) | Border color (hover) |
 | backgroundImageHover | [background-image](http://htmlbook.ru/css/background-image) | Background image path (hover) |
 
-#### AudioPlayerClient
+#### AudioPlayerClient.ts
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
@@ -134,7 +132,7 @@ Note: settings that are not described below will be ignored.
 | playIcon | [background-image](http://htmlbook.ru/css/background-image) | Background image path |
 | pauseIcon | [background-image](http://htmlbook.ru/css/background-image) | Background image path |
 
-#### AudioPlayerOperator
+#### AudioPlayerOperator.ts
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
@@ -153,9 +151,7 @@ Note: settings that are not described below will be ignored.
 | playIcon | [background-image](http://htmlbook.ru/css/background-image) | Background image path |
 | pauseIcon | [background-image](http://htmlbook.ru/css/background-image) | Background image path |
 
-#### BackButton
-
-![BackButton](assets/en/BackButton.png)
+#### BackButton.ts
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
@@ -163,9 +159,7 @@ Note: settings that are not described below will be ignored.
 | backgroundImage | [background-image](http://htmlbook.ru/css/background-image) | Background image path |
 | backgroundImageHover | [background-image](http://htmlbook.ru/css/background-image) | Background image path (hover) |
 
-#### BadBrowser
-
-![BadBrowser](assets/en/BadBrowser.png)
+#### BadBrowser.ts
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
@@ -175,9 +169,7 @@ Note: settings that are not described below will be ignored.
 | openBackgroundImage | [background-image](http://htmlbook.ru/css/background-image) | Expanded icon |
 | closeBackgroundImage | [background-image](http://htmlbook.ru/css/background-image) | Collapsed icon |
 
-#### Button
-
-![Button](assets/en/Button.png)
+#### Button.ts
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
@@ -202,9 +194,7 @@ Note: settings that are not described below will be ignored.
 | colorHover | [color](http://htmlbook.ru/css/color) | Font color (hover) |
 | backgroundColorHover | [background-color](http://htmlbook.ru/css/background-color) | Background color (hover) |
 
-#### Chat
-
-![Chat](assets/en/Chat.png)
+#### Chat.ts
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
@@ -219,18 +209,14 @@ Note: settings that are not described below will be ignored.
 | scrollbarBackgroundColor | [background-color](http://htmlbook.ru/css/background-color) | Scrollbar color |
 | scrollbarBorderRadius | [border-radius](http://htmlbook.ru/css/border-radius) | Scrollbar border radius |
 
-#### ChatBody
-
-![ChatBody](assets/en/ChatBody.png)
+#### ChatBody.ts
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
 | backgroundColor | [background-color](http://htmlbook.ru/css/background-color) | Background color |
 | boxShadow | [box-shadow](http://htmlbook.ru/css/box-shadow) | Shadow |
 
-#### ChatButton
-
-![ChatButton](assets/en/ChatButton.png)
+#### ChatButton.ts
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
@@ -244,9 +230,7 @@ Note: settings that are not described below will be ignored.
 | right | [right](http://htmlbook.ru/css/right) | Distance between the element's right edge and the page's right edge |
 | bottom | [bottom](http://htmlbook.ru/css/bottom) | Distance between the element's bottom edge and the page's bottom edge |
 
-#### ChatHeader
-
-![ChatHeader](assets/en/ChatHeader.png)
+#### ChatHeader.ts
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
@@ -276,9 +260,7 @@ Note: settings that are not described below will be ignored.
 | agentInfoFontWeight | [font-weight](http://htmlbook.ru/css/font-weight) | Additional info font weight |
 | agentInfoMaxWidth | [max-width](http://htmlbook.ru/css/max-width) | Maximum width of additional info |
 
-#### ChatInput
-
-![ChatInput](assets/en/ChatInput.png)
+#### ChatInput.ts
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
@@ -298,9 +280,7 @@ Note: settings that are not described below will be ignored.
 | paddingLeft | [padding-left](http://htmlbook.ru/css/padding-left) | Inner left padding of a textarea |
 | paddingRight | [padding-right](http://htmlbook.ru/css/padding-right) | Inner right padding of a textarea |
 
-#### ChatInvite
-
-![ChatInvite](assets/en/ChatInvite.png)
+#### ChatInvite.ts
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
@@ -319,9 +299,7 @@ Note: settings that are not described below will be ignored.
 | buttonColor | [color](http://htmlbook.ru/css/color) | Close button foreground color |
 | buttonBackgroundColor | [background-color](http://htmlbook.ru/css/background-color) | Close button background color |
 
-#### ChatMessagesBadge
-
-![ChatMessagesBadge](assets/en/ChatMessagesBadge.png)
+#### ChatMessagesBadge.ts
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
@@ -336,9 +314,7 @@ Note: settings that are not described below will be ignored.
 | bottom | [bottom](http://htmlbook.ru/css/bottom) | Distance between the element's bottom edge and the page's bottom edge |
 | borderRadius | [border-radius](http://htmlbook.ru/css/border-radius) | Border radius |
 
-#### ChatPoll
-
-![ChatPoll](assets/en/ChatPoll.png)
+#### ChatPoll.ts
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
@@ -360,9 +336,7 @@ Note: settings that are not described below will be ignored.
 | margin | [margin](http://htmlbook.ru/css/margin) | Margin area |
 | backgroundColor | [background-color](http://htmlbook.ru/css/background-color) | Background color |
 
-#### ChatWelcome
-
-![ChatWelcome](assets/en/ChatWelcome.png)
+#### ChatWelcome.ts
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
@@ -416,9 +390,7 @@ Note: settings that are not described below will be ignored.
 | feedbackLimiterColor | [color](http://htmlbook.ru/css/color) | Message text limiter margin area |
 | feedbackLimiterMargin | [margin](http://htmlbook.ru/css/margin) | Message text limiter margin area |
 
-#### CloseButton
-
-![CloseButton](assets/en/CloseButton.png)
+#### CloseButton.ts
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
@@ -426,7 +398,7 @@ Note: settings that are not described below will be ignored.
 | backgroundImage | [background-image](http://htmlbook.ru/css/background-image) | Background image path |
 | backgroundImageHover | [background-image](http://htmlbook.ru/css/background-image) | Background image path (hover) |
 
-#### DateBar
+#### DateBar.ts
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
@@ -439,17 +411,13 @@ Note: settings that are not described below will be ignored.
 | boxShadow | [box-shadow](http://htmlbook.ru/css/box-shadow) | Shadow |
 | backgroundColor | [background-color](http://htmlbook.ru/css/background-color) | Background color |
 
-#### Emoji
-
-![Emoji](assets/en/Emoji.png)
+#### Emoji.ts
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
 | backgroundColor | [background-color](http://htmlbook.ru/css/background-color) | Background color |
 
-#### EmojiButton
-
-![EmojiButton](assets/en/EmojiButton.png)
+#### EmojiButton.ts
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
@@ -462,9 +430,7 @@ Note: settings that are not described below will be ignored.
 | borderColorHover | [border-color](http://htmlbook.ru/css/border-color) | Border color (hover) |
 | backgroundImageHover | [background-image](http://htmlbook.ru/css/background-image) | Background image path (hover) |
 
-#### InputText
-
-![InputText](assets/en/InputText.png)
+#### InputText.ts
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
@@ -485,9 +451,7 @@ Note: settings that are not described below will be ignored.
 | borderColor | [border-color](http://htmlbook.ru/css/border-color) | Border color |
 | errorBackground | [background-color](http://htmlbook.ru/css/background-color) | Background color on error |
 
-#### Link
-
-![Link](assets/en/Link.png)
+#### Link.ts
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
@@ -503,9 +467,7 @@ Note: settings that are not described below will be ignored.
 | descriptionFontSize | [font-size](http://htmlbook.ru/css/font-size) | Description font size |
 | descriptionColor | [color](http://htmlbook.ru/css/color) | Description font color |
 
-#### MessageClient
-
-![MessageClient](assets/en/MessageClient.png)
+#### MessageClient.ts
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
@@ -530,8 +492,14 @@ Note: settings that are not described below will be ignored.
 | attachmentImageWidth | [width](http://htmlbook.ru/css/width) | Attached image width |
 | attachmentImageHeight | [height](http://htmlbook.ru/css/height) | Attached image height |
 | attachmentImagePadding | [padding](http://htmlbook.ru/css/padding) | Padding area of message with attached image |
+| attachmentImagePendingIcon | [background-image](http://htmlbook.ru/css/background-image) | Attachment preloading icon |
+| attachmentImagePendingIconSize | [background-size](http://htmlbook.ru/css/background-size) | Attachment preload icon size |
+| attachmentImageErrorIcon | [background-image](http://htmlbook.ru/css/background-image) | Attachment loading error icon |
+| attachmentImageErrorIconSize | [background-size](http://htmlbook.ru/css/background-size) | Attachment loading error icon size |
 | attachmentImageInfoColor | [color](http://htmlbook.ru/css/color) | Attached image description font color |
 | attachmentImageInfoFontSize | [font-size](http://htmlbook.ru/css/font-size) | Attached image description font size |
+| attachmentErrorMessageColor | [color](http://htmlbook.ru/css/color) | Upload file error description font color |
+| attachmentErrorMessageMargin | [margin](http://htmlbook.ru/css/margin) | Upload file error description margin area |
 | statusIconWidth | [width](http://htmlbook.ru/css/width) | The width of the icon showing message reading status |
 | statusIconHeight | [height](http://htmlbook.ru/css/height) | The heigth of the icon showing message reading status |
 | statusIconColor | - | The color of the icon showing message reading status |
@@ -542,10 +510,12 @@ Note: settings that are not described below will be ignored.
 | attachmentIcon | [background-image](http://htmlbook.ru/css/background-image) | Attachment icon |
 | attachmentIconSize | [background-size](http://htmlbook.ru/css/background-size) | Attachment icon size |
 | attachmentIconHover | [background-image](http://htmlbook.ru/css/background-image) | Attachment icon (hover) |
+| attachmentPendingIcon | [background-image](http://htmlbook.ru/css/background-image) | Attachment preloading icon |
+| attachmentPendingIconSize | [background-size](http://htmlbook.ru/css/background-size) | Attachment preload icon size |
+| attachmentErrorIcon | [background-image](http://htmlbook.ru/css/background-image) | Attachment error icon |
+| attachmentErrorIconSize | [background-size](http://htmlbook.ru/css/background-size) | Attachment error icon size |
 
-#### MessageOperator
-
-![MessageOperator](assets/en/MessageOperator.png)
+#### MessageOperator.ts
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
@@ -577,8 +547,14 @@ Note: settings that are not described below will be ignored.
 | attachmentImageWidth | [width](http://htmlbook.ru/css/width) | Attached image width |
 | attachmentImageHeight | [height](http://htmlbook.ru/css/height) | Attached image height |
 | attachmentImagePadding | [padding](http://htmlbook.ru/css/padding) | Padding area of message with attached image |
+| attachmentImagePendingIcon | [background-image](http://htmlbook.ru/css/background-image) | Attachment preloading icon |
+| attachmentImagePendingIconSize | [background-size](http://htmlbook.ru/css/background-size) | Attachment preload icon size |
+| attachmentImageErrorIcon | [background-image](http://htmlbook.ru/css/background-image) | Attachment loading error icon |
+| attachmentImageErrorIconSize | [background-size](http://htmlbook.ru/css/background-size) | Attachment loading error icon size |
 | attachmentImageInfoColor | [color](http://htmlbook.ru/css/color) | Attached image description font color |
 | attachmentImageInfoFontSize | [font-size](http://htmlbook.ru/css/font-size) | Attached image description font size |
+| attachmentErrorMessageColor | [color](http://htmlbook.ru/css/color) | Upload file error description font color |
+| attachmentErrorMessageMargin | [margin](http://htmlbook.ru/css/margin) | Upload file error description margin area |
 | linkFontFamily | [font-family](http://htmlbook.ru/css/font-family) | Link font family |
 | linkFontSize | [font-size](http://htmlbook.ru/css/font-size) | Link font size |
 | linkColor | [color](http://htmlbook.ru/css/color) | Link font color |
@@ -586,8 +562,12 @@ Note: settings that are not described below will be ignored.
 | attachmentIcon | [background-image](http://htmlbook.ru/css/background-image) | Attachment icon |
 | attachmentIconSize | [background-size](http://htmlbook.ru/css/background-size) | Attachment icon size |
 | attachmentIconHover | [background-image](http://htmlbook.ru/css/background-image) | Attachment icon (hover) |
+| attachmentPendingIcon | [background-image](http://htmlbook.ru/css/background-image) | Attachment preloading icon |
+| attachmentPendingIconSize | [background-size](http://htmlbook.ru/css/background-size) | Attachment preload icon size |
+| attachmentErrorIcon | [background-image](http://htmlbook.ru/css/background-image) | Attachment error icon |
+| attachmentErrorIconSize | [background-size](http://htmlbook.ru/css/background-size) | Attachment error icon size |
 
-#### MessageTime
+#### MessageTime.ts
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
@@ -597,9 +577,7 @@ Note: settings that are not described below will be ignored.
 | fontSize | [font-size](http://htmlbook.ru/css/font-size) | Font size |
 | marginTop | [margin-top](http://htmlbook.ru/css/margin-top) | Top offset |
 
-#### Notification
-
-![Notification](assets/en/Notification.png)
+#### Notification.ts
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
@@ -611,9 +589,7 @@ Note: settings that are not described below will be ignored.
 | margin | [margin](http://htmlbook.ru/css/margin) | Margin area |
 | textAlign | [text-align](http://htmlbook.ru/css/text-align) | Text alignment |
 
-#### Offline
-
-![Offline](assets/en/Offline.png)
+#### Offline.ts
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
@@ -630,18 +606,14 @@ Note: settings that are not described below will be ignored.
 | subtextFontWeight | [font-weight](http://htmlbook.ru/css/font-weight) | Additional text font weight |
 | buttonMargin | [margin](http://htmlbook.ru/css/margin) | Button margin area |
 
-#### Preloader
-
-![Preloader](assets/en/Preloader.png)
+#### Preloader.ts
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
 | backgroundColor | [background-color](http://htmlbook.ru/css/background-color) | Overlay background color |
 | spinnerBackgroundImage | [background-image](http://htmlbook.ru/css/background-image) | Preloader image |
 
-#### Preview
-
-![Preview](assets/en/Preview.png)
+#### Preview.ts
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
@@ -670,9 +642,7 @@ Note: settings that are not described below will be ignored.
 | linkColor | [color](http://htmlbook.ru/css/color) | Link font color |
 | linkFontWeight | [font-weight](http://htmlbook.ru/css/font-weight) | Link font weight |
 
-#### QuickQuestions
-
-![QuickQuestions](assets/en/QuickQuestions.png)
+#### QuickQuestions.ts
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
@@ -693,9 +663,7 @@ Note: settings that are not described below will be ignored.
 | buttonBackgroundActive | [background](http://htmlbook.ru/css/background) | Button background color (pressed) |
 | buttonColorActive | [color](http://htmlbook.ru/css/color) | Button text color (pressed) |
 
-#### ScrollButton
-
-![ScrollButton](assets/en/ScrollButton.png)
+#### ScrollButton.ts
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
@@ -705,7 +673,7 @@ Note: settings that are not described below will be ignored.
 | backgroundImage | [background-image](http://htmlbook.ru/css/background-image) | Button image path |
 | backgroundColor | [background-color](http://htmlbook.ru/css/background-color) | Button background color |
 
-#### ScrollButtonBadge
+#### ScrollButtonBadge.ts
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
@@ -717,7 +685,7 @@ Note: settings that are not described below will be ignored.
 | width | [width](http://htmlbook.ru/css/width) | Width |
 | top | [top](http://htmlbook.ru/css/top) | Positioning relative to the top edge of the scroll button |
 
-#### SendButton
+#### SendButton.ts
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
@@ -730,9 +698,7 @@ Note: settings that are not described below will be ignored.
 | borderColorHover | [border-color](http://htmlbook.ru/css/border-color) | Border color (hover) |
 | backgroundImageHover | [background-image](http://htmlbook.ru/css/background-image) | Background image path (hover) |
 
-#### SocialLinks
-
-![SocialLinks](assets/en/SocialLinks.png)
+#### SocialLinks.ts
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
@@ -746,9 +712,7 @@ Note: settings that are not described below will be ignored.
 | buttonBackgroundColor | [background-color](http://htmlbook.ru/css/background-color) | Button background color |
 | buttonImageSize | [background-size](http://htmlbook.ru/css/background-size) | Button image size |
 
-#### Typing
-
-![Typing](assets/en/Typing.png)
+#### Typing.ts
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
@@ -765,9 +729,7 @@ Note: settings that are not described below will be ignored.
 | borderBottomRightRadius | [border-bottom-right-radius](http://htmlbook.ru/css/border-bottom-right-radius) | Bottom right border radius |
 | animationPreset | - | Animation type. Valid values: 1, 2 |
 
-#### WebView
-
-![WebView](assets/en/WebView.png)
+#### WebView.ts
 
 | Setting name | CSS property | Description |
 |----------------------------------|--------------------------------|---------------------------------|
