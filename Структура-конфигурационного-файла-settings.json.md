@@ -22,7 +22,6 @@
 	* [**webchat/activePages**](#webchatactivepages)
 	* [**webchat/isContainerHidden**](#webchatiscontainerhidden)
 * [**Настройки поведения Чата**](#user-content-Настройки-поведения-Чата)
-	* [**webchat/allowedTypes**](#webchatallowedtypes)
 	* [**webchat/maximizeOnInit**](#webchatmaximizeoninit)
 	* [**webchat/disableQuoting**](#webchatdisablequoting)
 	* [**webchat/disableFormatSimpleMessages**](#webchatdisableformatsimplemessages)
@@ -68,7 +67,7 @@
 
 *По умолчанию:*
 ```
-"../../threadswidget-4.0.0.min.js"
+"../../threadswidget-4.1.0.min.js"
 ```
 
 ---
@@ -283,17 +282,6 @@ false
 
 
 ### **Настройки поведения Чата**
-
-#### **webchat/allowedTypes**
-
-Массив расширений файлов, разрешенных к загрузке
-
-*По умолчанию:*
-```
-отсутствует
-```
-
----
 
 #### **webchat/maximizeOnInit**
 
