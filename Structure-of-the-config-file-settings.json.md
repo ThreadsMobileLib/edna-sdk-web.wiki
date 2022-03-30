@@ -70,7 +70,7 @@ Widget core (Javascript-file)
 
 *По умолчанию:*
 ```
-"../../threadswidget-4.1.5.min.js"
+"../../threadswidget-4.2.0.min.js"
 ```
 
 ---
@@ -106,7 +106,7 @@ Address of the service checking network connection.
 
 *По умолчанию:*
 ```
-none
+/favicon.ico
 ```
 
 ---
