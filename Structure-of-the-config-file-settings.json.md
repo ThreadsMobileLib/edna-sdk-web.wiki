@@ -70,7 +70,7 @@ Widget core (Javascript-file)
 
 *По умолчанию:*
 ```
-"../../threadswidget-4.3.0.min.js"
+"../../threadswidget-4.4.0.min.js"
 ```
 
 ---
