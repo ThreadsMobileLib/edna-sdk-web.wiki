@@ -1,10 +1,10 @@
 #### Содержание
-* [threadswidget-4.4.1.min.js](#threadswidget-441minjs)
+* [threadswidget-4.4.2.min.js](#threadswidget-442minjs)
 * [examples](#examples)
 	* [Standard](#standard)
 	* [Custom button](#custom-button)
 
-### threadswidget-4.4.1.min.js
+### threadswidget-4.4.2.min.js
 
 Главный файл (bundle) приложения.
 
