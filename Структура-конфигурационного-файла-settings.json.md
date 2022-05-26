@@ -67,7 +67,7 @@
 
 *По умолчанию:*
 ```
-"../../threadswidget-4.5.0.min.js"
+"../../threadswidget-4.5.1.min.js"
 ```
 
 ---
