@@ -31,3 +31,5 @@
 ### [[Methods and properties of API]]
 
 ### [[Configuration of appearance theme]]
+
+### [Theme settings](Configuration-of-appearance-theme)
