@@ -2,39 +2,39 @@
 
 <details>
     <summary>
-        Как обновить виджет и при этом сохранить свои настройки конфигурации
+        How to update the widget without losing my configuration settings 
     </summary>
 
 ---
 
-Для начала необходимо ознакомиться со списком изменений, которые вошли в новую версию, по [ссылке](../releases)
+Before you begin, take a look at the changelog for the new version [here](../releases).
 
-Получить обновленный код вы можете следующими способами:
+You can get the updated code as follows:
 
-- Скачать со [страницы](../releases) требуемую Вам версию.
-- Скачать с [главной страницы](../) -> нажать на кнопку "Code" -> нажать на "Download ZIP"
+- Download [here](../releases) the version that you need
+- Download it from the [main page](../) -> click **Code** -> click **Download ZIP**
 
-> **Важно!** версия виджета не должна быть новее версии backend приложения
+> **Important!** The widget version must not be higher than the app backend version.
 
-Необходимо взять файл `***.min.js` и разместить данный файл в то же место, где лежала предыдущая версия чата (это может быть корень сайта/каталог сайта)
+1. Obtain the `***.min.js` file and place it in the same directory where the previous chat version was located (it can be the root folder of the site/the site catalog).
 
-В конфигурационном файле `settings.json` изменить значение `filename` – разница будет лишь в версии виджета, которая указана в имени
+2. In the `settings.json` configuration file, change the `filename` value – the difference will only be in the widget version specified in the name.
 
-**Например**
+    **For example:**
 
-Предыдущее значение было:
+    The previous value was as follows:
 
-```js
-"filename": "../../threadswidget-3.28.0.min.js",
-```
+    ```js
+    "filename": "../../threadswidget-3.28.0.min.js",
+    ```
 
-Мы скачали версию виджета 4.8.0 и изменяем на
+    You have downloaded the 4.8.0 version of the widget, so you change the value as follows:
+    
+    ```js
+    "filename": "../../threadswidget-4.8.0.min.js",
+    ```
 
-```js
-"filename": "../../threadswidget-4.8.0.min.js",
-```
-
-В некоторых случаях, если это указано в [realese notes](../releases), необходимо обновить код инициализации виджета. Код представлен в документации: [[Интеграция виджета Чата]] в разделе «Подключение виджета».
+In some cases, if specified in [release notes](../releases), you need to update the widget initialization code. The code is available in the documentation: the **Widget code** section in the **Widget installation** article.
 
 ---
 
@@ -42,33 +42,33 @@
 
 <details>
     <summary>
-        Как управлять разрешениями по отправке файлов клиентом
+        How to manage permissions for sending files by clients
     </summary>
 
 ---
 
-1. Для того чтобы отключить возможность прикреплять вложения к сообщениям, измените настройку `buttonsPlacement` компонента [`ChatInput`](Настройка-темы-оформления#chatinput), исключив из списка кнопок элемент `"attach"`. 
+1. To disable clients' ability to add attachments to messages, change the `buttonsPlacement` setting of the [`ChatInput`](Theme-settings#chatinput) component by removing the `"attach"` element from the list of buttons. 
 
-**Например**
+    **For example:**
 
-Предыдущее значение настройки `buttonsPlacement`было:
+    The previous value of the `buttonsPlacement` setting was as follows: 
 
-```json
-"buttonsPlacement": [
-  ["emoji"],
-  ["attach", "send"]
-]
-```
+    ```json
+    "buttonsPlacement": [
+     ["emoji"],
+      ["attach", "send"]
+    ]
+    ```
 
-Для отключения возможности прикреплять вложения убираем элемент `"attach"`:
+    To disable the attachment button, remove the `"attach"` element:
 
-```json
-"buttonsPlacement": [
-  ["emoji"],
-  ["send"]
-]
-```
-2. Для того, чтобы запретить пользователю прикреплять вложения конкретных типов и/или изменить максимальный размер прикрепляемых файлов обратитесь в техническую поддержку за помощью по настройке.
+    ```json
+    "buttonsPlacement": [
+      ["emoji"],
+      ["send"]
+    ]
+    ```
+2. To prohibit clients attaching specific types of files and/or to change the maximum allowed size of the files that can be attached, please contact the support team for their assistance with the configuration.
 
 ---
 
@@ -76,28 +76,28 @@
 
 <details>
     <summary>
-        Что такое WebPush-уведомления и как проверить их работу
+        What are WebPush notifications and how to check their work
     </summary>
 
 ---
 
-Поддержка `WebPush`-уведомлений для веб-чата помогает расширить возможности коммуникации с клиентами. Технология позволяет доставить сообщения до клиента, даже когда вкладка с виджетом чата не открыта.
+Using `WebPush` notifications for the web chat helps you expand the possibilities of communication with your clients. This technology delivers messages to the client even if the tab with the widget is not opened.
 
-Для работы `WebPush` используется `service worker` (sw) - скрипт, который браузер запускает в фоновом режиме, отдельно от страницы.
+For `WebPush`, `service worker` (sw) is used. `service worker` is a script that the browser runs in the background, separate from the page.
 
-Инструкцию по настройке WebPush, получения скрипта service worker можно найти в разделе [[Руководство по началу работы]].
+You can find the how-to on the WebPush configuration and getting the `service worker` script in the [[Getting started]] article.
 
-Для проверки `WebPush`-уведомлений, необходимо выполнить следующее:
+To check `WebPush` notifications, do the following:
 
-1. Авторизуйтесь в Интерфейсе оператора edna и переведите оператора в статус "Активен" с помощью переключателя в правой верхней части интерфейса (реквизиты для доступа вам сообщит аккаунт-менеджер)
+1. Log into the agent WP and switch to the **Active** status (you get your credentials from your account manager).
 
-2. В другом браузере загрузите страницу с виджетом и отправьте сообщение. В Интерфейсе оператора вы увидите обращение из чата
+2. In another browser, load the page with the widget and send a message in it. You will see this message in the agent WP.
 
-3. Закройте страницу с виджетом (браузер при этом должен быть запущен)
+3. Close the page with the widget, but leave the browser running.
 
-4. Ответьте на сообщение в Интерфейсе оператора
+4. Reply to the message in the agent WP.
 
-В браузер придет WebPush-уведомление о поступлении нового сообщения от оператора
+In the browser, you will receive a web notification about a new message from the agent.
 
 ---
 
@@ -105,14 +105,14 @@
 
 <details>
     <summary>
-        Как встроить виджет в авторизованную зону сайта (Личный кабинет, Интернет-Банк)
+        How to embed the widget into the authorized zone of the website (for example, dashboard, online bank)
     </summary>
 
 ---
 
-В авторизованной зоне сайта можно передать в Чат идентификатор, уникальный для каждого пользователя. Это необходимо для создания связи "клиент в АРМ"-"пользователь сайта".
+In the authorized zone of the website, you can pass an identifier that is unique for each user to the chat. This is required to create the "client in WP"-"website user" connection.
 
-Сессия такого пользователя позволяет получить историю переписки в любой вкладке, в которой будет открыт сайт с чатом в рамках авторизованной зоны. Более подробно с настройкой инициализации в авторизованной зоне можно ознакомиться в разделе [[Интеграция виджета Чата]].
+Such a user's session can access the chat history on any tab where the website with the chat is opened within the authorized zone. For more details, refer to the [[Widget installation]] article.
 
 ---
 
@@ -120,19 +120,19 @@
 
 <details>
     <summary>
-        Как изменить изображение на стандартной стартовой кнопке чата
+        How to change the image of the chat's standard start button
     </summary>
     
 ****
 
-Стандартное изображение в виде "облачка" можно изменить на свое, более подходящее для вашего сайта. Для этого необходимо:
+You can change the standard image ("cloud") to your own one that matches your website better. To do this:
 
-- Закодировать нужное изображение в формат base64 с помощью [онлайн-сервисов](http://base64.resampled.ru/)
-- В конфигурационном файле `settings.json` в секции `theme` настроить параметр `ChatButton`
-- В значении "backgroundImage" указать ссылку на изображение в формате base64
-- Также скорректировать размеры изображения, кнопки, фон кнопки, отступы на подходящие
+1. Code the required image in the base64 format using any [online service](http://base64.resampled.ru/).
+2. In the `theme` section of the `settings.json` configuration file, configure the `ChatButton` parameter.
+3. In the "backgroundImage" value, specify the link to the required image in the base64 format.
+4. If necessary, adjust the sizes of the image and the button, their backgrounds and indents.
 
-**Пример**
+**For example:**
 
 ```json
 "theme": {
@@ -152,7 +152,7 @@
 },
 ```
 
-| Дефолтное состояние                    | После                                |
+| Default state                          | State after                          |
 | -------------------------------------- | ------------------------------------ |
 | ![before](assets/ru/custom_before.png) | ![after](assets/ru/custom_after.png) |
 
@@ -162,28 +162,28 @@
 
 <details>
     <summary>
-        Как сделать свою кнопку чата
+        How to create your own chat button
     </summary>
 
 ---
 
-Вместо стандартной стартовой кнопки может использоваться пользовательская стартовая кнопка, чтобы показать/скрыть Чат. Для переключения Чата в режим без стандартной стартовой кнопки нужно установить в файле конфигурации `settings.json` параметр `isContainerHidden` в значение true. С примером файла можно ознакомиться [здесь](../tree/master/examples/Custom%20button 'Пользовательская стартовая кнопка').
+You can use a custom button to open/hide the chat instead of the standard start button. To switch the chat to the mode without the standard start button, set the `isContainerHidden` parameter in the `settings.json` configuration file to `true`. To see the example of the file, go [here](../tree/master/examples/Custom%20button 'Кастомная кнопка').
 
-При использовании кастомной кнопки вам необходимо обеспечить выполнение стандартных бизнес-кейсов для пользователя чата.
-Для этого обеспечьте вызов этих методов, встроив их в код своей страницы сайта.
+When using a custom button, you need to ensure the implementation of standard business cases for the chat users.
+To do this, ensure that these methods are called by embedding them in the code of your site page.
 
-Обязательный сценарий:
+A required script is as follows:
 
-1. Открывать виджет (контейнер с чатом), когда пользователь сайта нажимает на вашу кнопку. Метод `ThreadsWidget.showChat()`.
+1. Open the widget (the container with the chat) when a user clicks the custom button. The `ThreadsWidget.showChat()` method is used.
 
-Необязательные сценарии (используйте, если хотите применить эти возможности)
+Optional scripts (use them if you want to apply these features)
 
-1. Показывать на вашей кнопке количество непрочитанных сообщений пользователем. Метод `ThreadsWidget.on(event, callback)` позволяет подписаться на событие `changeUnreadCounter`, при наступлении которого функция `callback` получит количество непрочитанных пользователем сообщений. Полученное значение Вы можете использовать для отображения на своей кнопке.
-2. Скрыть кнопку, если настроены правила показа виджета в интерфейсе администратора чат-платформы (в нерабочее время контактного центра или по любой другой причине). Метод `ThreadsWidget.on(event, callback)` позволяет подписаться на событие `changeOperationMode`. При наступлении события в функцию `callback` передадутся параметры по какой причине Чат в данный момент стал недоступным. Данные параметры Вы можете использовать для скрытия своей кнопки или предупреждения клиента на своей стороне.
-3. Принудительно скрыть чат в любой момент. Метод `ThreadsWidget.hideChat()` .
+1. Show the number of messages unread by the client on your button. The `ThreadsWidget.on(event, callback)` method allows you to subscribe to the `changeUnreadCounter` event. When the even occurs, the `callback` function receives the number of messages that the client hasn't read yet. You can display the resulting number on your button.
+2. Hide the button if the widget display rules are configured in the admin WP of the chat platform (for example, during the contact center's non-working hours or for any other reason). The `ThreadsWidget.on(event, callback)` method allows you to subscribe to the `changeOperationMode` event. When the event occurs, parameters on the reason why that chat has become unavailable will be passed to the `callback` function. You can use these parameters to hide the chat button or to warn the client.
+3. Forcibly hide the chat at any moment. The `ThreadsWidget.hideChat()` method is used.
 
-Дополнительное описание по использованию методов API можно найти в разделе [[Методы и свойства API]].
-Примеры размещения в коде можно посмотреть в файле `example.html` по ссылке [custom button](../tree/master/examples/Custom%20button 'Кастомная кнопка').
+See additional descriptions of the API methods in the [[Methods and properties of API]] article.
+See the examples of embedding the methods in the code in the `example.html` file [here](../tree/master/examples/Custom%20button 'Кастомная кнопка').
 
 ---
 
@@ -191,23 +191,23 @@
 
 <details>
     <summary>
-        Как изменить локализацию виджета и настроить свои тексты
+        How to change the widget localization and customize your texts
     </summary>
 
 ---
 
-Управление языковыми локализациями осуществляется в файле настроек `settings.json` с помощью параметров `locale` и `locales`.
-В параметре `locale` необходимо указать предпочтительную локаль.
+You manage the language localizations in the `settings.json` configuration file using the `locale` and `locales` parameters.
+Specify the preferred locale in the `locale` parameter.
 
-Тексты можно настроить в конфигурационном файле `settings.json`, в параметре `locales` нужно указать:
+You can configure tests in `settings.json` as well. To do this, specify the following in the `locales` parameter:
 
-- ключ надписи
-- код языка
-- значение для этого языка
+- The label key
+- The language code
+- The value for this language
 
-Ознакомиться с примером файла можно по ссылке [Locale](../tree/master/examples/Locale 'Локализация')
+See the example of the file [here](../tree/master/examples/Locale 'Локализация').
 
-Также более подробно с настройкой языковой локализации можно ознакомиться по ссылке [[Настройка языковой локализации]]
+For more details on localization processes, refer to the [[Setting up language localization]] article.
 
 ---
 
@@ -215,20 +215,20 @@
 
 <details>
     <summary>
-        Как настроить расширенную темизацию виджета
+        How to set up advanced widget theming
     </summary>
 
 ---
 
-Оформление виджета осуществляется в файле настроек `settings.json` в секции `theme`.
-Ознакомиться с примером настройки внешнего вида отдельных компонентов Чата можно по ссылке [Theming](../tree/master/examples/Theming 'Темизация'). В данном примере показаны настройки:
+You specify the widget theme in the `theme` section of the `settings.json` file.
+See the example of the theme configuration for individual chat components [here](../tree/master/examples/Theming 'Темизация'). In the example, the following settings are shown:
 
-- Размеры области чата
-- Цвет фона Чата
-- Внешний вид сообщений клиента и оператора
-- Уведомление о том, что оператор набирает сообщение
+- Size of the chat area
+- Chat's background color
+- Theme of clients' and agents' messages
+- Notification that the agent is typing a message
 
-Описание всех доступных для настройки компонентов находится в разделе [[Настройка темы оформления]]
+All themes with components available for configuration are described in the [[Theme settings]] article.
 
 ---
 
@@ -236,24 +236,23 @@
 
 <details>
     <summary>
-        Как установить виджет через npm или yarn
+        How to install the widget via npm or yarn
     </summary>
 
 ---
 
-Репозиторий содержит файл `package.json`, что позволяет использовать виджет Чата как модуль Node.js.
+The repository contains the `package.json` file, which allows using the chat widget as a Node.js module.
 
-Для установки виджета Чата пакетным менеджером npm используйте команду
+- To install the chat widget by the rpm package manager, use the following command:
+    ```
+    npm i git+https://github.com/ThreadsMobileLib/edna-sdk-web.git
+    ```
 
-```
-npm i git+https://github.com/ThreadsMobileLib/edna-sdk-web.git
-```
+- To install the chat widget by the yarn package manager, use the following command:
 
-Для установки виджета Чата пакетным менеджером yarn используйте команду
-
-```
-yarn add git+https://github.com/ThreadsMobileLib/edna-sdk-web.git
-```
+    ```
+    yarn add git+https://github.com/ThreadsMobileLib/edna-sdk-web.git
+    ```
 
 ---
 
@@ -261,54 +260,52 @@ yarn add git+https://github.com/ThreadsMobileLib/edna-sdk-web.git
 
 <details>
     <summary>
-        Как установить код Чата через Google Tag Manager
+        How to install the chat code via Google Tag Manager
     </summary>
 
 ---
 
-> Обратите внимание, что любые проблемы с Google Tag Manager также влияют и на работу виджета Чата. Если у вас есть возможность прямой вставки кода на ваш веб-сайт, то лучше воспользоваться ей.
+> Note that any issues with Google Tag Manager also effect the chat widget operation. If you have the ability to directly insert code into your website, then it is better to use it.
 
-Чтобы установить виджет Чата на свой веб-сайт через Google Tag Manager потребуется выполнить схожие шаги, описанные в [Руководстве по началу работы](Руководство-по-началу-работы), за исключением того, что код инициализации будет размещен не на странице, а на платформе GTM.
+To install the chat widget on your website via Google Tag Manager, you need to complete the steps similar to the ones described in the [[Getting started]] article, except that the initialization code will be placed not on the page, but on the GTM platform.
 
-1. Перед началом установки убедитесь, что код Google Tag Manager установлен на сайте, где вы хотите разместить виджет Чата.
+1. Before you begin, make sure the Google Tag Manager code is installed on the website where you want to place the chat widget.
 
-2. Выполните шаги из инструкции [[Руководство по началу работы]] до п.9.
+2. Complete the steps described in [[Getting started]] up to step 9.
 
-3. Откройте панель Диспетчера тегов Google и перейдите в _Рабочая область_ -> _Обзор_ -> _Новый тег_.
+3. Open Google Tag Manager and go to **Workspace** -> **Overview** -> **Add a new tag**.
 
-![Новый тег](assets/ru/gtm/1.png)
+    ![New tag](assets/en/gtm/1.png)
 
-4. Нажмите _Добавить новый тег_ -> _Конфигурация тега_ и выберите _Пользовательский HTML_.
+4. Click **Add a new tag** -> **Tag Configuration** and select **Custom HTML**.
 
-![Пользовательский HTML](assets/ru/gtm/2.png)
+    ![Custom HTML](assets/en/gtm/2.png)
 
-5. Скопируйте код инициализации виджета со страницы [Руководства по началу работы](Руководство-по-началу-работы#user-content-9-Встройте-виджет-на-сайт) и вставьте его в поле _HTML_.
+5. Copy the widget initialization code from the [Getting started](Getting-started#user-content-9-Embed-the-widget-on-your-website.) page and insert it into the **HTML** field.
 
-![Конфигурация тега](assets/ru/gtm/3.png)
+6. At the end of the initialization script, specify the path to the `settings.json` configuration file. Make sure to set the absolute path to the file from the root of your site as the value of the parameter. For more details, refer to the [[Getting started]] article.
 
-6. В самом конце скрипта инициализации задается путь к файлу настроек `settings.json` (на скриншоте взят в красную рамку). Обязательно установите в качестве значения этого параметра абсолютный путь к файлу настроек от корня вашего сайта. Подробнее о подключении файла настроек см. в разделе [[Руководство по началу работы]].
+7. Scroll down and click anywhere in the **Triggering** section to select a trigger to activate the tag on your website.
 
-7. Прокрутите вниз и нажмите, чтобы выбрать триггер для активации тега на вашем веб-сайте.
+    ![Triggers](assets/en/gtm/4.png)
 
-![Триггеры](assets/ru/gtm/4.png)
+8. Select the **All pages** trigger and leave the rest of the default settings.
 
-8. Выберите триггер _All pages_ и оставьте остальные настройки по умолчанию.
+    ![Select trigger](assets/en/gtm/5.png)
 
-![Выберите триггер](assets/ru/gtm/5.png)
+9. Click **Save** and enter the tag name.
 
-9. Нажмите _Сохранить_ и укажите имя тега.
+    ![Save](assets/en/gtm/6.png)
 
-![Сохранить](assets/ru/gtm/6.png)
+10. Click **Submit** in the upper right corner of the workspace.
 
-10. Нажмите _Отправить_ в правом верхнем углу рабочей области.
+    ![Submit](assets/en/gtm/7.png)
 
-![Отправить](assets/ru/gtm/7.png)
+11. Add the name and the description of the version and click **Publish**.
 
-11. Добавьте название и описание версии, а затем нажмите _Опубликовать_.
+    ![Publish](assets/en/gtm/8.png)
 
-![Опубликовать](assets/ru/gtm/8.png)
-
-12. Через несколько минут виджет Чата появится на вашем веб-сайте.
+The chat widget will appear on your website in several minutes.
 
 ---
 

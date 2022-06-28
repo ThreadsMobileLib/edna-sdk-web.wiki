@@ -405,7 +405,7 @@ Note: the settings that are not described below will be ignored.
 | wrapperBorder | [border](http://htmlbook.ru/css/border) | Component border style |
 | wrapperPadding | [padding](http://htmlbook.ru/css/padding) | Component padding area |
 | wrapperBackgroundColor | [background-color](http://htmlbook.ru/css/background-color) | Component background color |
-| buttonsPlacement | - | Options for placing buttons in the component, button names: “attach”, “send”, “emoji”, `buttonsPlacement: [[buttons on the left side], [buttons on the right side]]`. The array uses only those buttons that should be available to clients. Supported assemblies: no buttons; one right; one, one right left; two right; one on the left, two on the right. Also see examples of setting up the "attach" button in the [FAQ](FAQ-eng) |
+| buttonsPlacement | - | Options for placing buttons in the component, button names: “attach”, “send”, “emoji”, `buttonsPlacement: [[buttons on the left side], [buttons on the right side]]`. The array uses only those buttons that should be available to clients. Supported assemblies: no buttons; one right; one, one right left; two right; one on the left, two on the right. Also see examples of setting up the "attach" button in the [[FAQ]] |
 | placeholderColor | [color](http://htmlbook.ru/css/color) | Placeholder text color |
 | backgroundColor | [background-color](http://htmlbook.ru/css/background-color) | Input field background color |
 | color | [color](http://htmlbook.ru/css/color) | Input field text color |

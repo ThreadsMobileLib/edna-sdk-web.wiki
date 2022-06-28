@@ -11,4 +11,4 @@ This document is an installation guide describing how to deploy edna web chat on
 - [[Methods and properties of API]]
 - [[Theme settings]]
 - [[Examples]]
-- [FAQ](FAQ-eng)
+- [[FAQ]]
