@@ -22,12 +22,18 @@
 
 ### [[Purpose]]
 
+### [[Getting started]]
+
 ### [[Structure of edna Web chat SDK]]
 
 ### [[Widget installation]]
 
 ### [[Structure of the config file settings.json]]
 
+### [[Setting up language localization]]
+
 ### [[Methods and properties of API]]
 
-### [[Configuration of appearance theme]]
+### [[Theme settings]]
+
+### [FAQ](FAQ-eng)  

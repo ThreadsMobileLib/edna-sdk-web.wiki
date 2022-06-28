@@ -2,14 +2,14 @@
 * [Widget code](#widget-code)
 * [Settings file](#settings-file)
 * [Widget configuration](#widget-configuration)
-	* [Connection to external edna API and the datastore](#connection-to-external-edna-api-and-the-datastore)
+	* [Connection to external edna API and datastore](#connection-to-external-edna-api-and-datastore)
 	* [Authorized and unauthorized zones](#authorized-and-unauthorized-zones)
 * [Extended authorization (optional)](#extended-authorization-optional)
 * [Chat launch](#chat-launch)
 
 ### Widget code
 
-Add the following code before the closing tag `</body>` to enable chat widget on the webpage:
+On the web page where you want the chat to be displayed, add the following code before the closing tag `</body>` to enable the chat widget:
 
 ```html
 <!-- BEGIN CHAT {literal} -->
@@ -21,7 +21,7 @@ Add the following code before the closing tag `</body>` to enable chat widget on
 
 ### Settings file
 
-Copy file `settings.json` to the chat directory.
+Place the `settings.json` file on your website so that this file is available on `http(s)://your.site.ru/your/path/to/settings.json`. We recommend that you place the file to the same directory where the **_.js chat files are located.
 
 **IMPORTANT!**
 The path to the settings file `settings.json` is set at the end of the initialization script:
@@ -30,13 +30,13 @@ The path to the settings file `settings.json` is set at the end of the initializ
 ... ("settings.json")
 ```
 
-Use the absolute path from the root of your website. Example:
+As the value for this parameter, use the absolute path from the root of your website. Example:
 
 ```js
 ('/your/path/to/settings.json');
 ```
 
-If it necessary, you can set additional parameters during initial initialization.
+If necessary, you can set additional parameters during the initial initialization.
 
 ```js
 '/your/path/to/settings.json',
@@ -46,18 +46,18 @@ If it necessary, you can set additional parameters during initial initialization
   };
 ```
 
-- `locale` - locale language
-- `unavailable` - widget availability
+where: 
 
-If `unavailable` param is set true. After loading the chat page, the chat will be hidden unless the client had an active thread
+- `locale` - Locale language
+- `unavailable` - Widget unavailability (`true` if unavailable). If `unavailable` is set to `true`, the chat will be hidden after the chat page loads, unless the client has an active thread.
 
 ### Widget configuration
 
-Chat settings are set in the provided file `settings.json`. The file contains file storage connection data, appearance theme settings, connection settings and API keys.
+The chat settings are stored in the provided `settings.json` file. The file contains file storage connection data, appearance theme settings, connection settings, and API keys you need to use for edna API.
 
-#### Connection to external edna API and the datastore
+#### Connection to external edna API and datastore
 
-The settings are unique for each connection. In the examples edna SDK they are set as `"FIX_ME"` and should be edited before the launch. The parameters:
+The settings are unique for each new connection. In the examples of edna SDK they are set to `"FIX_ME"` and you must edit them before the launch. You must do it for the following parameters:
 
 - `webchat/package = <application_package>`
 - `webchat/uid = <application_uid>`
@@ -69,77 +69,72 @@ The settings are unique for each connection. In the examples edna SDK they are s
 
 You will get the values of these parameters from the deployment manager.
 
-**Note** In case of on-premise deployment of edna parameters `webchat/datastore`, `webchat/history/url`, `webchat/unauthorizedHistory/url` and `apiUrl` depend on the address of the installed edna Datastore.
+**Note:** In case of on-premise deployment of edna Datastore, the parameters `webchat/datastore`, `webchat/history/url`, `webchat/unauthorizedHistory/url`, and `apiUrl` depend on the address of the installed edna Datastore.
 
 #### Authorized and unauthorized zones
 
-The chat widget can be in one of the modes:
+The chat widget can be in one of the two modes:
 
-1. **Guest mode**. Time of the user session existence define with params in `settings.json`. `webchat/unauthorizedHistory`. For example:
+1. **Guest mode**. The time of the user session existence are defined by the parameters in `settings.json`. `webchat/unauthorizedHistory`. For example:
 
-```
-{
-  "url": "https://url.to.datastore.com/history/unauthorized",
-  "count": 20,
-  "enable": true,
-  "cookie": {"Max-Age": 15552000}
-}
-```
+    ```
+    {
+      "url": "https://url.to.datastore.com/history/unauthorized",
+      "count": 20,
+      "enable": true,
+      "cookie": {"Max-Age": 15552000}
+    }
+    ```
 
-Where
+    where:
 
-- `url` - address of server history endpoint (get it from your account manager),
-- `count` - count of messages per one history request (requesting on widget loading and user up scrolling chat body);
-- `enable` - enable/disable history storing;
-- `Max-Age` - time in second of history storing for site users
+    - `url` - Address of the server history endpoint (you get it from your account manager)
+    - `count` - The number of messages uploaded per one history request (the request fulfills when the widget loads and when a user scrolling up in chat body);
+    - `enable` - Enable/disable history storing;
+    - `Max-Age` - Time in second of history storing for the site users
 
-Session identifier are stored in cookie, params of storing configured in `webchat/unauthorizedHistory/cookie` object, where keys accroding to cookie specification.
+    The session identifier is stored in cookie, the storing parameters are configured in the `webchat/unauthorizedHistory/cookie` object, where the key corresponds to the specifications of the cookie directives.
 
-2. **Authorized mode**. The mode can be activated for the authorized website user by passing the unique user identifier to the chat to create a link "edna client" - "website user". The session of authorized user is not linked to the browser tab - the user will see the chat history on any tab with the opened webchat. Set the parameter `clientId` in the `settings.json` file in the global Javascript-object [window](https://developer.mozilla.org/ru/docs/Web/API/Window) to pass the unique identifier of authorized user. Do this before the chat initialization. The string in the `settings.json` can be as follows:
+2. **Authorized mode**. The mode can be activated for an authorized website user by passing the unique user identifier to the chat to create a link "edna client" - "website user". The session of such a user is not linked to the current browser tab, the user will see the chat history on any tab where the chat is open. Set the parameter `clientId` in the `settings.json` file in the global JavaScript object [window](https://developer.mozilla.org/ru/docs/Web/API/Window) to pass the unique identifier of the authorized user to the chat. Do this before the chat initialization. The string in the `settings.json` (in its simplest form) can look as follows:
 
-```json
-"clientId": "clientId",
-```
+    ```json
+    "clientId": "clientId",
+    ```
 
-So if you decided to place the unique user identifier in the property of the object `window`, which you decided to name `clientId` (as in the example above), insert the following string before the initialization code.
+    This way, if you decide to place the unique user identifier in the property of the `window` object, which you decide to name `clientId` (as in the example above), insert the following string before the initialization code:
 
-```js
-window.clientId = 'user identifier';
-```
+    ```js
+    window.clientId = 'user identifier';
+    ```
 
-You can pass additional client data in the same way (in JSON format). To do so set the parameter `clientData` in the global Javascript-object `window`. The string can be as follows:
+    You can pass additional client data the same way (in the JSON format). This client data will be displayed in the client information in the agent WP. To do this, in the `clientData` parameter of `settings.json`, set the name of the property, in which you will pass the client's details. Usually, the name is left the same - `clientData` - as in the example below:
 
-```json
-"clientData": "clientData",
-```
+    ```json
+    "clientData": "clientData",
+    ```
 
-If you set the property `clientData` as in the example above, insert the following string before the initialization code
+    Then, in the global JavaScript object `window`, set the value of this property. To do this, insert the following string before the initialization code:
 
-```js
-window.clientData = <JSON data>;
-```
+    ```js
+    window.clientData = `<client data>`;
+    ```
 
-clientData - json string, where you can pass additional custom user data. The parameters which will be displayed as client general information: name, phone, email, personal_manager. Example:
+    where <client data> is a JSON object converted into a string. As you see in the example, the data is passed in `window.clientData`, as `clientData` was set as the name of the property.
+    Following is an example of passing the client details that consist of `name`, `phone`, `email`, `personal_manager`, and `customField`:
 
-```
-{
-  "name": "Name Surname",
-  "phone": "+7-999-999-99-99",
-  "email": "e@mail.com",
-  "personal_manager": "login",
-  "customField":"customValue"
-}
-```
+    ```js
+    window.clientData =
+      '{"name":"Name Surname","phone":"+7-999-999-99-99","email":"e@mail.com","personal_manager":"login","customField":"customValue"}';
+    ```
 
-**NOTE**: Examples in the SDK contain all necessary settings.
+**NOTE**: The examples in the SDK contain all necessary settings.
 
 ### Extended authorization (optional)
 
-Optional extended authorization params.
-If required, use `extendedAuth` options section in `settings.json`.
+Optionally, you can pass additional parameters in requests to the server. For these settings, use the `extendedAuth` section of the parameters in `settings.json`.
 
-The `dataKey` parameter is a string that contains the name of the property in the global Javascript object `window`, which stores the object with extended data for authorization.
-Optional parameter, default value is `extendedAuth`
+The `dataKey` parameter is a string that contains the name of the property in the global JavaScript object `window` that stores the object with extended data for authorization.
+The parameter is optional, its default value is `extendedAuth`.
 
 ```js
 window.extendedAuth = <JSON data>;
@@ -155,8 +150,8 @@ For example:
 }
 ```
 
-Parameter `http.enabled` - enable or disable extended authorization mode for HTTP(S)-requests (`boolean`)
-Parameter `http.headersMap` - is an object whose keys are the names of the headers sended in HTTP(S)-requests, and their values are the names of the properties from the extended data object. In this way, you can configure any number of optional headers.
+The `http.enabled` parameter enables or disables the extended authorization mode for HTTP(S)-requests (`boolean`).
+The `http.headersMap` parameter is an object whose keys are the names of the headers passed in HTTP(S)-requests, and their values are the names of the properties from the extended data object. This way, you can configure any number of optional headers.
 
 For example:
 
@@ -174,7 +169,7 @@ For example:
 }
 ```
 
-Example of request with extended authorization headers:
+Example of a request with extended authorization headers:
 
 ```
 GET /some/backend/url
@@ -188,7 +183,7 @@ X-Token-Type: token type
 
 ### Chat launch
 
-When the settings are saved, open the webpage with the chat in your browser. You will see the chat button in the right bottom corner. Upon clicking it the start chat window is displayed (img. 1).
+Once you save the settings, open the webpage with the tab with the chat in your browser. You will see the chat button in the right bottom corner. Once you click it, the start chat window opens (img. 1).
 
 ![Img. 1. Start chat window](assets/en/welcome.png)
 

@@ -1,6 +1,7 @@
 #### Table of contents
 * [General info](#general-info)
 * [Visibility settings](#visibility-settings)
+* [Methods](#methods)
 	* [`SDK API ThreadsWidget.showChat()`](#sdk-api-threadswidgetshowchat)
 		* [Example](#example)
 	* [`SDK API ThreadsWidget.hideChat()`](#sdk-api-threadswidgethidechat)
@@ -17,9 +18,10 @@
 		* [Example](#example)
 	* [`SDK API ThreadsWidget.on(event, callback)`](#sdk-api-threadswidgetonevent-callback)
 		* [Parameters](#parameters)
-			* [For the event name you can set the following](#for-the-event-name-you-can-set-the-following)
 	* [`SDK API ThreadsWidget.setLocale(locale)`](#sdk-api-threadswidgetsetlocalelocale)
 		* [Example](#example)
+	* [`SDK API ThreadsWidget.reInit([Object])`](#sdk-api-threadswidgetreinitobject)
+		* [Examples](#examples)
 	* [`SDK API ThreadsWidget.getUnreadCounter()`](#sdk-api-threadswidgetgetunreadcounter)
 		* [Example](#example)
 	* [`SDK API ThreadsWidget.setUnavailable([Boolean])`](#sdk-api-threadswidgetsetunavailableboolean)
@@ -27,21 +29,23 @@
 
 ### General info
 
-Use global object `ThreadsWidget` to access methods and properties of API.
+Use the global object `ThreadsWidget` to access methods and properties of API.
 
 ### Visibility settings
 
-The below methods are devised to manage chat visibility. For example, use them if you deploy custom methods to show/hide the chat instead of the start button [стандартной стартовой кнопки](Настройка-темы-оформления#chatbutton). To switch the chat in the mode without standard start button set the parameter `isContainerHidden` in [конфигурации Чата](Структура-конфигурационного-файла-settings.json) as `true`:
+The methods below are designed to manage chat visibility. For example, use them if you deploy custom methods to show/hide the chat instead of using the [standard start button](Theme-settings#chatbutton). To switch the chat to the mode without the standard start button, set the `isContainerHidden` parameter  in the [chat configuration](Structure-of-the-config-file-settings.json) to `true`:
 
 ```json
 "isContainerHidden": true
 ```
 
-The full example of custom button creation to manage the visibility of the chat you can find in the folder `examples/Custom button`.
+You can find a complete example of creating a custom button to control the visibility of the chat in the `examples/Custom button` folder.
+
+### Methods
 
 #### `SDK API ThreadsWidget.showChat()`
 
-Show chat container.
+Use this method to show the chat container.
 
 ##### Example
 
@@ -51,7 +55,7 @@ Show chat container.
 
 #### `SDK API ThreadsWidget.hideChat()`
 
-Hide chat container.
+Use this method to hide the chat container.
 
 ##### Example
 
@@ -61,14 +65,14 @@ Hide chat container.
 
 #### `SDK API ThreadsWidget.onHideChat(callback)`
 
-**Method is deprecated.**
-Use `ThreadsWidget.on(event, callback)` with event `hideChat` instead
+**This method is deprecated.**
+Use `ThreadsWidget.on(event, callback)` with the `hideChat` event instead.
 
-The method is used to identify the callback function executed at the chat closure. E.g., the function can be used to make the custom button visible.
+Use this method to specify the callback function executed when closing the chat. For example, this function can be used to make the custom button visible.
 
 ##### Parameters
 
-`callback` - function executed at the chat closure
+`callback` - The function that is executed when closing the chat.
 
 ##### Example
 
@@ -80,7 +84,7 @@ ThreadsWidget.onHideChat(function () {
 
 #### `SDK API ThreadsWidget.version()`
 
-Method returning chat version
+Use this method to return the chat version.
 
 ##### Example
 
@@ -90,7 +94,7 @@ ThreadsWidget.version();
 
 #### `SDK API ThreadsWidget.commitHash()`
 
-Method returning the hash of the commit of the chat build
+Use this method to return the hash of the commit on which the chat is built.
 
 ##### Example
 
@@ -100,11 +104,11 @@ ThreadsWidget.commitHash();
 
 #### `SDK API ThreadsWidget.onLoad(callback)`
 
-The method is used to identify the callback function executed when the chat is loaded.
+Use this method to specify a callback function that is executed when the chat is finished loading.
 
 ##### Parameters
 
-`callback` - function executed when the chat is loaded
+`callback` - function executed when the chat is finished loading
 
 ##### Example
 
@@ -116,41 +120,35 @@ ThreadsWidget.onLoad(function () {
 
 #### `SDK API ThreadsWidget.on(event, callback)`
 
-This method allows to set an event handler. It is necessary to set the event handlers after initializing a web chat with the `ThreadsWidget.onLoad(callback)`
+Use this method to set an event handler. It is necessary to set event handlers after initializing a web chat using the `ThreadsWidget.onLoad(callback)` method.
 
 ##### Parameters
 
-`callback` - the function what will be executed by the event occurrence
+* `callback` - The function that will be executed when the even occurs
 
-`event` - event name
+* `event` - The event name
 
-###### For the event name you can set the following
+    As the event name, you can set the following:
 
-`hideChat` - this event occurs when the chat container is hiding
+    * `hideChat` - This event occurs when the chat container is hidden.
+    * `showChat` - This event occurs when the chat container is showing.
+    * `closeChat` - This event occurs when closing the chat (from the full chat window to a chat button).
+    * `openChat` - This event occurs when opening the chat (from the chat button into a full chat window).
+    * `showInviteMessage` - This event occurs when a welcome message is shown.
+    * `hideInviteMessage` - This event occurs when the welcome message is hidden.
+    * `changeOperationMode` - This event occurs when operation mode is changed. After the event occurs, the handler will be called to which the following data will be passed:
 
-`showChat` - this event occurs when the chat container is showing
+        ```js
+        {
+            isNowInactive: Boolean - Gets the true/false value if the event occurred when the chat became inactive/active, according to the chat mode settings. 
+        }
+        ```
 
-`closeChat` - this event occurs when the chat is closing (from full chat window into chat-button)
-
-`openChat` - this event occurs when the chat is opening (from chat-button into full chat window)
-
-`showInviteMessage` - this event occurs when an invite message is shown
-
-`hideInviteMessage` - this event occurs when the invite message is disappearing
-
-`changeOperationMode` - this event occurs when operation mode is changed. When an event occurs, handler will be called with data:
-
-```js
-{
-    isNowInactive: Boolean - Get the value true / false, then the web chat should be be hidden or shown according edna operation mode settings.
-}
-```
-
-`changeUnreadCounter` - this event occurs when count of unread messages is changed. When an event occurs, handler will be called with new counter
+    * `changeUnreadCounter` - This event occurs when unread messages appear in the chat. The number of unread messages will be passed to the handler.
 
 #### `SDK API ThreadsWidget.setLocale(locale)`
 
-Method changing chat locale language
+Use this method to change the chat locale language on the fly. 
 
 ##### Example
 
@@ -158,9 +156,31 @@ Method changing chat locale language
 ThreadsWidget.setLocale('ru');
 ```
 
+#### `SDK API ThreadsWidget.reInit([Object])`
+
+Use this method to reinitialize the chat. For SPA websites, the method allows you to switch the chat from the authorized mode to the unauthorized mode and vice versa without reloading the page. `Object` - An object where the key is the value of the `webchat/clientId` parameter of the `settings.json` configuration file, and its value is the ID of the authorized client. 
+If you pass an empty string as a value, the chat will switch to the unauthorized mode.
+
+##### Examples
+
+* Switching to the unauthorized mode
+
+    ```
+    ThreadsWidget.reInit({
+      clientId: '',
+    });
+    ```
+* Switching to the authorized mode  
+
+    ``` 
+    ThreadsWidget.reInit({
+      clientId: 'h5lkdj3dxdkjdn123oxsdmvkaffqef',
+    });
+    ```
+
 #### `SDK API ThreadsWidget.getUnreadCounter()`
 
-This method return count of unread messages in widget.
+Use this method to return the number of unread messages in the widget.
 
 ##### Example
 
@@ -170,11 +190,11 @@ ThreadsWidget.getUnreadCounter();
 
 #### `SDK API ThreadsWidget.setUnavailable([Boolean])`
 
-The method allows to manage widget visibility.
-edna provides processing of a business scenarios when the conditions come:
+Use this method to manage the widget availability on the fly.
+edna provides processing of the business scenario when the appropriate conditions occur:
 
-- after getting call `setUnavailable` edna leaves a widget visible, if a client has active thread.
-- after getting call `setUnavailable` edna leaves a widget visible and blocks an input field, if a client has an opened widget.
+- After getting the `setUnavailable` call, the widget remains visible if the client has an active thread.
+- After getting the `setUnavailable` call, if the client does not have an active thread, but the widget is opened, the chat remains visible, but the input field is not available.
 - All other calls hide the widget.
 
 ##### Example
