@@ -89,7 +89,7 @@ If you do not need to customize the appearance theme in great detail, and it wil
 
 ### `theme` section structure
 
-- `skin` - Simplified theme settings. This section allows selecting one of the predefined themes and override base settings of the theme display. The section is optional. See [simplified theme customization](#user-content-Simplified-theme-customization)
+- `skin` - Simplified theme settings. This section allows selecting one of the predefined themes and override basic settings of the theme display. The section is optional. See [simplified theme customization](#user-content-Simplified-theme-customization)
 - `fonts` - Array of links to CSS files of web fonts. These can be links to external resources (for example, Google Fonts), links to the files on the same domain (absolute or relative) or embedded data in the `data: URI` format. The section is optional.
 - `desktop` - The section is used to customize the widget theme to be displayed in desktop browsers. This section is optional, it inherits the styles of the `skin` section and allows overriding them.
 - `mobile` - The styles in this section are used for iOS devices (except for iPad) and Android devices with the screen width less than 768px. This section is optional, it inherits the styles of the `desktop` section and allows overriding them.
