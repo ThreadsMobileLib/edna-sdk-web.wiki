@@ -28,12 +28,12 @@ In this article, we will cover instructions for setting up and enabling the chat
 
 ### 4. Download the sample configuration file [`settings.json`](../blob/master/examples/Standard/settings.json)
 
-Place the `settings.json` file in the same directory where the web chat is located.
-You configure all widget settings in this file. You will need to specify the path to it later when initializing the widget (step 9).
+Place the `settings.json` file in the same directory where the web chat is placed.
+You configure all widget settings in this file. You will need to specify the path to it later when initializing the widget (step 9). 
 
 ### 5. In the `settings.json` file, configure the parameters the data on which you received from your account manager in step 1.
 
-### 6. Customize the color scheme that matches your website.
+### 6. Customize the color scheme that suits your website.
 
 Go to the `skin` section. In the sample file, the parameters define the colors of the following elements:
 
@@ -44,7 +44,7 @@ Go to the `skin` section. In the sample file, the parameters define the colors o
 | `height`          | Widget height                                                                                                  | `"420px"`         |
 | `colorMain`       | Main base color                                                                                                | `"#008aff"`       |
 | `colorSecond`     | Additional base color                                                                                          | `"#05b8ff"`       |
-| `colorLines`      | Color of lines and agent messages                                                                            | `"#dee4e9"`       |
+| `colorLines`      | Color of agents' lines and messages                                                                            | `"#dee4e9"`       |
 | `colorSubText`    | Additional text color                                                                                          | `"#6e6e6e"`       |
 | `colorText`       | Text color                                                                                                     | `"#000000"`       |
 | `colorBackground` | Widget background color                                                                                        | `"#ffffff"`       |
@@ -93,10 +93,10 @@ Create a Firebase project for push notifications.
 2. Enter the project name and select a domain
   ![](assets/en/firebase-reg-2.png)
 
-    The project is created. Click **Continue**.
-    ![](assets/en/firebase-reg-3.png)
+  The project is created. Click **Continue**.
+  ![](assets/en/firebase-reg-3.png)
 
-3. On the project page, click the **Settings** button in the **Project Overview** section and select **Project settings**.
+3. On the project page, click the **Settings** button in the **Project Overview** section and select **Project settings**. 
   ![](assets/en/firebase-reg-4.png)
 
 4. On the **General** tab, scroll down to the **Your apps** section and click the web app icon.
@@ -113,7 +113,7 @@ The app's service worker config will remain available on the **General** tab of 
 
 ![](assets/en/firebase-reg-8.png)
 
-7. Go to the **Cloud Messaging** tab and obtain the `api_key` and `senderID` values.
+7. Go to the **Cloud Messaging** tab and obtain the api_key and senderID values.
   ![](assets/en/firebase-reg-9.png)
 
 </details>
@@ -149,11 +149,11 @@ The app's service worker config will remain available on the **General** tab of 
 
 4. Share the `sender_id` (`Sender ID`) and `api_key` (`Server Key`) values from the **Cloud Messaging** tab of your Firebase project with your account manager.
 
-5. Place the `firebase-messaging-sw.js` file in the root of the website. This script must be available here: `http(s)://****/firebase-messaging-sw.js` (where `****` is the domain that is being configured).
+5. Place the `firebase-messaging-sw.js` file in the root of the website. This script is available here: `http(s)://****/firebase-messaging-sw.js` (where `****` is the domain that is being configured).
 
 ### 8. Download the [web-notification-sw.js](../tree/master/examples/Standard/web-notification-sw.js) file.
 
-Place the `web-notification-sw.js` file in the root of the website. This script must be available here: `http(s)://****/web-notification-sw.js` (where `****` is the domain that is being configured).
+Place the `web-notification-sw.js` file in the root of the website. This script is available here: `http(s)://****/web-notification-sw.js` (where `****` is the domain that is being configured).
 This is required for the browser web notifications about new messages in the widget to operate properly.
 
 ### 9. Embed the widget on your website.
