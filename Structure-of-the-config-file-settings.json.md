@@ -70,7 +70,7 @@ Chat widget core (JavaScript file)
 
 *Default value:*
 ```
-"../../threadswidget-4.8.0.min.js"
+"../../threadswidget-4.9.0.min.js"
 ```
 
 ---
@@ -432,7 +432,7 @@ false
 
 #### **webchat/welcomeForm**
 
-Contact form settings in the welcome form. The visibility of the welcome form (the suggestion for the client to introduce themselves) is configured using the `pre.text` and `pre.notice` parameters.<br>For the form, you can use any set of fields available: phone, email, client's name. If you do not configure it otherwise, the form contains the full set of these parameters. For each field, the `visible` and `required` values are set, meaning that the fields are visible and required.<br><br>You can configure a mask for the phone number as follows:<br>* The Latin symbol `X` is used to determine the position of the digits;<br>* For the digit positions that are optional, the Latin character `Y` is used (the optional positions are only allowed at the end of the mask).<br><br>For example:<br>* A string "+7 (XXX) XXX-XX-XX" sets the "+7 (___) ___-__-__" mask<br>* A string "8 (XX) XXX-XX-YY" sets the "8 (__) ___-__-__" mask, where 2 last positions are optional.<br><br>If the mask is not set, by default, only digits are allowed with no separators. The field length is limited to 15 digits.<br>Errors in filling in fields are highlighted.
+Contact form settings in the welcome form. The visibility of the welcome form (the suggestion for the client to introduce themselves) is configured using the `pre.text` and `pre.notice` parameters.<br>For the form, you can use any set of fields available: phone, email, client's name. If you do not configure it otherwise, the form contains the full set of these parameters. For each field, the `visible` and `required` values are set, meaning that the fields are visible and required.<br><br>You can configure a mask for the phone number as follows:<br>* The Latin symbol `X` is used to determine the position of the digits;<br>* For the digit positions that are optional, the Latin character `Y` is used (the optional positions are only allowed at the end of the mask).<br><br>For example:<br>* A string "+7 (XXX) XXX-XX-XX" sets the "+7 (___) ___-__-__" mask<br>* A sting "8 (XX) XXX-XX-YY" sets the "8 (__) ___-__-__" mask, where 2 last positions are optional.<br><br>If the mask is not set, by default, only digits are allowed with no separators. The field length is limited to 15 digits.<br>Errors in filling in fields are highlighted.
 
 *Default value:*
 ```

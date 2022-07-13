@@ -379,6 +379,7 @@ Note: the settings that are not described below will be ignored.
 | fontSize | [font-size](http://htmlbook.ru/css/font-size) | Font size |
 | color | [color](http://htmlbook.ru/css/color) | Text color |
 | contentPadding | [padding](http://htmlbook.ru/css/padding) | Content block padding |
+| contentCentered | - | centered |
 | avatarWidth | [width](http://htmlbook.ru/css/width) | Avatar width |
 | avatarHeight | [height](http://htmlbook.ru/css/height) | Avatar height |
 | searchingFontSize | [font-size](http://htmlbook.ru/css/font-size) | Font size "Looking for operator" |
