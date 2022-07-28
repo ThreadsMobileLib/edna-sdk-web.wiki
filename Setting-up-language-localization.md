@@ -5,10 +5,10 @@
 * [Description of localization keys](#description-of-localization-keys)
 	* [Error texts](#error-texts)
 	* [Warning about incomplete browser support](#warning-about-incomplete-browser-support)
-	* [Widget dialog area](#widget-dialog-area)
+	* [Widget chat area](#widget-chat-area)
 	* [Welcome form and feedback form](#welcome-form-and-feedback-form)
 	* [Chat header](#chat-header)
-	* [Surveys and requests to clients](#surveys-and-requests-to-clients)
+	* [Rating requests](#rating-requests)
 	* [Message input field](#message-input-field)
 	* [Client notifications](#client-notifications)
 	* [Emoji window localization](#emoji-window-localization)
@@ -70,51 +70,51 @@ The final value of the key is an object that contains `language code`: `values f
 
 | |Key|Description|
 |----|----|--------|
-|1|`errors.file.restricted.type`|Текст ошибки прикрепления файла
+|1|`errors.file.restricted.type`|Attachment error text
 
 #### Warning about incomplete browser support
 
 | |Key|Description|
 |----|----|--------|
-|1|`BadBrowser.headerPartial`|Шапка чата. Предупреждение о неполной поддержке браузера
+|1|`BadBrowser.headerPartial`|Chat header. Warning about incomplete browser support
 
-#### Widget dialog area
+#### Widget chat area
 
 | |Key|Description|
 |----|----|--------|
-|1|`common.time.today`|Плавающая метка даты - сегодня
-|2|`common.time.yesterday`|Плавающая метка даты - вчера
-|3|`common.typing`|Идентификатор набора текста оператором 
-|4|`RateIndicator.of`|Предлог, используется в сообщении с результатами пройденного опроса CSI - проставленная оценка **из** максимально возможной. Пример: `"ChatMessage": { "of": "из" }`, при оценке 4 в 5-балльном опросе будет указано "4 **из** 5"
-|5|`ChatMessage.yourself`|Местоимение "Вы" в заголовке сообщения. Указывает клиенту, что отправитель сообщения - он.
-|6|`ChatMessage.youWrote`|Метка "вы"
-|7|`ChatMessage.operatorWrote`|Метка "оператор"
-|8|`ChatMessage.audio.compatibility`|Сообщение в случае если браузер не поддерживает аудио контент
-|8|`SocialLinks.text`|Название панели со ссылками на социальные сети и мессенджеры
-|9|`ChatMessage.audio.errorPlayback`|Сообщение об ошибке воспроизведения аудио-файла
-|9|`webview.loadError`|Сообщение - ошибка загрузки данных для webview
-|10|`ChatMessage.audio.errorSpeech`|Сообщение об ошибке распознавания
-|11|`ChatMessage.audio.quoteInfo`|Название аудио сообщения в цитатах
-|12|`ChatMessage.downloadError`|Сообщение об ошибке сохранения вложения
+|1|`common.time.today`|Floating date label (today)
+|2|`common.time.yesterday`|Floating date label (yesterday)
+|3|`common.typing`|Identifier that appears when the agent is typing
+|4|`RateIndicator.of`|The preposition that is used in the results of the CSI request messages: for example, if "ChatMessage": { "of": "out of" } and the score is 4 out of 5, the message will display "4 **out of** 5"
+|5|`ChatMessage.yourself`|"You" pronoun in the message header. It shows the client that they are the sender.
+|6|`ChatMessage.youWrote`|"You" label
+|7|`ChatMessage.operatorWrote`|"Operator" label
+|8|`ChatMessage.audio.compatibility`|Message that appears in case the browser does not support audio content
+|8|`SocialLinks.text`|Name of the panel with links to social networks and messengers
+|9|`ChatMessage.audio.errorPlayback`|Audio file playback error message
+|9|`webview.loadError`|Message that states there has been an error loading data for webview
+|10|`ChatMessage.audio.errorSpeech`|Speech recognition error message
+|11|`ChatMessage.audio.quoteInfo`|Name of the audio message in quotes
+|12|`ChatMessage.downloadError`|Error message on saving an attachment
 
-![Widget dialog area (1)](assets/en/locale_Common_1.png)
+![Widget chat area (1)](assets/en/locale_Common_1.png)
 
 
 #### Welcome form and feedback form
 
 | |Key|Description|
 |----|----|--------|
-|1|`LimitedTextarea.chars`|Поле ввода формы обратной связи, индикатор оставшихся для ввода символов "N символ(ов)"
-|2|`ChatWelcome.sendWelcome`|Форма приветствия - текст на кнопке отправки формы
-|3|`ChatWelcome.identification.pre.text`|Форма приветствия - заголовок приветственного сообщения
-|4|`ChatWelcome.identification.pre.notice`|Форма приветствия - подзаголовок приветственного сообщения
-|5|`ChatWelcome.identification.post.text`|Экран чата после представления клиента: заголовок приветственной фразы
-|6|`ChatWelcome.identification.post.notice`|Экран чата после представления клиента: подзаголовок приветственной фразы
-|7|`ChatWelcome.form.phone.placeholder`|Форма приветствия - подсказка для ввода телефона, если маска не задана
-|8|`ChatWelcome.form.email.placeholder`|Подсказка для ввода электронной почты
-|9|`ChatWelcome.form.name.placeholder`|Подсказка для ввода имени
-|10|`ChatWelcome.inactivityForm.sent`|Форма обратной связи - уведомление после отправки сообщения
-|11|`ChatWelcome.inactivityForm.sendMessage`|Форма обратной связи - кнопка отправки
+|1|`LimitedTextarea.chars`|Feedback form input field, indicator of the remaining characters to enter: "N character(s)"
+|2|`ChatWelcome.sendWelcome`|Welcome form: text on the form submission button
+|3|`ChatWelcome.identification.pre.text`|Welcome form: header of the welcome message
+|4|`ChatWelcome.identification.pre.notice`|Welсome form: sub-header of the welcome message
+|5|`ChatWelcome.identification.post.text`|Chat screen after a client enters their number and name: header of the welcome phrase
+|6|`ChatWelcome.identification.post.notice`|Chat screen after a client enters their number and name: sub-header of the welcome phrase
+|7|`ChatWelcome.form.phone.placeholder`|Welcome form: prompt for entering the phone number if the mask is not set
+|8|`ChatWelcome.form.email.placeholder`|Welcome form: prompt for entering the email
+|9|`ChatWelcome.form.name.placeholder`|Welcome form: prompt for entering the name
+|10|`ChatWelcome.inactivityForm.sent`|Feedback form: notification after the message is sent
+|11|`ChatWelcome.inactivityForm.sendMessage`|Feedback form: send button
 
 ![Welcome form and feedback form (1)](assets/en/locale_Forms_1.png)
 
@@ -123,37 +123,37 @@ The final value of the key is an object that contains `language code`: `values f
 
 | |Key|Description|
 |----|----|--------|
-|1|`ChatHeader.empty`|Заголовок чата. Виджет в процессе инициализации и установки подключения
-|2|`ChatHeader.title`|Заголовок чата. У клиента нет активного обращения, чат доступен
-|3|`ChatHeader.search`|Заголовок чата. У клиента есть активное обращение, оператор или бот еще не подключился: выполняется поиск
-|4|`ChatHeader.operatorSubTitle`|Заголовок чата, у клиента есть активное обращение, бот или оператор назначен: название должности или другая информация
-|5|`ChatHeader.inactive`|Заголовок чата, чат недоступен
+|1|`ChatHeader.empty`|The widget is being initialized and connected.
+|2|`ChatHeader.title`|A client has no active threads, the chat is available.
+|3|`ChatHeader.search`|A client has an active thread, but neither bot nor agent have not been assigned to the chat yet.
+|4|`ChatHeader.operatorSubTitle`|A client has an active thread, a bot or an agent have been already assigned. The agent's role or other information is displayed.
+|5|`ChatHeader.inactive`|The chat is unavailable.
 
 ![Chat header (1)](assets/en/locale_ChatHeader_1.png)
 
 
-#### Surveys and requests to clients
+#### Rating requests
 
 | |Key|Description|
 |----|----|--------|
-|1|`ChatPoll.post.text`|Текст после оценки
-|2|`ChatEndPoll.text`|Текст запроса клиенту - предложение завершить диалог
-|3|`ChatEndPoll.continue`|Текст ответа клиента на запрос - продолжить диалог
-|4|`ChatEndPoll.close`|Текст ответа клиента на запрос - завершить диалог
+|1|`ChatPoll.post.text`|Text after the client rates the interaction
+|2|`ChatEndPoll.text`|Text of the rating request sent to the client - suggestion to finish the dialog
+|3|`ChatEndPoll.continue`|Text of the client's response to the request - suggestion to continue the dialog
+|4|`ChatEndPoll.close`|Text of the client's response to the request - suggestion to finish the dialog
 
-![Surveys and requests to clients (1)](assets/en/locale_ChatPoll_1.png)
+![Rating requests (1)](assets/en/locale_ChatPoll_1.png)
 
 
 #### Message input field
 
 | |Key|Description|
 |----|----|--------|
-|1|`ChatInput.errorSize`|Поле ввода сообщения - cсообщение о превышении допустимого размера прикрепляемого файла
-|2|`ChatInput.errorFormat`|Ошибка недопустимого формата прикрепляемого файла
-|3|`ChatInput.placeholder`|Подсказка для ввода сообщения (плейсхолдер)
-|4|`ChatInput.attachments.uploading`|Сообщение о процессе загрузки вложения
-|5|`ChatInput.attachments.uploaded`|Сообщение о готовности вложения к отправке
-|6|`ChatInput.attachments.error`|Ошибка загрузки вложения
+|1|`ChatInput.errorSize`|Message input field: message about exceeding the allowed size of the attached file
+|2|`ChatInput.errorFormat`|Invalid format of the attached file error
+|3|`ChatInput.placeholder`|Placeholder for entering a message
+|4|`ChatInput.attachments.uploading`|Message about the attachment upload process
+|5|`ChatInput.attachments.uploaded`|Message that states the attachment is ready to be sent
+|6|`ChatInput.attachments.error`|Attachment upload error
 
 ![Message input field (1)](assets/en/locale_ChatInput_1.png)
 
@@ -162,11 +162,11 @@ The final value of the key is an object that contains `language code`: `values f
 
 | |Key|Description|
 |----|----|--------|
-|1|`Offline.down.text`|Сообщение о потере связи с сервером - заголовок
-|2|`Offline.down.notice`|Сообщение о потере связи с сервером - подзаголовок
-|3|`Offline.reconnect`|Текст на кнопке переподключения
-|4|`WebNotifications.new`|Веб-уведомление о новом сообщении
-|5|`WebNotifications.attachments`|Веб-уведомление о новом вложении
+|1|`Offline.down.text`|Message that states the connection with the server has been lost (header)
+|2|`Offline.down.notice`|Message that states the connection with the server has been lost (sub-header)
+|3|`Offline.reconnect`|Text on the reconnection button
+|4|`WebNotifications.new`|New message web notification
+|5|`WebNotifications.attachments`|New attachment web notification
 
 ![Client notifications (1)](assets/en/locale_Notifications_1.png)
 
@@ -175,14 +175,14 @@ The final value of the key is an object that contains `language code`: `values f
 
 | |Key|Description|
 |----|----|--------|
-|1|`Emoji.recent`|Эмоджи - вкладка "Недавние"
-|2|`Emoji.people`|Эмоджи - вкладка "Смайлики и люди"
-|3|`Emoji.nature`|Эмоджи - вкладка "Животные и природа"
-|4|`Emoji.foods`|Эмоджи - вкладка "Еда и напитки"
-|5|`Emoji.activity`|Эмоджи - вкладка "Активности"
-|6|`Emoji.places`|Эмоджи - вкладка "Путешествия и места"
-|7|`Emoji.objects`|Эмоджи - вкладка "Предметы"
-|8|`Emoji.symbols`|Эмоджи - вкладка "Символы"
+|1|`Emoji.recent`|The **Recent** tab
+|2|`Emoji.people`|The **Smileys & People** tab
+|3|`Emoji.nature`|The **Animals & Nature** tab
+|4|`Emoji.foods`|The **Food & Drink** tab
+|5|`Emoji.activity`|The **Activity** tab
+|6|`Emoji.places`|The **Travel & Places** tab
+|7|`Emoji.objects`|The **Objects** tab
+|8|`Emoji.symbols`|The **Symbols** tab
 
 ![Emoji window localization (1)](assets/en/locale_Emoji_1.png)
 

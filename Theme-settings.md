@@ -89,7 +89,7 @@ If you do not need to customize the appearance theme in great detail, and it wil
 
 ### `theme` section structure
 
-- `skin` - Simplified theme settings. This section allows selecting one of the predefined themes and override base settings of the theme display. The section is optional. See [simplified theme customization](#user-content-Simplified-theme-customization)
+- `skin` - Simplified theme settings. This section allows selecting one of the predefined themes and override basic settings of the theme display. The section is optional. See [simplified theme customization](#user-content-Simplified-theme-customization)
 - `fonts` - Array of links to CSS files of web fonts. These can be links to external resources (for example, Google Fonts), links to the files on the same domain (absolute or relative) or embedded data in the `data: URI` format. The section is optional.
 - `desktop` - The section is used to customize the widget theme to be displayed in desktop browsers. This section is optional, it inherits the styles of the `skin` section and allows overriding them.
 - `mobile` - The styles in this section are used for iOS devices (except for iPad) and Android devices with the screen width less than 768px. This section is optional, it inherits the styles of the `desktop` section and allows overriding them.
@@ -379,6 +379,7 @@ Note: the settings that are not described below will be ignored.
 | fontSize | [font-size](http://htmlbook.ru/css/font-size) | Font size |
 | color | [color](http://htmlbook.ru/css/color) | Text color |
 | contentPadding | [padding](http://htmlbook.ru/css/padding) | Content block padding |
+| contentCentered | - | centered |
 | avatarWidth | [width](http://htmlbook.ru/css/width) | Avatar width |
 | avatarHeight | [height](http://htmlbook.ru/css/height) | Avatar height |
 | searchingFontSize | [font-size](http://htmlbook.ru/css/font-size) | Font size "Looking for operator" |
