@@ -70,7 +70,12 @@ The final value of the key is an object that contains `language code`: `values f
 
 | |Key|Description|
 |----|----|--------|
-|1|`errors.file.restricted.type`|Attachment error text
+|1|`errors.file.restricted.type`|Invalid attachment type error text
+|2|`errors.file.restricted.size`|Invalid attachment size error text
+|3|`errors.file.restricted.not-found`|Attachment not found error text
+|4|`errors.file.disallowed`|Disallowed attachment error text
+|5|`errors.file.timeout`|Attachment timeout error text
+|6|`errors.file.unexpected-error`|Unexpected file upload error text
 
 #### Warning about incomplete browser support
 
@@ -86,7 +91,7 @@ The final value of the key is an object that contains `language code`: `values f
 |2|`common.time.yesterday`|Floating date label (yesterday)
 |3|`common.typing`|Identifier that appears when the agent is typing
 |4|`RateIndicator.of`|The preposition that is used in the results of the CSI request messages: for example, if "ChatMessage": { "of": "out of" } and the score is 4 out of 5, the message will display "4 **out of** 5"
-|5|`ChatMessage.yourself`|"You" pronoun in the message header. It shows the client that they are the sender.
+|5|`ChatMessage.yourself`|"You" pronoun in the message header. It shows the client that they are the sender
 |6|`ChatMessage.youWrote`|"You" label
 |7|`ChatMessage.operatorWrote`|"Operator" label
 |8|`ChatMessage.audio.compatibility`|Message that appears in case the browser does not support audio content
@@ -96,6 +101,7 @@ The final value of the key is an object that contains `language code`: `values f
 |10|`ChatMessage.audio.errorSpeech`|Speech recognition error message
 |11|`ChatMessage.audio.quoteInfo`|Name of the audio message in quotes
 |12|`ChatMessage.downloadError`|Error message on saving an attachment
+|13|`ChatMessage.sendError`|undefined
 
 ![Widget chat area (1)](assets/en/locale_Common_1.png)
 
@@ -123,11 +129,11 @@ The final value of the key is an object that contains `language code`: `values f
 
 | |Key|Description|
 |----|----|--------|
-|1|`ChatHeader.empty`|The widget is being initialized and connected.
-|2|`ChatHeader.title`|A client has no active threads, the chat is available.
-|3|`ChatHeader.search`|A client has an active thread, but neither bot nor agent have not been assigned to the chat yet.
+|1|`ChatHeader.empty`|The widget is being initialized and connected
+|2|`ChatHeader.title`|A client has no active threads, the chat is available
+|3|`ChatHeader.search`|A client has an active thread, but neither bot nor agent have not been assigned to the chat yet
 |4|`ChatHeader.operatorSubTitle`|A client has an active thread, a bot or an agent have been already assigned. The agent's role or other information is displayed.
-|5|`ChatHeader.inactive`|The chat is unavailable.
+|5|`ChatHeader.inactive`|The chat is unavailable
 
 ![Chat header (1)](assets/en/locale_ChatHeader_1.png)
 
@@ -229,20 +235,50 @@ The final value of the key is an object that contains `language code`: `values f
         "file": {
             "restricted": {
                 "type": {
-                    "ru": "Файл не может быть прикреплен",
-                    "en": "File cannot be attached",
-                    "az": "File cannot be attached",
-                    "id": "File cannot be attached"
+                    "ru": "Неверный тип файла. Файл не может быть загружен",
+                    "en": "Invalid file type. The file cannot be uploaded",
+                    "az": "Invalid file type. The file cannot be uploaded",
+                    "id": "Invalid file type. The file cannot be uploaded"
+                },
+                "size": {
+                    "ru": "Файл не может быть загружен, невалидный размер файла",
+                    "en": "Invalid file size. The file cannot be uploaded",
+                    "az": "Invalid file size. The file cannot be uploaded",
+                    "id": "Invalid file size. The file cannot be uploaded"
+                },
+                "not-found": {
+                    "ru": "Файл не найден",
+                    "en": "File not found",
+                    "az": "File not found",
+                    "id": "File not found"
                 }
+            },
+            "disallowed": {
+                "ru": "Файл не прошел проверку",
+                "en": "The file has failed verification",
+                "az": "The file has failed verification",
+                "id": "The file has failed verification"
+            },
+            "timeout": {
+                "ru": "Попытка загрузки файла завершена по таймауту",
+                "en": "The attempt to upload the file is completed by timeout",
+                "az": "The attempt to upload the file is completed by timeout",
+                "id": "The attempt to upload the file is completed by timeout"
+            },
+            "unexpected-error": {
+                "ru": "Непредвиденная ошибка загрузки файла",
+                "en": "Unexpected file upload error",
+                "az": "Unexpected file upload error",
+                "id": "Unexpected file upload error"
             }
         }
     },
     "BadBrowser": {
         "headerPartial": {
-            "ru": "Возможна некорректная работа виджета в вашем браузере. Рекомендуемые браузеры – [Safari](https://www.apple.com/safari/) и [Chrome](https://www.google.com/chrome/).",
-            "en": "The widget may work incorrectly in your browser. Recommended browsers are [Safari](https://www.apple.com/safari/) and [Chrome](https://www.google.com/chrome/).",
-            "az": "The widget may work incorrectly in your browser. Recommended browsers are [Safari](https://www.apple.com/safari/) and [Chrome](https://www.google.com/chrome/).",
-            "id": "The widget may work incorrectly in your browser. Recommended browsers are [Safari](https://www.apple.com/safari/) and [Chrome](https://www.google.com/chrome/)."
+            "ru": "Возможна некорректная работа виджета в вашем браузере. Рекомендуемые браузеры – [Safari](https://www.apple.com/safari/) и [Chrome](https://www.google.com/chrome/)",
+            "en": "The widget may work incorrectly in your browser. Recommended browsers are [Safari](https://www.apple.com/safari/) and [Chrome](https://www.google.com/chrome/)",
+            "az": "The widget may work incorrectly in your browser. Recommended browsers are [Safari](https://www.apple.com/safari/) and [Chrome](https://www.google.com/chrome/)",
+            "id": "The widget may work incorrectly in your browser. Recommended browsers are [Safari](https://www.apple.com/safari/) and [Chrome](https://www.google.com/chrome/)"
         }
     },
     "common": {
@@ -307,30 +343,30 @@ The final value of the key is an object that contains `language code`: `values f
         "identification": {
             "pre": {
                 "text": {
-                    "ru": "Появились вопросы к нам? Давайте обсудим здесь.",
+                    "ru": "Появились вопросы к нам? Давайте обсудим здесь",
                     "en": "Can we help you? Let's discuss it in chat.",
                     "az": "Sizə necə kömək edə bilərik?",
-                    "id": "Bisakah kami membantu Anda? Mari kita bahas dalam obrolan."
+                    "id": "Bisakah kami membantu Anda? Mari kita bahas dalam obrolan"
                 },
                 "notice": {
-                    "ru": "Представьтесь, пожалуйста, и начнём.",
-                    "en": "Please, tell us something about yourself.",
-                    "az": "Zəhmət olmasa, özünüz barədə məlumat verin.",
-                    "id": "Tolong, beri tahu kami sesuatu tentang diri Anda."
+                    "ru": "Представьтесь, пожалуйста, и начнём",
+                    "en": "Please, tell us something about yourself",
+                    "az": "Zəhmət olmasa, özünüz barədə məlumat verin",
+                    "id": "Tolong, beri tahu kami sesuatu tentang diri Anda"
                 }
             },
             "post": {
                 "text": {
-                    "ru": "Спасибо за то, что представились.",
-                    "en": "Thank you for sharing.",
-                    "az": "Bölüşdüyünz üçün təşəkkür edirik.",
-                    "id": "Terima kasih sudah berbagi."
+                    "ru": "Спасибо за то, что представились",
+                    "en": "Thank you for sharing",
+                    "az": "Bölüşdüyünz üçün təşəkkür edirik",
+                    "id": "Terima kasih sudah berbagi"
                 },
                 "notice": {
-                    "ru": "Это необходимо для идентификации.",
-                    "en": "It will help us to support you later.",
-                    "az": "Bu bizə sizə daha sonra xidmət göstərməyə kömək edəcək.",
-                    "id": "Ini akan membantu kami untuk mendukung Anda nanti."
+                    "ru": "Это необходимо для идентификации",
+                    "en": "It will help us to support you later",
+                    "az": "Bu bizə sizə daha sonra xidmət göstərməyə kömək edəcək",
+                    "id": "Ini akan membantu kami untuk mendukung Anda nanti"
                 }
             }
         },
@@ -362,8 +398,8 @@ The final value of the key is an object that contains `language code`: `values f
         },
         "inactivityForm": {
             "sent": {
-                "ru": "Ваше сообщение отправлено в&nbsp;контактный центр. С Вами свяжется оператор.",
-                "en": "Your message was sent to the contact center. Wait for the reply."
+                "ru": "Ваше сообщение отправлено в&nbsp;контактный центр. С Вами свяжется оператор",
+                "en": "Your message was sent to the contact center. Wait for the reply"
             },
             "sendMessage": {
                 "ru": "Отправить",
@@ -430,10 +466,10 @@ The final value of the key is an object that contains `language code`: `values f
                 "id": "Uploading..."
             },
             "uploaded": {
-                "ru": "Готов. Отправить – Enter.",
-                "en": "uploaded. Press Enter.",
-                "az": "Yükləndi. Enter-i tıklayın.",
-                "id": "uploaded. Press Enter."
+                "ru": "Готов. Отправить – Enter",
+                "en": "uploaded. Press Enter",
+                "az": "Yükləndi. Enter-i tıklayın",
+                "id": "uploaded. Press Enter"
             },
             "error": {
                 "ru": "Не удалось загрузить вложение",
@@ -493,6 +529,10 @@ The final value of the key is an object that contains `language code`: `values f
         "downloadError": {
             "ru": "Ошибка загрузки",
             "en": "Download error"
+        },
+        "sendError": {
+            "ru": "Сообщение не отправлено",
+            "en": "The message has not been sent"
         }
     },
     "Offline": {
