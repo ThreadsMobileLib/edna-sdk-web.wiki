@@ -32,6 +32,8 @@
 	* [MessageClient](#messageclient)
 	* [MessageOperator](#messageoperator)
 	* [MessageTime](#messagetime)
+	* [MicrophoneButton](#microphonebutton)
+	* [MicrophonePauseButton](#microphonepausebutton)
 	* [Notification](#notification)
 	* [Offline](#offline)
 	* [Preloader](#preloader)
@@ -43,6 +45,7 @@
 	* [SocialLinks](#sociallinks)
 	* [Typing](#typing)
 	* [WebView](#webview)
+	* [WebWidget](#webwidget)
 
 ### The structure of the `webchat.theme` section in the `settings.json` configuration file
 
@@ -416,6 +419,18 @@ Note: the settings that are not described below will be ignored.
 | paddingBottom | [padding-bottom](http://htmlbook.ru/css/padding-bottom) | Inner bottom padding of a textarea |
 | paddingLeft | [padding-left](http://htmlbook.ru/css/padding-left) | Inner left padding of a textarea |
 | paddingRight | [padding-right](http://htmlbook.ru/css/padding-right) | Inner right padding of a textarea |
+| deleteRecordButtonBackgroundImage | [background-image](http://htmlbook.ru/css/background-image) | Path to the image of the delete voice message button |
+| playRecordButtonBackgroundImage | [background-image](http://htmlbook.ru/css/background-image) | Path to the image of the play voice message button |
+| pauseRecordButtonBackgroundImage | [background-image](http://htmlbook.ru/css/background-image) | Path to the image of the pause voice message button |
+| recordPlayerMargin | [margin](http://htmlbook.ru/css/margin) | External margins of the voice message player |
+| recordingTimeColor | [color](http://htmlbook.ru/css/color) | Text color of the duration of the voice message while recording |
+| playbackTimeColor | [color](http://htmlbook.ru/css/color) | Text color of the duration of the voice message while playing |
+| progressSliderBarColor | [background-color](http://htmlbook.ru/css/background-color) | Color of the voice message progress slider bar |
+| progressSliderThumbColor | [background-color](http://htmlbook.ru/css/background-color) | Color of the voice message progress slider thumb |
+| progressSliderFilledColor | [background-color](http://htmlbook.ru/css/background-color) | Color of the played part of the voice message slider bar |
+| recordingLedColor | [background-color](http://htmlbook.ru/css/background-color) | Recording LED color |
+| buttonsContainerTop | [top](http://htmlbook.ru/css/top) | Positioning relative to the top edge |
+| circleButtonBackgroundColor | [background-color](http://htmlbook.ru/css/background-color) | Background color |
 
 #### ChatInvite
 
@@ -736,6 +751,40 @@ Note: the settings that are not described below will be ignored.
 | fontSize | [font-size](http://htmlbook.ru/css/font-size) | Font size |
 | marginTop | [margin-top](http://htmlbook.ru/css/margin-top) | Top offset |
 
+#### MicrophoneButton
+
+| Setting name | CSS property | Description |
+|----------------------------------|--------------------------------|---------------------------------|
+| opacity | [opacity](http://htmlbook.ru/css/opacity) | Opacity |
+| borderWidth | [border-width](http://htmlbook.ru/css/border-width) | Border width |
+| borderStyle | [border-style](http://htmlbook.ru/css/border-style) | Border style |
+| borderColor | [border-color](http://htmlbook.ru/css/border-color) | Border color |
+| backgroundSize | [background-size](http://htmlbook.ru/css/background-size) | Button image size |
+| backgroundImage | [background-image](http://htmlbook.ru/css/background-image) | Background image path |
+| circleOpacity | [opacity](http://htmlbook.ru/css/opacity) | Opacity |
+| circleBackgroundImage | [background-image](http://htmlbook.ru/css/background-image) | Background image path |
+| circleBackgroundSize | [background-size](http://htmlbook.ru/css/background-size) | Button image size |
+| circleBackgroundPosition | [background-position](http://htmlbook.ru/css/background-position) | Circle button background image position |
+| borderColorHover | [border-color](http://htmlbook.ru/css/border-color) | Border color (hover) |
+| backgroundImageHover | [background-image](http://htmlbook.ru/css/background-image) | Background image path (hover) |
+
+#### MicrophonePauseButton
+
+| Setting name | CSS property | Description |
+|----------------------------------|--------------------------------|---------------------------------|
+| opacity | [opacity](http://htmlbook.ru/css/opacity) | Opacity |
+| borderWidth | [border-width](http://htmlbook.ru/css/border-width) | Border width |
+| borderStyle | [border-style](http://htmlbook.ru/css/border-style) | Border style |
+| borderColor | [border-color](http://htmlbook.ru/css/border-color) | Border color |
+| backgroundSize | [background-size](http://htmlbook.ru/css/background-size) | Button image size |
+| backgroundImage | [background-image](http://htmlbook.ru/css/background-image) | Background image path |
+| circleOpacity | [opacity](http://htmlbook.ru/css/opacity) | Opacity |
+| circleBackgroundImage | [background-image](http://htmlbook.ru/css/background-image) | Background image path |
+| circleBackgroundSize | [background-size](http://htmlbook.ru/css/background-size) | Button image size |
+| circleBackgroundPosition | [background-position](http://htmlbook.ru/css/background-position) | Circle button background image position |
+| borderColorHover | [border-color](http://htmlbook.ru/css/border-color) | Border color (hover) |
+| backgroundImageHover | [background-image](http://htmlbook.ru/css/background-image) | Background image path (hover) |
+
 #### Notification
 
 ![Notification](assets/en/Notification.png)
@@ -866,6 +915,10 @@ Note: the settings that are not described below will be ignored.
 | borderColor | [border-color](http://htmlbook.ru/css/border-color) | Border color |
 | backgroundSize | [background-size](http://htmlbook.ru/css/background-size) | Button image size |
 | backgroundImage | [background-image](http://htmlbook.ru/css/background-image) | Background image path |
+| circleOpacity | [opacity](http://htmlbook.ru/css/opacity) | Opacity |
+| circleBackgroundImage | [background-image](http://htmlbook.ru/css/background-image) | Background image path |
+| circleBackgroundSize | [background-size](http://htmlbook.ru/css/background-size) | Button image size |
+| circleBackgroundPosition | [background-position](http://htmlbook.ru/css/background-position) | Circle button background image position |
 | borderColorHover | [border-color](http://htmlbook.ru/css/border-color) | Border color (hover) |
 | backgroundImageHover | [background-image](http://htmlbook.ru/css/background-image) | Background image path (hover) |
 
@@ -915,5 +968,13 @@ Note: the settings that are not described below will be ignored.
 | errorTextFontSize | [font-size](http://htmlbook.ru/css/font-size) | Error message font size |
 | errorTextFontFamily | [font-family](http://htmlbook.ru/css/font-family) | Error message font family |
 | errorTextTextAlign | [text-align](http://htmlbook.ru/css/text-align) | Error message text alignment |
+
+#### WebWidget
+
+| Setting name | CSS property | Description |
+|----------------------------------|--------------------------------|---------------------------------|
+| padding | [padding](http://htmlbook.ru/css/padding) | Padding area |
+| width | [width](http://htmlbook.ru/css/width) | Ширина изображения |
+| height | [height](http://htmlbook.ru/css/height) | Высота изображения |
 
 

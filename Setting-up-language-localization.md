@@ -11,6 +11,7 @@
 	* [Rating requests](#rating-requests)
 	* [Message input field](#message-input-field)
 	* [Client notifications](#client-notifications)
+	* [Microphone access warning](#microphone-access-warning)
 	* [Emoji window localization](#emoji-window-localization)
 * [Example of redefining some locales](#example-of-redefining-some-locales)
 * [Default structure and values](#default-structure-and-values)
@@ -175,6 +176,17 @@ The final value of the key is an object that contains `language code`: `values f
 |5|`WebNotifications.attachments`|New attachment web notification
 
 ![Client notifications (1)](assets/en/locale_Notifications_1.png)
+
+
+#### Microphone access warning
+
+| |Key|Description|
+|----|----|--------|
+|1|`MicrophoneAccessModal.title`|Microphone access warning (header)
+|2|`MicrophoneAccessModal.text`|Microphone access warning (sub-header)
+|3|`MicrophoneAccessModal.button`|Microphone access warning (button)
+
+![Microphone access warning (1)](assets/en/locale_MicrophoneAccessModal_1.png)
 
 
 #### Emoji window localization
@@ -576,6 +588,20 @@ The final value of the key is an object that contains `language code`: `values f
             "ru": "Спросить в мессенджере",
             "en": "Ask in the messenger",
             "id": "Bertanya the messenger"
+        }
+    },
+    "MicrophoneAccessModal": {
+        "title": {
+            "ru": "Нет доступа к микрофону",
+            "en": "No access to your microphone"
+        },
+        "text": {
+            "ru": "Чтобы записать голосовое сообщение, разрешите доступ к микрофону в настройках браузера",
+            "en": "To be able to record voice messages, you need to allow access to your microphone in the browser settings"
+        },
+        "button": {
+            "ru": "Понятно",
+            "en": "Ok"
         }
     },
     "webview": {

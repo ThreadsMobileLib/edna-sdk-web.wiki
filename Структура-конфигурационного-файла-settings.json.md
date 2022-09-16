@@ -27,6 +27,7 @@
 	* [**webchat/disableFormatSimpleMessages**](#webchatdisableformatsimplemessages)
 	* [**webchat/enableInlineMediaPlayers**](#webchatenableinlinemediaplayers)
 	* [**webchat/typingInterval**](#webchattypinginterval)
+	* [**webchat/enableMobileVoiceMessages**](#webchatenablemobilevoicemessages)
 * [**Локализация**](#user-content-Локализация)
 	* [**webchat/locale**](#webchatlocale)
 	* [**webchat/locales**](#webchatlocales)
@@ -67,7 +68,7 @@
 
 *По умолчанию:*
 ```
-"../../threadswidget-4.11.0.min.js"
+"../../threadswidget-4.13.0.min.js"
 ```
 
 ---
@@ -334,6 +335,17 @@ true
 *По умолчанию:*
 ```
 3000
+```
+
+---
+
+#### **webchat/enableMobileVoiceMessages**
+
+Разрешать клиенту записывать голосовые сообщения (убедитесь, что кнопка отправки включена)
+
+*По умолчанию:*
+```
+false
 ```
 
 ---

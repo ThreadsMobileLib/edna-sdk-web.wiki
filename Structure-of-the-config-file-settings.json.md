@@ -27,6 +27,7 @@
 	* [**webchat/disableFormatSimpleMessages**](#webchatdisableformatsimplemessages)
 	* [**webchat/enableInlineMediaPlayers**](#webchatenableinlinemediaplayers)
 	* [**webchat/typingInterval**](#webchattypinginterval)
+	* [**webchat/enableMobileVoiceMessages**](#webchatenablemobilevoicemessages)
 * [**Localization**](#localization)
 	* [**webchat/locale**](#webchatlocale)
 	* [**webchat/locales**](#webchatlocales)
@@ -70,7 +71,7 @@ Chat widget core (JavaScript file)
 
 *Default value:*
 ```
-"../../threadswidget-4.11.0.min.js"
+"../../threadswidget-4.13.0.min.js"
 ```
 
 ---
@@ -337,6 +338,17 @@ Send a notification to the operator about the user typing a message no more ofte
 *Default value:*
 ```
 3000
+```
+
+---
+
+#### **webchat/enableMobileVoiceMessages**
+
+Allow clients to record voice messages (make sure the Send button is enabled)
+
+*Default value:*
+```
+false
 ```
 
 ---
