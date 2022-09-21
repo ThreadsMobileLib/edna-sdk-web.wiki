@@ -58,8 +58,9 @@
 	* [**webchat/socialLinks**](#webchatsociallinks)
 	* [**webchat/socialLinks/visible**](#webchatsociallinksvisible)
 	* [**webchat/socialLinks/buttons**](#webchatsociallinksbuttons)
+* [**Настройки WebView**](#user-content-Настройки-webview)
+	* [**webchat/WebView**](#webchatwebview)
 
-* [**Настройки блока WebView**](#user-content-Настройки-блока-webview)
 
 ### **Файлы чата**
 
@@ -672,6 +673,20 @@ false
 ---
 
 
+### **Настройки WebView**
+
+#### **webchat/WebView**
+
+Настройка области диалога выделенное под WebView.<br><br>* `url` - ссылка для перехода.<br>* `image` - ссылка на изображение или [data: URL](http://base64.resampled.ru/) изображения
+
+*По умолчанию:*
+```
+отсутствует
+```
+
+---
+
+
 
 ![Рис. 1. Сообщение после отправки формы ввода контактных данных](assets/ru/WelcomeSend.png)
 
@@ -684,15 +699,3 @@ false
 ![Рис. 3. Браузерная нотификация](assets/ru/WebNotification.png)
 
 Рис. 3. Браузерная нотификация
-
----
-
-
-### **Настройки блока WebView**
-
-Настройка области диалога выделенное под WebView.<br><br>* `url` - ссылка для перехода.<br>* `image` - ссылка на изображение или [data: URL](http://base64.resampled.ru/) изображения
-
-*По умолчанию:*
-```
-отсутствует
-```

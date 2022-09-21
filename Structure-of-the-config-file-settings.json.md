@@ -58,6 +58,8 @@
 	* [**webchat/socialLinks**](#webchatsociallinks)
 	* [**webchat/socialLinks/visible**](#webchatsociallinksvisible)
 	* [**webchat/socialLinks/buttons**](#webchatsociallinksbuttons)
+* [**WebView settings**](#webview-settings)
+	* [**webchat/WebView**](#webchatwebview)
 
 | Attribute | Description | Default value |
 | --------- | ----------- | ------------- |
@@ -669,6 +671,20 @@ Social link panel buttons. A collection of objects, each of which contains three
         "image": "http://..."
     }
 ]
+```
+
+---
+
+
+### **WebView settings**
+
+#### **webchat/WebView**
+
+WebView settings in dialog area.<br><br>* `url` - link to go to.<br>* `image` - link to image or [data: URL](http://base64.resampled.ru/) image
+
+*Default value:*
+```
+none
 ```
 
 ---
