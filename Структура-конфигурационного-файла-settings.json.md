@@ -59,6 +59,7 @@
 	* [**webchat/socialLinks/visible**](#webchatsociallinksvisible)
 	* [**webchat/socialLinks/buttons**](#webchatsociallinksbuttons)
 
+* [**Настройки блока WebView**](#user-content-Настройки-блока-webview)
 
 ### **Файлы чата**
 
@@ -683,3 +684,15 @@ false
 ![Рис. 3. Браузерная нотификация](assets/ru/WebNotification.png)
 
 Рис. 3. Браузерная нотификация
+
+---
+
+
+### **Настройки блока WebView**
+
+Настройка области диалога выделенное под WebView.<br><br>* `url` - ссылка для перехода.<br>* `image` - ссылка на изображение или [data: URL](http://base64.resampled.ru/) изображения
+
+*По умолчанию:*
+```
+отсутствует
+```
