@@ -680,7 +680,7 @@ Social link panel buttons. A collection of objects, each of which contains three
 
 #### **webchat/WebView**
 
-WebView settings in dialog area.<br><br>* `url` - link to go to.<br>* `image` - link to image or [data: URL](http://base64.resampled.ru/) image
+WebView settings in dialog area<br><br>* `url` - link to go to.<br>* `image` - link to image or [data: URL](http://base64.resampled.ru/) image
 
 *Default value:*
 ```
