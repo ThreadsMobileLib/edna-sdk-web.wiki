@@ -58,8 +58,6 @@
 	* [**webchat/socialLinks**](#webchatsociallinks)
 	* [**webchat/socialLinks/visible**](#webchatsociallinksvisible)
 	* [**webchat/socialLinks/buttons**](#webchatsociallinksbuttons)
-* [**Настройки WebWidget**](#user-content-Настройки-webwidget)
-	* [**webchat/WebWidget**](#webchatwebwidget)
 
 
 ### **Файлы чата**
@@ -70,7 +68,7 @@
 
 *По умолчанию:*
 ```
-"../../threadswidget-4.14.0.min.js"
+"../../threadswidget-4.13.0.min.js"
 ```
 
 ---
@@ -668,20 +666,6 @@ false
         "image": "http://..."
     }
 ]
-```
-
----
-
-
-### **Настройки WebWidget**
-
-#### **webchat/WebWidget**
-
-Настройки области диалога выделенное под WebWidget<br><br>* `url` - ссылка для перехода (обязательна).<br>* `image` - ссылка на изображение или [data: URL](http://base64.resampled.ru/) изображения (обязательна)
-
-*По умолчанию:*
-```
-отсутствует
 ```
 
 ---
