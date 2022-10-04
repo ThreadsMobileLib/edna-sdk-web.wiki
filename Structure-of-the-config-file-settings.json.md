@@ -58,6 +58,8 @@
 	* [**webchat/socialLinks**](#webchatsociallinks)
 	* [**webchat/socialLinks/visible**](#webchatsociallinksvisible)
 	* [**webchat/socialLinks/buttons**](#webchatsociallinksbuttons)
+* [**WebWidget settings**](#webwidget-settings)
+	* [**webchat/WebWidget**](#webchatwebwidget)
 
 | Attribute | Description | Default value |
 | --------- | ----------- | ------------- |
@@ -71,7 +73,7 @@ Chat widget core (JavaScript file)
 
 *Default value:*
 ```
-"../../threadswidget-4.13.0.min.js"
+"../../threadswidget-4.14.0.min.js"
 ```
 
 ---
@@ -669,6 +671,20 @@ Social link panel buttons. A collection of objects, each of which contains three
         "image": "http://..."
     }
 ]
+```
+
+---
+
+
+### **WebWidget settings**
+
+#### **webchat/WebWidget**
+
+WebWidget settings in dialog area<br><br>* `url` - link to go to (required).<br>* `image` - link to image or [data: URL](http://base64.resampled.ru/) image (required)
+
+*Default value:*
+```
+none
 ```
 
 ---
