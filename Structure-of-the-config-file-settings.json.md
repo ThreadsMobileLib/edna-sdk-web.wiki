@@ -680,7 +680,7 @@ Social link panel buttons. A collection of objects, each of which contains three
 
 #### **webchat/WebWidget**
 
-WebWidget settings in dialog area<br><br>* `url` - link to go to (required).<br>* `image` - link to image or [data: URL](http://base64.resampled.ru/) image (required)
+Settings of the space in the chat area allocated for WebWidget<br><br>* `url` - URL that is opened when the widget is clicked (required).<br>* `image` - Image URL or the image's [data: URL](http://base64.resampled.ru/) (required)
 
 *Default value:*
 ```
