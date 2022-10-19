@@ -1,10 +1,10 @@
 #### Table of contents
-* [threadswidget-4.15.0.min.js](#threadswidget-4150minjs)
+* [threadswidget-4.16.0.min.js](#threadswidget-4160minjs)
 * [examples](#examples)
 	* [Standard](#standard)
 	* [Custom button](#custom-button)
 
-### threadswidget-4.15.0.min.js
+### threadswidget-4.16.0.min.js
 
 The main file (bundle) of the app.
 
