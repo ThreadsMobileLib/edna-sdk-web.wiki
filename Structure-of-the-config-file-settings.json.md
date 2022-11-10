@@ -10,6 +10,7 @@
 	* [**webchat/unauthorizedHistory**](#webchatunauthorizedhistory)
 	* [**webchat/opengraph**](#webchatopengraph)
 	* [**webchat/apiUrl**](#webchatapiurl)
+	* [**webchat/xhrWithCredentials**](#webchatxhrwithcredentials)
 * [**WS Settings**](#ws-settings)
 	* [**webchat/websocket**](#webchatwebsocket)
 	* [**webchat/connectDelay**](#webchatconnectdelay)
@@ -73,7 +74,7 @@ Chat widget core (JavaScript file)
 
 *Default value:*
 ```
-"../../threadswidget-4.16.0.min.js"
+"../../threadswidget-4.16.4.min.js"
 ```
 
 ---
@@ -175,6 +176,17 @@ Address for API requests
 *Default value:*
 ```
 <URL_TO_DATASTORE>
+```
+
+---
+
+#### **webchat/xhrWithCredentials**
+
+Allow XMLHttpRequest.withCredentials
+
+*Default value:*
+```
+false
 ```
 
 ---

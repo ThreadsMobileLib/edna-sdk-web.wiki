@@ -10,6 +10,7 @@
 	* [**webchat/unauthorizedHistory**](#webchatunauthorizedhistory)
 	* [**webchat/opengraph**](#webchatopengraph)
 	* [**webchat/apiUrl**](#webchatapiurl)
+	* [**webchat/xhrWithCredentials**](#webchatxhrwithcredentials)
 * [**Настройки WS**](#user-content-Настройки-ws)
 	* [**webchat/websocket**](#webchatwebsocket)
 	* [**webchat/connectDelay**](#webchatconnectdelay)
@@ -70,7 +71,7 @@
 
 *По умолчанию:*
 ```
-"../../threadswidget-4.16.0.min.js"
+"../../threadswidget-4.16.4.min.js"
 ```
 
 ---
@@ -172,6 +173,17 @@
 *По умолчанию:*
 ```
 <URL_TO_DATASTORE>
+```
+
+---
+
+#### **webchat/xhrWithCredentials**
+
+Разрешить XMLHttpRequest.withCredentials
+
+*По умолчанию:*
+```
+false
 ```
 
 ---
