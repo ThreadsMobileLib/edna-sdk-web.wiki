@@ -10,7 +10,6 @@
 	* [**webchat/unauthorizedHistory**](#webchatunauthorizedhistory)
 	* [**webchat/opengraph**](#webchatopengraph)
 	* [**webchat/apiUrl**](#webchatapiurl)
-	* [**webchat/xhrWithCredentials**](#webchatxhrwithcredentials)
 * [**WS Settings**](#ws-settings)
 	* [**webchat/websocket**](#webchatwebsocket)
 	* [**webchat/connectDelay**](#webchatconnectdelay)
@@ -59,8 +58,6 @@
 	* [**webchat/socialLinks**](#webchatsociallinks)
 	* [**webchat/socialLinks/visible**](#webchatsociallinksvisible)
 	* [**webchat/socialLinks/buttons**](#webchatsociallinksbuttons)
-* [**WebWidget settings**](#webwidget-settings)
-	* [**webchat/WebWidget**](#webchatwebwidget)
 
 | Attribute | Description | Default value |
 | --------- | ----------- | ------------- |
@@ -74,7 +71,7 @@ Chat widget core (JavaScript file)
 
 *Default value:*
 ```
-"../../threadswidget-4.16.4.min.js"
+"../../threadswidget-4.13.3.min.js"
 ```
 
 ---
@@ -176,17 +173,6 @@ Address for API requests
 *Default value:*
 ```
 <URL_TO_DATASTORE>
-```
-
----
-
-#### **webchat/xhrWithCredentials**
-
-Allow XMLHttpRequest.withCredentials
-
-*Default value:*
-```
-false
 ```
 
 ---
@@ -683,20 +669,6 @@ Social link panel buttons. A collection of objects, each of which contains three
         "image": "http://..."
     }
 ]
-```
-
----
-
-
-### **WebWidget settings**
-
-#### **webchat/WebWidget**
-
-Settings of the space in the chat area allocated for WebWidget<br><br>* `url` - URL that is opened when the widget is clicked (required).<br>* `image` - Image URL or the image's [data: URL](http://base64.resampled.ru/) (required)
-
-*Default value:*
-```
-none
 ```
 
 ---
