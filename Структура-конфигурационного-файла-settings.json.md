@@ -10,6 +10,7 @@
 	* [**webchat/unauthorizedHistory**](#webchatunauthorizedhistory)
 	* [**webchat/opengraph**](#webchatopengraph)
 	* [**webchat/apiUrl**](#webchatapiurl)
+	* [**webchat/xhrWithCredentials**](#webchatxhrwithcredentials)
 * [**Настройки WS**](#user-content-Настройки-ws)
 	* [**webchat/websocket**](#webchatwebsocket)
 	* [**webchat/connectDelay**](#webchatconnectdelay)
@@ -58,6 +59,8 @@
 	* [**webchat/socialLinks**](#webchatsociallinks)
 	* [**webchat/socialLinks/visible**](#webchatsociallinksvisible)
 	* [**webchat/socialLinks/buttons**](#webchatsociallinksbuttons)
+* [**Настройки WebWidget**](#user-content-Настройки-webwidget)
+	* [**webchat/WebWidget**](#webchatwebwidget)
 
 
 ### **Файлы чата**
@@ -68,7 +71,7 @@
 
 *По умолчанию:*
 ```
-"../../threadswidget-4.13.3.min.js"
+"../../threadswidget-4.16.5.min.js"
 ```
 
 ---
@@ -170,6 +173,17 @@
 *По умолчанию:*
 ```
 <URL_TO_DATASTORE>
+```
+
+---
+
+#### **webchat/xhrWithCredentials**
+
+Разрешить XMLHttpRequest.withCredentials
+
+*По умолчанию:*
+```
+false
 ```
 
 ---
@@ -666,6 +680,20 @@ false
         "image": "http://..."
     }
 ]
+```
+
+---
+
+
+### **Настройки WebWidget**
+
+#### **webchat/WebWidget**
+
+Настройки области диалога выделенное под WebWidget<br><br>* `url` - ссылка для перехода (обязательна).<br>* `image` - ссылка на изображение или [data: URL](http://base64.resampled.ru/) изображения (обязательна)
+
+*По умолчанию:*
+```
+отсутствует
 ```
 
 ---
