@@ -28,10 +28,10 @@ You can get the updated code as follows:
     "filename": "../../threadswidget-3.28.0.min.js",
     ```
 
-    You have downloaded the 4.16.5 version of the widget, so you change the value as follows:
+    You have downloaded the 5.0.0 version of the widget, so you change the value as follows:
     
     ```js
-    "filename": "../../threadswidget-4.16.5.min.js",
+    "filename": "../../threadswidget-5.0.0.min.js",
     ```
 
 In some cases, if specified in [release notes](../releases), you need to update the widget initialization code. The code is available in the documentation: the **Widget code** section in the **Widget installation** article.
