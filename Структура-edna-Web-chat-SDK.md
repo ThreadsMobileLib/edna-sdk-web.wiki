@@ -1,10 +1,10 @@
 #### Содержание
-* [threadswidget-5.0.0.min.js](#threadswidget-500minjs)
+* [threadswidget-4.16.6.min.js](#threadswidget-4166minjs)
 * [examples](#examples)
 	* [Standard](#standard)
 	* [Custom button](#custom-button)
 
-### threadswidget-5.0.0.min.js
+### threadswidget-4.16.6.min.js
 
 Главный файл (bundle) приложения.
 
