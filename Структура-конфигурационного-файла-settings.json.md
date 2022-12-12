@@ -6,13 +6,14 @@
 	* [**webchat/appMarker**](#webchatappmarker)
 	* [**webchat/checkURL**](#webchatcheckurl)
 	* [**webchat/datastore**](#webchatdatastore)
-	* [**webchat/backend/rootUrl**](#webchatbackendrooturl)
-	* [**webchat/backend/history**](#webchatbackendhistory)
-	* [**webchat/backend/unauthorizedHistory**](#webchatbackendunauthorizedhistory)
+	* [**webchat/history**](#webchathistory)
+	* [**webchat/unauthorizedHistory**](#webchatunauthorizedhistory)
 	* [**webchat/opengraph**](#webchatopengraph)
+	* [**webchat/apiUrl**](#webchatapiurl)
 	* [**webchat/xhrWithCredentials**](#webchatxhrwithcredentials)
 * [**Настройки WS**](#user-content-Настройки-ws)
 	* [**webchat/websocket**](#webchatwebsocket)
+	* [**webchat/connectDelay**](#webchatconnectdelay)
 	* [**webchat/wsReconnectType**](#webchatwsreconnecttype)
 	* [**webchat/wsMaxRetries**](#webchatwsmaxretries)
 	* [**webchat/wsRetryTimeoutMs**](#webchatwsretrytimeoutms)
@@ -45,6 +46,9 @@
 	* [**webchat/clientData**](#webchatclientdata)
 	* [**webchat/extendedAuth**](#webchatextendedauth)
 	* [**webchat/signature**](#webchatsignature)
+* [**Настройки определения местоположения клиента**](#user-content-Настройки-определения-местоположения-клиента)
+	* [**webchat/enableGeoRequest**](#webchatenablegeorequest)
+	* [**webchat/enableIpRequest**](#webchatenableiprequest)
 * [**Настройки Web-нотификаций и Push-нотификаций**](#user-content-Настройки-web-нотификаций-и-push-нотификаций)
 	* [**webchat/webNotification**](#webchatwebnotification)
 	* [**webchat/webNotification/title**](#webchatwebnotificationtitle)
@@ -67,7 +71,7 @@
 
 *По умолчанию:*
 ```
-"../../threadswidget-5.1.0.min.js"
+"../../threadswidget-4.16.6.min.js"
 ```
 
 ---
@@ -119,37 +123,28 @@
 
 ---
 
-#### **webchat/backend/rootUrl**
-
-Настройка адреса для API запросов
-
-*По умолчанию:*
-```
-отсутствует
-```
-
----
-
-#### **webchat/backend/history**
+#### **webchat/history**
 
 Настройки интерфейса подгрузки истории сообщений.
 
 *По умолчанию:*
 ```
 {
+    "url": "FIX_ME",
     "count": 20
 }
 ```
 
 ---
 
-#### **webchat/backend/unauthorizedHistory**
+#### **webchat/unauthorizedHistory**
 
-Настройка подгрузки истории сообщений для неавторизованной зоны.<br><br>* `count` - количество подгружаемых сообщений за одно обращение к серверу<br>* `enable`: true/false включение/отключение режима хранения истории.<br>* `cookie`: объект настройки хранения идентификатора клиента, для получения истории сообщений. Ключ по умолчанию<br>* `Max-Age` - время хранения.<br><br>Так же доступны другие параметры хранения, согласно [официальной документации](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Set-Cookie)
+Настройка подгрузки истории сообщений, для неавторизованной зоны.<br><br>* `url` - адрес сервера для получения истории.<br>* `count` - количество подгружаемых сообщений за одно обращение к серверу<br>* `enable`: true/false включение/отключение режима хранения истории.<br>* `cookie`: объект настройки хранения идентификатора клиента, для получения истории сообщений. Ключ по умолчанию<br>* `Max-Age` - время хранения.<br><br>Так же доступны другие параметры хранения, согласно [официальной документации](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Set-Cookie)
 
 *По умолчанию:*
 ```
 {
+    "url": "URL_TO_DATASTORE",
     "count": 20,
     "enable": false,
     "cookie": {
@@ -167,6 +162,17 @@
 *По умолчанию:*
 ```
 <URL_TO_DATASTORE>/opengraph?href=
+```
+
+---
+
+#### **webchat/apiUrl**
+
+Настройка адреса для API запросов
+
+*По умолчанию:*
+```
+<URL_TO_DATASTORE>
 ```
 
 ---
@@ -192,6 +198,17 @@ false
 *По умолчанию:*
 ```
 отсутствует
+```
+
+---
+
+#### **webchat/connectDelay**
+
+Время от момента инициализации Чата до установки WebSocket-соединения (мс).
+
+*По умолчанию:*
+```
+0
 ```
 
 ---
@@ -523,6 +540,31 @@ false
 *По умолчанию:*
 ```
 "signature"
+```
+
+---
+
+
+### **Настройки определения местоположения клиента**
+
+#### **webchat/enableGeoRequest**
+
+Настройка включения запрос местоположения (`true`/`false`)
+
+*По умолчанию:*
+```
+false
+```
+
+---
+
+#### **webchat/enableIpRequest**
+
+Настройка включения запрос ip адреса (`true`/`false`)
+
+*По умолчанию:*
+```
+true
 ```
 
 ---

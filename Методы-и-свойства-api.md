@@ -2,7 +2,7 @@
 * [Общая информация](#user-content-Общая-информация)
 	* [`SDK API ThreadsWidget.showChat()`](#sdk-api-threadswidgetshowchat)
 	* [`SDK API ThreadsWidget.hideChat()`](#sdk-api-threadswidgethidechat)
-	* [`SDK API ThreadsWidget.onScenarios(callback)`](#sdk-api-threadswidgetonscenarioscallback)
+	* [`SDK API ThreadsWidget.onHideChat(callback)`](#sdk-api-threadswidgetonhidechatcallback)
 	* [`SDK API ThreadsWidget.version()`](#sdk-api-threadswidgetversion)
 	* [`SDK API ThreadsWidget.commitHash()`](#sdk-api-threadswidgetcommithash)
 	* [`SDK API ThreadsWidget.onLoad(callback)`](#sdk-api-threadswidgetonloadcallback)
@@ -36,24 +36,27 @@
 <button onclick="ThreadsWidget.hideChat()">Скрыть</button>
 ```
 
-> Вышеприведенные методы предназначены для управления видимостью Чата. Их следует использовать в случае, когда вместо [стандартной стартовой кнопки](Настройка-темы-оформления#chatbutton) используется другой способ (например, пользовательская стартовая кнопка) чтобы показать/скрыть Чат. Для переключения Чата в режим без стандартной стартовой кнопки нужно установить в [конфигурации Чата](Структура-конфигурационного-файла-settings.json) параметр `isContainerHidden` в значение `true`.
-> Полный пример создания собственной кнопки для управления видимостью Чата вы найдете в директории `examples/Custom button` SDK.
+#### `SDK API ThreadsWidget.onHideChat(callback)`
 
-#### `SDK API ThreadsWidget.onScenarios(callback)`
+**Метод устарел.**
+Взамен используется метод `ThreadsWidget.on(event, callback)` с событием `hideChat`
 
-Метод позволяет указать функцию обратного вызова, выполняющуюся при получении сценариев.
+Метод позволяет указать функцию обратного вызова, выполняющуюся при закрытии Чата. Например, эта функция может использована для того, чтобы сделать пользовательскую стартовую кнопку видимой.
 
 **Параметры**
 
-`callback` - функция, которая будет выполнена при получении сценариев
+`callback` - функция, которая будет выполнена при закрытии Чата
 
 **Пример**
 
 ```js
-ThreadsWidget.onScenarios(function() {
-  console.log('Chat scenarios', scenarios);
+ThreadsWidget.onHideChat(function () {
+  $('#custom').fadeIn('fast');
 });
 ```
+
+> Вышеприведенные методы предназначены для управления видимостью Чата. Их следует использовать в случае, когда вместо [стандартной стартовой кнопки](Настройка-темы-оформления#chatbutton) используется другой способ (например, пользовательская стартовая кнопка) чтобы показать/скрыть Чат. Для переключения Чата в режим без стандартной стартовой кнопки нужно установить в [конфигурации Чата](Структура-конфигурационного-файла-settings.json) параметр `isContainerHidden` в значение `true`.
+> Полный пример создания собственной кнопки для управления видимостью Чата вы найдете в директории `examples/Custom button` SDK.
 
 #### `SDK API ThreadsWidget.version()`
 

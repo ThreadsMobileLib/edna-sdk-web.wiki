@@ -6,6 +6,9 @@
 		* [Example](#example)
 	* [`SDK API ThreadsWidget.hideChat()`](#sdk-api-threadswidgethidechat)
 		* [Example](#example)
+	* [`SDK API ThreadsWidget.onHideChat(callback)`](#sdk-api-threadswidgetonhidechatcallback)
+		* [Parameters](#parameters)
+		* [Example](#example)
 	* [`SDK API ThreadsWidget.version()`](#sdk-api-threadswidgetversion)
 		* [Example](#example)
 	* [`SDK API ThreadsWidget.commitHash()`](#sdk-api-threadswidgetcommithash)
@@ -58,6 +61,25 @@ Use this method to hide the chat container.
 
 ```html
 <button onclick="ThreadsWidget.hideChat()">Hide</button>
+```
+
+#### `SDK API ThreadsWidget.onHideChat(callback)`
+
+**This method is deprecated.**
+Use `ThreadsWidget.on(event, callback)` with the `hideChat` event instead.
+
+Use this method to specify the callback function executed when closing the chat. For example, this function can be used to make the custom button visible.
+
+##### Parameters
+
+`callback` - The function that is executed when closing the chat.
+
+##### Example
+
+```js
+ThreadsWidget.onHideChat(function () {
+  $('#custom').fadeIn('fast');
+});
 ```
 
 #### `SDK API ThreadsWidget.version()`

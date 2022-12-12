@@ -38,7 +38,7 @@ This example contains a configuration with redefined standard labels and demonst
 
 [examples/Common](../tree/master/examples/Common)
 
-This is an example of how to adjust the chat behavior by configuring the following parameters: `hideWelcome`, `maximizeOnInit`, and `disableFormatSimpleMessages`.
+This is an example of how to adjust the chat behavior by configuring the following parameters: `hideWelcome`, `maximizeOnInit`, `disableFormatSimpleMessages`, `enableGeoRequest`, and `connectDelay`.
 
 ### Initialization on Request
 

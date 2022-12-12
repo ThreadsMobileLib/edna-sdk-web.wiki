@@ -558,7 +558,6 @@ Note: the settings that are not described below will be ignored.
 |----------------------------------|--------------------------------|---------------------------------|
 | backgroundSize | [background-size](http://htmlbook.ru/css/background-size) | Background image size |
 | backgroundImage | [background-image](http://htmlbook.ru/css/background-image) | Background image path |
-| display | [display](http://htmlbook.ru/css/display) | Button display type |
 | backgroundImageHover | [background-image](http://htmlbook.ru/css/background-image) | Background image path (hover) |
 
 #### DateBar
