@@ -6,14 +6,13 @@
 	* [**webchat/appMarker**](#webchatappmarker)
 	* [**webchat/checkURL**](#webchatcheckurl)
 	* [**webchat/datastore**](#webchatdatastore)
-	* [**webchat/history**](#webchathistory)
-	* [**webchat/unauthorizedHistory**](#webchatunauthorizedhistory)
+	* [**webchat/backend/rootUrl**](#webchatbackendrooturl)
+	* [**webchat/backend/history**](#webchatbackendhistory)
+	* [**webchat/backend/unauthorizedHistory**](#webchatbackendunauthorizedhistory)
 	* [**webchat/opengraph**](#webchatopengraph)
-	* [**webchat/apiUrl**](#webchatapiurl)
 	* [**webchat/xhrWithCredentials**](#webchatxhrwithcredentials)
 * [**WS Settings**](#ws-settings)
 	* [**webchat/websocket**](#webchatwebsocket)
-	* [**webchat/connectDelay**](#webchatconnectdelay)
 	* [**webchat/wsReconnectType**](#webchatwsreconnecttype)
 	* [**webchat/wsMaxRetries**](#webchatwsmaxretries)
 	* [**webchat/wsRetryTimeoutMs**](#webchatwsretrytimeoutms)
@@ -46,9 +45,6 @@
 	* [**webchat/clientData**](#webchatclientdata)
 	* [**webchat/extendedAuth**](#webchatextendedauth)
 	* [**webchat/signature**](#webchatsignature)
-* [**Client location detection settings**](#client-location-detection-settings)
-	* [**webchat/enableGeoRequest**](#webchatenablegeorequest)
-	* [**webchat/enableIpRequest**](#webchatenableiprequest)
 * [**Settings of web and push notifications**](#settings-of-web-and-push-notifications)
 	* [**webchat/webNotification**](#webchatwebnotification)
 	* [**webchat/webNotification/title**](#webchatwebnotificationtitle)
@@ -74,7 +70,7 @@ Chat widget core (JavaScript file)
 
 *Default value:*
 ```
-"../../threadswidget-4.16.6.min.js"
+"../../threadswidget-5.1.0.min.js"
 ```
 
 ---
@@ -126,28 +122,37 @@ none
 
 ---
 
-#### **webchat/history**
+#### **webchat/backend/rootUrl**
+
+Address for API requests
+
+*Default value:*
+```
+none
+```
+
+---
+
+#### **webchat/backend/history**
 
 Settings of the chat history loading interface.
 
 *Default value:*
 ```
 {
-    "url": "FIX_ME",
     "count": 20
 }
 ```
 
 ---
 
-#### **webchat/unauthorizedHistory**
+#### **webchat/backend/unauthorizedHistory**
 
-The setting for the chat history loading for the unauthorized zone. The parameters are as follows:<br><br>* `url` - The server address for receiving the history<br>* `count` - The number of messages uploaded per one history request<br>* `enable` - Enables/disables history storing<br>* `cookie` - The object of setting up the storage of the client ID, used for receiving the message history<br>* `Max-Age` - Time in second of history storing for the site users<br><br>Some other storage parameters are available as well. For more details on them, refer to the [official documentation](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Set-Cookie).
+The setting for the chat history loading for the unauthorized zone. The parameters are as follows:<br><br>* `count` - The number of messages uploaded per one history request<br>* `enable` - Enables/disables history storing<br>* `cookie` - The object of setting up the storage of the client ID, used for receiving the message history<br>* `Max-Age` - Time in second of history storing for the site users<br><br>Some other storage parameters are available as well. For more details on them, refer to the [official documentation](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Set-Cookie).
 
 *Default value:*
 ```
 {
-    "url": "URL_TO_DATASTORE",
     "count": 20,
     "enable": false,
     "cookie": {
@@ -165,17 +170,6 @@ The setting for the OpenGraph protocol, used to get preview of the inline links 
 *Default value:*
 ```
 <URL_TO_DATASTORE>/opengraph?href=
-```
-
----
-
-#### **webchat/apiUrl**
-
-Address for API requests
-
-*Default value:*
-```
-<URL_TO_DATASTORE>
 ```
 
 ---
@@ -201,17 +195,6 @@ Websocket server address
 *Default value:*
 ```
 none
-```
-
----
-
-#### **webchat/connectDelay**
-
-The time from the widget initialization to the WebSocket connection being set up (in ms).
-
-*Default value:*
-```
-0
 ```
 
 ---
@@ -543,31 +526,6 @@ The name of the property of the `window` object that contains a digital signatur
 *Default value:*
 ```
 "signature"
-```
-
----
-
-
-### **Client location detection settings**
-
-#### **webchat/enableGeoRequest**
-
-A setting that enables location request (`true`/`false`)
-
-*Default value:*
-```
-false
-```
-
----
-
-#### **webchat/enableIpRequest**
-
-A setting that enables IP address request (`true`/`false`)
-
-*Default value:*
-```
-true
 ```
 
 ---
