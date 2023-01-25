@@ -27,7 +27,7 @@
 	* [**webchat/disableFormatSimpleMessages**](#webchatdisableformatsimplemessages)
 	* [**webchat/enableInlineMediaPlayers**](#webchatenableinlinemediaplayers)
 	* [**webchat/typingInterval**](#webchattypinginterval)
-	* [**webchat/enableMobileVoiceMessages**](#webchatenablemobilevoicemessages)
+	* [**webchat/enableVoiceMessages**](#webchatenablevoicemessages)
 * [**Локализация**](#user-content-Локализация)
 	* [**webchat/locale**](#webchatlocale)
 	* [**webchat/locales**](#webchatlocales)
@@ -67,7 +67,7 @@
 
 *По умолчанию:*
 ```
-"../../threadswidget-5.3.2.min.js"
+"../../threadswidget-5.4.0.min.js"
 ```
 
 ---
@@ -336,7 +336,7 @@ true
 
 ---
 
-#### **webchat/enableMobileVoiceMessages**
+#### **webchat/enableVoiceMessages**
 
 Разрешать клиенту записывать голосовые сообщения (убедитесь, что кнопка отправки включена)
 
