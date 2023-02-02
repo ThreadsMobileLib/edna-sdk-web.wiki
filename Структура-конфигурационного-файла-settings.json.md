@@ -22,6 +22,7 @@
 	* [**webchat/activePages**](#webchatactivepages)
 	* [**webchat/isContainerHidden**](#webchatiscontainerhidden)
 * [**Настройки поведения Чата**](#user-content-Настройки-поведения-Чата)
+	* [**webchat/disableClientValidation**](#webchatdisableclientvalidation)
 	* [**webchat/maximizeOnInit**](#webchatmaximizeoninit)
 	* [**webchat/disableQuoting**](#webchatdisablequoting)
 	* [**webchat/disableFormatSimpleMessages**](#webchatdisableformatsimplemessages)
@@ -67,7 +68,7 @@
 
 *По умолчанию:*
 ```
-"../../threadswidget-5.4.0.min.js"
+"../../threadswidget-5.4.2.min.js"
 ```
 
 ---
@@ -280,6 +281,17 @@ false
 
 
 ### **Настройки поведения Чата**
+
+#### **webchat/disableClientValidation**
+
+Настройка, позволяющая отключить строгий режим валидации клиентских идентификаторов
+
+*По умолчанию:*
+```
+false
+```
+
+---
 
 #### **webchat/maximizeOnInit**
 

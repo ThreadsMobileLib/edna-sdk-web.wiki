@@ -22,6 +22,7 @@
 	* [**webchat/activePages**](#webchatactivepages)
 	* [**webchat/isContainerHidden**](#webchatiscontainerhidden)
 * [**Chat behavior settings**](#chat-behavior-settings)
+	* [**webchat/disableClientValidation**](#webchatdisableclientvalidation)
 	* [**webchat/maximizeOnInit**](#webchatmaximizeoninit)
 	* [**webchat/disableQuoting**](#webchatdisablequoting)
 	* [**webchat/disableFormatSimpleMessages**](#webchatdisableformatsimplemessages)
@@ -70,7 +71,7 @@ Chat widget core (JavaScript file)
 
 *Default value:*
 ```
-"../../threadswidget-5.4.0.min.js"
+"../../threadswidget-5.4.2.min.js"
 ```
 
 ---
@@ -283,6 +284,17 @@ false
 
 
 ### **Chat behavior settings**
+
+#### **webchat/disableClientValidation**
+
+A setting that allows you to disable client id validation.
+
+*Default value:*
+```
+false
+```
+
+---
 
 #### **webchat/maximizeOnInit**
 
