@@ -17,6 +17,7 @@
 	* [**webchat/wsMaxRetries**](#webchatwsmaxretries)
 	* [**webchat/wsRetryTimeoutMs**](#webchatwsretrytimeoutms)
 * [**Chat availability settings**](#chat-availability-settings)
+	* [**webchat/isUnavailableOnStart**](#webchatisunavailableonstart)
 	* [**webchat/schedule**](#webchatschedule)
 	* [**webchat/schedule/interval**](#webchatscheduleinterval)
 	* [**webchat/activePages**](#webchatactivepages)
@@ -71,7 +72,7 @@ Chat widget core (JavaScript file)
 
 *Default value:*
 ```
-"../../threadswidget-5.5.0.min.js"
+"../../threadswidget-5.6.0.min.js"
 ```
 
 ---
@@ -149,7 +150,7 @@ Settings of the chat history loading interface.
 
 #### **webchat/backend/unauthorizedHistory**
 
-The setting for the chat history loading for the unauthorized zone. The parameters are as follows:<br><br>* `count` - The number of messages uploaded per one history request<br>* `enable` - Enables/disables history storing<br>* `cookie` - The object of setting up the storage of the client ID, used for receiving the message history<br>* `Max-Age` - Time in second of history storing for the site users<br><br>Some other storage parameters are available as well. For more details on them, refer to the [official documentation](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Set-Cookie).
+The setting for the chat history loading for the unauthorized zone. The parameters are as follows:<br /><br />* `count` - The number of messages uploaded per one history request<br />* `enable` - Enables/disables history storing<br />* `cookie` - The object of setting up the storage of the client ID, used for receiving the message history<br />* `Max-Age` - Time in second of history storing for the site users<br /><br />Some other storage parameters are available as well. For more details on them, refer to the [official documentation](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Set-Cookie).
 
 *Default value:*
 ```
@@ -202,7 +203,7 @@ none
 
 #### **webchat/wsReconnectType**
 
-A way to reconnect WebSocket in case the connection is lost. The options are:<br><br>* 0 - Reconnect automatically (default)<br>* 1 - reconnect when a user sends a message
+A way to reconnect WebSocket in case the connection is lost. The options are:<br /><br />* 0 - Reconnect automatically (default)<br />* 1 - reconnect when a user sends a message
 
 *Default value:*
 ```
@@ -235,6 +236,17 @@ none
 
 
 ### **Chat availability settings**
+
+#### **webchat/isUnavailableOnStart**
+
+After loading the page, the chat will be hidden, except when the client had an active thread
+
+*Default value:*
+```
+false
+```
+
+---
 
 #### **webchat/schedule**
 
@@ -453,7 +465,7 @@ false
 
 #### **webchat/welcomeForm**
 
-Contact form settings in the welcome form. The visibility of the welcome form (the suggestion for the client to introduce themselves) is configured using the `pre.text` and `pre.notice` parameters.<br>For the form, you can use any set of fields available: phone, email, client's name. If you do not configure it otherwise, the form contains the full set of these parameters. For each field, the `visible` and `required` values are set, meaning that the fields are visible and required.<br><br>You can configure a mask for the phone number as follows:<br>* The Latin symbol `X` is used to determine the position of the digits;<br>* For the digit positions that are optional, the Latin character `Y` is used (the optional positions are only allowed at the end of the mask).<br><br>For example:<br>* A string "+7 (XXX) XXX-XX-XX" sets the "+7 (___) ___-__-__" mask<br>* A sting "8 (XX) XXX-XX-YY" sets the "8 (__) ___-__-__" mask, where 2 last positions are optional.<br><br>If the mask is not set, by default, only digits are allowed with no separators. The field length is limited to 15 digits.<br>Errors in filling in fields are highlighted.
+Contact form settings in the welcome form. The visibility of the welcome form (the suggestion for the client to introduce themselves) is configured using the `pre.text` and `pre.notice` parameters.<br />For the form, you can use any set of fields available: phone, email, client's name. If you do not configure it otherwise, the form contains the full set of these parameters. For each field, the `visible` and `required` values are set, meaning that the fields are visible and required.<br /><br />You can configure a mask for the phone number as follows:<br />* The Latin symbol `X` is used to determine the position of the digits;<br />* For the digit positions that are optional, the Latin character `Y` is used (the optional positions are only allowed at the end of the mask).<br /><br />For example:<br />* A string "+7 (XXX) XXX-XX-XX" sets the "+7 (___) ___-__-__" mask<br />* A sting "8 (XX) XXX-XX-YY" sets the "8 (__) ___-__-__" mask, where 2 last positions are optional.<br /><br />If the mask is not set, by default, only digits are allowed with no separators. The field length is limited to 15 digits.<br />Errors in filling in fields are highlighted.
 
 *Default value:*
 ```
@@ -662,7 +674,7 @@ Social link panel buttons. A collection of objects, each of which contains three
 
 #### **webchat/WebWidget**
 
-Settings of the space in the chat area allocated for WebWidget<br><br>* `url` - URL that is opened when the widget is clicked (required).<br>* `image` - Image URL or the image's [data: URL](http://base64.resampled.ru/) (required)
+Settings of the space in the chat area allocated for WebWidget<br /><br />* `url` - URL that is opened when the widget is clicked (required).<br />* `image` - Image URL or the image's [data: URL](http://base64.resampled.ru/) (required)
 
 *Default value:*
 ```

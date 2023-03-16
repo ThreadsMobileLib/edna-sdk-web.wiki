@@ -63,23 +63,21 @@ The settings are unique for each new connection. In the examples of edna SDK the
 - `webchat/uid = <application_uid>`
 - `webchat/websocket = <push server websocket URL>`
 - `webchat/datastore = <datastore URL>`
-- `webchat/history/url = <datastore history URL>`
-- `webchat/unauthorizedHistory/url = <datastore unauthorized history URL>`
-- `webchat/apiUrl = <datastore API URL>`
+- `webchat/backend/history = <datastore history URL>`
+- `webchat/backend/rootUrl = <datastore API URL>`
 
 You will get the values of these parameters from the deployment manager.
 
-**Note:** In case of on-premise deployment of edna Datastore, the parameters `webchat/datastore`, `webchat/history/url`, `webchat/unauthorizedHistory/url`, and `apiUrl` depend on the address of the installed edna Datastore.
+**Note:** In case of on-premise deployment of edna Datastore, the parameters `webchat/datastore`, `webchat/backend/history` and `webchat/backend/rootUrl` depend on the address of the installed edna Datastore.
 
 #### Authorized and unauthorized zones
 
 The chat widget can be in one of the two modes:
 
-1. **Guest mode**. The time of the user session existence are defined by the parameters in `settings.json`. `webchat/unauthorizedHistory`. For example:
+1. **Guest mode**. The time of the user session existence are defined by the parameters in `settings.json`. `webchat/backend/unauthorizedHistory`. For example:
 
     ```
     {
-      "url": "https://url.to.datastore.com/history/unauthorized",
       "count": 20,
       "enable": true,
       "cookie": {"Max-Age": 15552000}
@@ -88,12 +86,11 @@ The chat widget can be in one of the two modes:
 
     where:
 
-    - `url` - Address of the server history endpoint (you get it from your account manager)
     - `count` - The number of messages uploaded per one history request (the request fulfills when the widget loads and when a user scrolling up in chat body);
     - `enable` - Enable/disable history storing;
     - `Max-Age` - Time in second of history storing for the site users
 
-    The session identifier is stored in cookie, the storing parameters are configured in the `webchat/unauthorizedHistory/cookie` object, where the key corresponds to the specifications of the cookie directives.
+    The session identifier is stored in cookie, the storing parameters are configured in the `webchat/backend/unauthorizedHistory/cookie` object, where the key corresponds to the specifications of the cookie directives.
 
 2. **Authorized mode**. The mode can be activated for an authorized website user by passing the unique user identifier to the chat to create a link "edna client" - "website user". The session of such a user is not linked to the current browser tab, the user will see the chat history on any tab where the chat is open. Set the parameter `clientId` in the `settings.json` file in the global JavaScript object [window](https://developer.mozilla.org/ru/docs/Web/API/Window) to pass the unique identifier of the authorized user to the chat. Do this before the chat initialization. The string in the `settings.json` (in its simplest form) can look as follows:
 
@@ -119,7 +116,7 @@ The chat widget can be in one of the two modes:
     window.clientData = `<client data>`;
     ```
 
-    where <client data> is a JSON object converted into a string. As you see in the example, the data is passed in `window.clientData`, as `clientData` was set as the name of the property.
+    where `<client data>` is a JSON object converted into a string. As you see in the example, the data is passed in `window.clientData`, as `clientData` was set as the name of the property.
     Following is an example of passing the client details that consist of `name`, `phone`, `email`, `personal_manager`, and `customField`:
 
     ```js

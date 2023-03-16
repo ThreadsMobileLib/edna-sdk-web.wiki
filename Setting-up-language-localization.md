@@ -78,17 +78,11 @@ The final value of the key is an object that contains `language code`: `values f
 |5|`errors.file.timeout`|Attachment timeout error text
 |6|`errors.file.unexpected-error`|Unexpected file upload error text
 
-![Error texts](assets/en/locale_Errors.png)
-
-
 #### Warning about incomplete browser support
 
 | |Key|Description|
 |----|----|--------|
 |1|`BadBrowser.headerPartial`|Chat header. Warning about incomplete browser support
-
-![Warning about incomplete browser support](assets/en/locale_BadBrowser.png)
-
 
 #### Widget chat area
 
