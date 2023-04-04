@@ -72,7 +72,7 @@ Chat widget core (JavaScript file)
 
 *Default value:*
 ```
-"../../threadswidget-5.6.0.min.js"
+"../../threadswidget-5.7.0.min.js"
 ```
 
 ---
@@ -534,7 +534,7 @@ The name of the property of the `window` object that contains the client data of
 
 #### **webchat/extendedAuth**
 
-Extended authorization parameters. For more details, refer to the [Widget installation](Widget-installation#Extended-authorization) article.
+Extended authorization parameters. For more details, refer to the [Widget installation](Widget-installation#extended-authorization-optional) article.
 
 *Default value:*
 ```
