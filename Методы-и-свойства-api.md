@@ -38,7 +38,7 @@
 **Важно!** Для инициализации через API стандартный код инициализации не требуется. Подключите главный скрипт (бандл) виджета с помощью тега `script` c data-атрибутом `data-edna-widget`:
 
 ```js
-<script src="/threadswidget-5.7.0.min.js" data-edna-widget></script>
+<script src="/threadswidget-5.7.1.min.js" data-edna-widget></script>
 
 <script>
   window.onload = function () { 
@@ -180,6 +180,8 @@ ThreadsWidget.onLoad(function () {
 `event` - наименование события
 
 **Для event аргумента могут использоваться следующие имена событий**
+
+`networkError` - событие наступает при ошибках WS-соединения и HTTP-запросов. В обработчик будет передан объект с типом, статус-кодом и описанием ошибки.
 
 `hideChat` - событие наступает при скрытии контейнера чата
 
