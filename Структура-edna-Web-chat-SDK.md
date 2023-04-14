@@ -1,8 +1,8 @@
 #### Содержание
-* [threadswidget-5.7.1.min.js](#threadswidget-571minjs)
+* [threadswidget-5.8.0.min.js](#threadswidget-580minjs)
 * [examples](#examples)
 
-### threadswidget-5.7.1.min.js
+### threadswidget-5.8.0.min.js
 
 Главный файл (bundle) приложения.
 
