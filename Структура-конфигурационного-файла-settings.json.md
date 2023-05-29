@@ -30,6 +30,7 @@
 	* [**webchat/enableInlineMediaPlayers**](#webchatenableinlinemediaplayers)
 	* [**webchat/typingInterval**](#webchattypinginterval)
 	* [**webchat/enableVoiceMessages**](#webchatenablevoicemessages)
+	* [**webchat/maxInputLength**](#webchatmaxinputlength)
 * [**Локализация**](#user-content-Локализация)
 	* [**webchat/locale**](#webchatlocale)
 	* [**webchat/locales**](#webchatlocales)
@@ -69,7 +70,7 @@
 
 *По умолчанию:*
 ```
-"../../threadswidget-5.9.0.min.js"
+"../../threadswidget-5.10.0.min.js"
 ```
 
 ---
@@ -367,6 +368,17 @@ true
 *По умолчанию:*
 ```
 false
+```
+
+---
+
+#### **webchat/maxInputLength**
+
+Настройка, позволяющая определить максимальную длину текста в поле ввода
+
+*По умолчанию:*
+```
+4000
 ```
 
 ---

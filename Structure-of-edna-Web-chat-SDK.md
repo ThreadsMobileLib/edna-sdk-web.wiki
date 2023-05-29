@@ -1,8 +1,8 @@
 #### Table of contents
-* [threadswidget-5.9.0.min.js](#threadswidget-590minjs)
+* [threadswidget-5.10.0.min.js](#threadswidget-5100minjs)
 * [examples](#examples)
 
-### threadswidget-5.9.0.min.js
+### threadswidget-5.10.0.min.js
 
 The main file (bundle) of the app.
 

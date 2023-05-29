@@ -30,6 +30,7 @@
 	* [**webchat/enableInlineMediaPlayers**](#webchatenableinlinemediaplayers)
 	* [**webchat/typingInterval**](#webchattypinginterval)
 	* [**webchat/enableVoiceMessages**](#webchatenablevoicemessages)
+	* [**webchat/maxInputLength**](#webchatmaxinputlength)
 * [**Localization**](#localization)
 	* [**webchat/locale**](#webchatlocale)
 	* [**webchat/locales**](#webchatlocales)
@@ -72,7 +73,7 @@ Chat widget core (JavaScript file)
 
 *Default value:*
 ```
-"../../threadswidget-5.9.0.min.js"
+"../../threadswidget-5.10.0.min.js"
 ```
 
 ---
@@ -370,6 +371,17 @@ Allow clients to record voice messages (make sure the Send button is enabled)
 *Default value:*
 ```
 false
+```
+
+---
+
+#### **webchat/maxInputLength**
+
+A setting that allows you to define the maximum length of text in the input field
+
+*Default value:*
+```
+4000
 ```
 
 ---
