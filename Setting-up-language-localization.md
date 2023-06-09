@@ -156,6 +156,7 @@ The final value of the key is an object that contains `language code`: `values f
 |----|----|--------|
 |1|`ChatInput.errorSize`|Message input field: message about exceeding the allowed size of the attached file
 |2|`ChatInput.errorFormat`|Invalid format of the attached file error
+|3|`ChatInput.errorBroken`|Error of the attached corrupted file
 |3|`ChatInput.placeholder`|Placeholder for entering a message
 |4|`ChatInput.attachments.uploading`|Message about the attachment upload process
 |5|`ChatInput.attachments.uploaded`|Message that states the attachment is ready to be sent
@@ -462,6 +463,12 @@ The final value of the key is an object that contains `language code`: `values f
             "en": "invalid file format",
             "az": "Yanlış fayl formatı",
             "id": "invalid file format"
+        },
+        "errorBroken": {
+            "ru": "Файл поврежден",
+            "en": "The file is corrupted",
+            "az": "The file is corrupted",
+            "id": "The file is corrupted"
         },
         "placeholder": {
             "ru": "Ваше сообщение...",
