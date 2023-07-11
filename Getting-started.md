@@ -23,7 +23,7 @@ In this article, we will cover instructions for setting up and enabling the chat
 
 **Important: the widget version cannot be more recent than the version of the app backend**
 
-### 3. Place the widget file `threadswidget-5.11.0.min.js` in the root or any directory of your site.
+### 3. Place the widget file `threadswidget-5.11.2.min.js` in the root or any directory of your site.
 
 ### 4. Download the sample configuration file [`settings.json`](https://github.com/ThreadsMobileLib/edna-sdk-web/tree/master/examples/Standard/settings.json)
 
@@ -195,4 +195,4 @@ Once the widget is embedded, make sure that all settings have been made correctl
 
 If there are issues with sending and/or receiving messages, please make sure it configured correctly.
 
-If you have any questions about the details of the setup process, you can always contact our implementation engineers at [support@edna.ru](mailto:support@edna.ru) or contact your account manager.
+If you have any questions about the details of the setup process, you can always contact our implementation engineers at [support@edna.io](mailto:support@edna.io) or contact your account manager.

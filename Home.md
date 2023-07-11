@@ -4,4 +4,4 @@
 English docs: [[ENG]]
 
 https://edna.ru  
-support@edna.ru
+support@edna.io
