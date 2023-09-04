@@ -38,7 +38,7 @@
 **Важно!** Для инициализации через API стандартный код инициализации не требуется. Подключите главный скрипт (бандл) виджета с помощью тега `script` c data-атрибутом `data-edna-widget`:
 
 ```js
-<script src="/threadswidget-5.11.5.min.js" data-edna-widget></script>
+<script src="/threadswidget-6.1.0.min.js" data-edna-widget></script>
 
 <script>
   window.onload = function () { 

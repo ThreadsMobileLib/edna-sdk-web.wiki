@@ -102,6 +102,7 @@ The final value of the key is an object that contains `language code`: `values f
 |11|`ChatMessage.audio.quoteInfo`|Name of the audio message in quotes
 |12|`ChatMessage.downloadError`|Error message on saving an attachment
 |13|`ChatMessage.sendError`|undefined
+|14|`ChatMessage.document.quoteInfo`|Document is name
 
 ![Widget chat area](assets/en/locale_Common.png)
 
@@ -551,6 +552,14 @@ The final value of the key is an object that contains `language code`: `values f
         "sendError": {
             "ru": "Сообщение не отправлено",
             "en": "The message has not been sent"
+        },
+        "document": {
+            "quoteInfo": {
+                "ru": "документ",
+                "en": "document",
+                "id": "dokumen",
+                "az": "sənəd"
+            }
         }
     },
     "Offline": {
