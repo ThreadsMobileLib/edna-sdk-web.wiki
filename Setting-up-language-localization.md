@@ -213,7 +213,7 @@ The final value of the key is an object that contains `language code`: `values f
 
 ```json
 {
-    "locale": "ru",
+    "locale": "en",
 
     ... // other settings
 

@@ -73,7 +73,7 @@ Chat widget core (JavaScript file)
 
 *Default value:*
 ```
-"../../threadswidget-6.1.0.min.js"
+"../../threadswidget-6.2.0.min.js"
 ```
 
 ---
@@ -395,7 +395,7 @@ The chat widget locale. The following options are available: `ru`, `en`, `id`, `
 
 *Default value:*
 ```
-"ru"
+отсутствует
 ```
 
 ---
@@ -406,7 +406,7 @@ Redefining [localization texts](Setting-up-language-localization)
 
 *Default value:*
 ```
-locales": {}
+"locales": {}
 ```
 
 ---
