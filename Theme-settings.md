@@ -533,14 +533,6 @@ Note: the settings that are not described below will be ignored.
 | greetImageBackgroundImage | [background-image](https://developer.mozilla.org/en-US/docs/Web/CSS/background-image) | Welcome message image path |
 | greetImageWidth | [width](https://developer.mozilla.org/en-US/docs/Web/CSS/width) | Welcome message image width |
 | greetImageHeight | [height](https://developer.mozilla.org/en-US/docs/Web/CSS/height) | Welcome message image height |
-| feedbackPadding | [padding](https://developer.mozilla.org/en-US/docs/Web/CSS/padding) | Message text padding area |
-| feedbackTextAlign | [text-align](https://developer.mozilla.org/en-US/docs/Web/CSS/text-align) | Message text align |
-| feedbackFontWeight | [font-weight](https://developer.mozilla.org/en-US/docs/Web/CSS/font-weight) | Message text font weight |
-| feedbackColor | [color](https://developer.mozilla.org/en-US/docs/Web/CSS/color) | Message text font color |
-| feedbackFontSize | [font-size](https://developer.mozilla.org/en-US/docs/Web/CSS/font-size) | Message text font size |
-| feedbackFontFamily | [font-family](https://developer.mozilla.org/en-US/docs/Web/CSS/font-family) | Message text font family |
-| feedbackPlaceholderColor | [color](https://developer.mozilla.org/en-US/docs/Web/CSS/color) | Message placeholder text color |
-| feedbackMargin | [margin](https://developer.mozilla.org/en-US/docs/Web/CSS/margin) | Message text margin area |
 | feedbackBackgroundColor | [background-color](https://developer.mozilla.org/en-US/docs/Web/CSS/background-color) | Message text background color |
 | feedbackBorderRadius | [border-radius](https://developer.mozilla.org/en-US/docs/Web/CSS/border-radius) | Message text border radius |
 | feedbackBorderTopWidth | [border-top-width](https://developer.mozilla.org/en-US/docs/Web/CSS/border-top-width) | Message text top border width |
@@ -548,6 +540,15 @@ Note: the settings that are not described below will be ignored.
 | feedbackBorderBottomWidth | [border-bottom-width](https://developer.mozilla.org/en-US/docs/Web/CSS/border-bottom-width) | Message text bottom border width |
 | feedbackBorderLeftWidth | [border-left-width](https://developer.mozilla.org/en-US/docs/Web/CSS/border-left-width) | Message text left border width |
 | feedbackBorderColor | [border-color](https://developer.mozilla.org/en-US/docs/Web/CSS/border-color) | Message text border color |
+| feedbackMargin | [margin](https://developer.mozilla.org/en-US/docs/Web/CSS/margin) | Message text margin area |
+| feedbackWidth | [width](https://developer.mozilla.org/en-US/docs/Web/CSS/width) | Message text width |
+| feedbackPadding | [padding](https://developer.mozilla.org/en-US/docs/Web/CSS/padding) | Message text padding area |
+| feedbackTextAlign | [text-align](https://developer.mozilla.org/en-US/docs/Web/CSS/text-align) | Message text align |
+| feedbackFontWeight | [font-weight](https://developer.mozilla.org/en-US/docs/Web/CSS/font-weight) | Message text font weight |
+| feedbackColor | [color](https://developer.mozilla.org/en-US/docs/Web/CSS/color) | Message text font color |
+| feedbackFontSize | [font-size](https://developer.mozilla.org/en-US/docs/Web/CSS/font-size) | Message text font size |
+| feedbackFontFamily | [font-family](https://developer.mozilla.org/en-US/docs/Web/CSS/font-family) | Message text font family |
+| feedbackPlaceholderColor | [color](https://developer.mozilla.org/en-US/docs/Web/CSS/color) | Message placeholder text color |
 | feedbackLimiterColor | [color](https://developer.mozilla.org/en-US/docs/Web/CSS/color) | Message text limiter margin area |
 | feedbackLimiterMargin | [margin](https://developer.mozilla.org/en-US/docs/Web/CSS/margin) | Message text limiter margin area |
 
@@ -620,6 +621,7 @@ Note: the settings that are not described below will be ignored.
 | borderLeftWidth | [border-left-width](https://developer.mozilla.org/en-US/docs/Web/CSS/border-left-width) | Left border width |
 | borderColor | [border-color](https://developer.mozilla.org/en-US/docs/Web/CSS/border-color) | Border color |
 | errorBackground | [background-color](https://developer.mozilla.org/en-US/docs/Web/CSS/background-color) | Background color on error |
+| errorBorderColor | [border-color](https://developer.mozilla.org/en-US/docs/Web/CSS/border-color) | Border color on error |
 
 #### Link
 
