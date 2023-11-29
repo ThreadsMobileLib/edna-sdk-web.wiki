@@ -103,6 +103,8 @@ The final value of the key is an object that contains `language code`: `values f
 |12|`ChatMessage.downloadError`|Error message on saving an attachment
 |13|`ChatMessage.sendError`|undefined
 |14|`ChatMessage.document.quoteInfo`|Document is name
+|15|`ChatMessage.messageDeleted`|undefined
+|16|`ChatMessage.messageEdited`|undefined
 
 ![Widget chat area](assets/en/locale_Common.png)
 
@@ -560,6 +562,14 @@ The final value of the key is an object that contains `language code`: `values f
                 "id": "dokumen",
                 "az": "sənəd"
             }
+        },
+        "messageDeleted": {
+            "ru": "Сообщение удалено",
+            "en": "Deleted message"
+        },
+        "messageEdited": {
+            "ru": "ред.",
+            "en": "ed."
         }
     },
     "Offline": {

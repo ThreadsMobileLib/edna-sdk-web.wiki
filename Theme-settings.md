@@ -744,6 +744,14 @@ Note: the settings that are not described below will be ignored.
 | attachmentPendingIconSize | [background-size](https://developer.mozilla.org/en-US/docs/Web/CSS/background-size) | Attachment preload icon size |
 | attachmentErrorIcon | [background-image](https://developer.mozilla.org/en-US/docs/Web/CSS/background-image) | Attachment error icon |
 | attachmentErrorIconSize | [background-size](https://developer.mozilla.org/en-US/docs/Web/CSS/background-size) | Attachment error icon size |
+| deletedMessageFontFamily | [font-family](https://developer.mozilla.org/en-US/docs/Web/CSS/font-family) | Deleted message font family |
+| deletedMessageFontSize | [font-size](https://developer.mozilla.org/en-US/docs/Web/CSS/font-size) | Deleted message font size |
+| deletedMessageColor | [color](https://developer.mozilla.org/en-US/docs/Web/CSS/color) | Deleted message font color |
+| deletedMessageFontWeight | [font-weight](https://developer.mozilla.org/en-US/docs/Web/CSS/font-weight) | Deleted message font weight |
+| editedMessageFontFamily | [font-family](https://developer.mozilla.org/en-US/docs/Web/CSS/font-family) | Edited message mark font family |
+| editedMessageFontSize | [font-size](https://developer.mozilla.org/en-US/docs/Web/CSS/font-size) | Edited message mark font size |
+| editedMessageColor | [color](https://developer.mozilla.org/en-US/docs/Web/CSS/color) | Edited message mark font color |
+| editedMessageFontWeight | [font-weight](https://developer.mozilla.org/en-US/docs/Web/CSS/font-weight) | Edited message mark font weight |
 
 #### MessageTime
 
